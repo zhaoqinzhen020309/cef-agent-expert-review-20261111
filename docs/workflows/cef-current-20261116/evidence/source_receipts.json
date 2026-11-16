@@ -1,0 +1,227 @@
+{
+  "captured_at": "2026-11-16 Asia/Shanghai",
+  "local_head": "29eb37c6ce98dbd0da17b855746ccb08219aaff1",
+  "scope": "current local working-tree implementation; 0921 runtime is untracked, not code at local_head",
+  "entry": "0921/runCEFAuto.py",
+  "files": [
+    {
+      "path": "0921/runCEFAuto.py",
+      "sha256": "5307b71a5a9bef7cd238d1d116d771cd76a4376431ec7fa7dcfcd30dec61add2",
+      "line_count": 49,
+      "ranges": [
+        [
+          9,
+          49
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef_log_output.py",
+      "sha256": "6a50ad31f3bcbb5000f006baf2206583da3453308478f13b521d335c5132b010",
+      "line_count": 193,
+      "ranges": [
+        [
+          137,
+          142
+        ]
+      ]
+    },
+    {
+      "path": "0921/scripts/cef_alternating_launcher.py",
+      "sha256": "64e08d617f508bef52847ee568f1b5fcc5ceb1c7aeaaa75752ec853bd177097a",
+      "line_count": 381,
+      "ranges": [
+        [
+          26,
+          43
+        ],
+        [
+          67,
+          81
+        ],
+        [
+          128,
+          152
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/alternating.py",
+      "sha256": "99f2159f7c8532e18f4220632b8084a918f657f4a214d785a2ac24c91cf56e11",
+      "line_count": 502,
+      "ranges": [
+        [
+          28,
+          78
+        ],
+        [
+          246,
+          294
+        ],
+        [
+          314,
+          373
+        ],
+        [
+          375,
+          430
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/integrated_data.py",
+      "sha256": "ef787f9a79f2449f81ee851fe19b46be6d633614c07c92967c1b887328c582a2",
+      "line_count": 441,
+      "ranges": [
+        [
+          220,
+          329
+        ],
+        [
+          330,
+          441
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/paired_data.py",
+      "sha256": "5a7396bb09abca84172dcc66e61b8792f5ad6ccb23354b44670371f4d53ec27f",
+      "line_count": 146,
+      "ranges": [
+        [
+          17,
+          61
+        ]
+      ]
+    },
+    {
+      "path": "0921/data_research_strategies/sources/594b566d2fa0bd7ba876d84a1179721b87acc0979abe4bd7b9a06a1f28f4bb63.py",
+      "sha256": "594b566d2fa0bd7ba876d84a1179721b87acc0979abe4bd7b9a06a1f28f4bb63",
+      "line_count": 22,
+      "ranges": [
+        [
+          1,
+          22
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/tool_agents.py",
+      "sha256": "da4b4b12d4be8d336eff0a890c58a534d54696eb486495f0554a3236adb5fc94",
+      "line_count": 513,
+      "ranges": [
+        [
+          89,
+          102
+        ],
+        [
+          128,
+          156
+        ],
+        [
+          331,
+          450
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/tool_session.py",
+      "sha256": "5338395ece99e684f6f9acb951924bd935aed851b5289c810e6d7a12581560a9",
+      "line_count": 439,
+      "ranges": [
+        [
+          302,
+          320
+        ],
+        [
+          346,
+          370
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/engine.py",
+      "sha256": "f96197226b82c09642497f371975a56f6b52f282a31ac2c2d375efe58fc7a381",
+      "line_count": 616,
+      "ranges": [
+        [
+          202,
+          237
+        ],
+        [
+          302,
+          334
+        ],
+        [
+          412,
+          481
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/terminal_selection.py",
+      "sha256": "dfa75b19e7b64a69773faac33af33cf196aff830e49965451545fb2c2f757dee",
+      "line_count": 233,
+      "ranges": [
+        [
+          56,
+          122
+        ],
+        [
+          124,
+          177
+        ],
+        [
+          179,
+          233
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/tasks.py",
+      "sha256": "9a0e4a666f25e5775626fd09bf1182f853c1cb351921e7763c5b522ebec67f50",
+      "line_count": 79,
+      "ranges": [
+        [
+          8,
+          34
+        ]
+      ]
+    },
+    {
+      "path": "0921/cef/reporting.py",
+      "sha256": "24caf66dd55fcaa7e66b0962ccae4f0c14ba7858aa834ef9449e60df80b7a9ff",
+      "line_count": 92,
+      "ranges": [
+        [
+          12,
+          75
+        ]
+      ]
+    },
+    {
+      "path": "0921/data_research_strategies/facts.jsonl",
+      "sha256": "5095e9749a8706e35844c86cef3ded6e96e7a85418521045ab6f2c1f2f2295c2",
+      "line_count": 4,
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "path": "0921/research_strategies/facts.jsonl",
+      "sha256": "218bdf064495051c6f724470574444d627fc93720b342612b046633c095112e1",
+      "line_count": 4,
+      "ranges": [
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  ],
+  "source_repository": "https://github.com/zhaoqinzhen020309/eohagent",
+  "publication_repository": "https://github.com/zhaoqinzhen020309/cef-agent-expert-review-20261111"
+}
