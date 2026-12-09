@@ -1,0 +1,2570 @@
+{
+  "suite": "TSPLIB60",
+  "evaluation_metric": "tsplib_original_distance_v1",
+  "seed": 2025,
+  "seconds_per_case": 60,
+  "rulers": {
+    "Frozen Seed": {
+      "source_sha256": "c22e0cfe7dd6a5e0cf9ec8ef95acd0a5641fdcd99bb6739a8cfa4806ed4322ee",
+      "mean_gap_pct": 7.5442310754396775,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2812,
+          "gap_pct": 9.03450949980613
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 8060,
+          "gap_pct": 6.868204720233351
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 124960,
+          "gap_pct": 5.645829458412943
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6742,
+          "gap_pct": 10.343698854337147
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6646,
+          "gap_pct": 1.8075980392156854
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 55730,
+          "gap_pct": 9.702564910139566
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 67324,
+          "gap_pct": 8.363378830800915
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 16376,
+          "gap_pct": 3.776932826362489
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 37303,
+          "gap_pct": 6.573910062282162
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 53002,
+          "gap_pct": 8.361956166175988
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 664,
+          "gap_pct": 5.564387917329094
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 438,
+          "gap_pct": 2.8169014084507005
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 571,
+          "gap_pct": 6.13382899628252
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 21425,
+          "gap_pct": 6.449048541759828
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 23793,
+          "gap_pct": 6.939637736527482
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 12805,
+          "gap_pct": 7.958856757440347
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2606,
+          "gap_pct": 9.58788898233809
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 23239,
+          "gap_pct": 9.195564326661021
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 28967,
+          "gap_pct": 9.210526315789469
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 30053,
+          "gap_pct": 2.3324707164260383
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22775,
+          "gap_pct": 2.8634659681134655
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 28071,
+          "gap_pct": 7.428243398392653
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 32754,
+          "gap_pct": 11.26813194279308
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 22532,
+          "gap_pct": 8.593185213745237
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 22804,
+          "gap_pct": 7.091199398891712
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 24567,
+          "gap_pct": 11.324089178901575
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 16195,
+          "gap_pct": 12.629529174490584
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 46265,
+          "gap_pct": 10.078755145256846
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 60760,
+          "gap_pct": 7.277799357321935
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 36212,
+          "gap_pct": 4.529053488439216
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 62165,
+          "gap_pct": 9.268438444772542
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 54154,
+          "gap_pct": 6.648548584032454
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 283645,
+          "gap_pct": 9.496419541006397
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44613,
+          "gap_pct": 0.6997268807981349
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 62756,
+          "gap_pct": 6.312044723022203
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 105490,
+          "gap_pct": 9.008804199561848
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 61244,
+          "gap_pct": 4.6244255769855025
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 77859,
+          "gap_pct": 5.668955782959206
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 52848,
+          "gap_pct": 7.5567314541569175
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 50357,
+          "gap_pct": 4.494615177107764
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 118408,
+          "gap_pct": 10.437710437710447
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 116177,
+          "gap_pct": 7.413160254810047
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2455,
+          "gap_pct": 5.682307361170902
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 7361,
+          "gap_pct": 8.681529602834793
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 9442,
+          "gap_pct": 7.22234839881899
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1267,
+          "gap_pct": 4.6242774566473965
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 8553,
+          "gap_pct": 8.128950695322379
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 16426,
+          "gap_pct": 7.492965120083772
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 284007,
+          "gap_pct": 12.278808292613498
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 297103,
+          "gap_pct": 9.95710568877013
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 343860,
+          "gap_pct": 8.632193494578821
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 726,
+          "gap_pct": 7.55555555555556
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 244847,
+          "gap_pct": 9.260845895026204
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 165301,
+          "gap_pct": 8.061057723736686
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 47817,
+          "gap_pct": 13.633555133079845
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 62586,
+          "gap_pct": 9.414171080925149
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 40087,
+          "gap_pct": 8.62213792169082
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 45371,
+          "gap_pct": 8.258172273920295
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 255546,
+          "gap_pct": 6.790306606434671
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 360037,
+          "gap_pct": 6.976847835129973
+        }
+      }
+    },
+    "CEF v1.0 F4": {
+      "source_sha256": "04229a5753c7c10ed1202d86ab71222eaed2eeafd2b42203761f2d583e1b6ea9",
+      "mean_gap_pct": 0.3712741418281477,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6110,
+          "gap_pct": 0.0
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 51412,
+          "gap_pct": 1.2027322296805254
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 63129,
+          "gap_pct": 1.6111898016997195
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15780,
+          "gap_pct": 0.0
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35021,
+          "gap_pct": 0.05428261242215182
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49024,
+          "gap_pct": 0.22898266274125056
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 426,
+          "gap_pct": 0.0
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20680,
+          "gap_pct": 2.747553038207373
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 23635,
+          "gap_pct": 6.229493460380242
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11861,
+          "gap_pct": 0.0
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2378,
+          "gap_pct": 0.0
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26132,
+          "gap_pct": 0.007654037504778444
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42029,
+          "gap_pct": 0.0
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 56943,
+          "gap_pct": 0.5385077156679241
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34643,
+          "gap_pct": 0.0
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57299,
+          "gap_pct": 0.7153905645784997
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50778,
+          "gap_pct": 0.0
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 261333,
+          "gap_pct": 0.8832442239765204
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73682,
+          "gap_pct": 0.0
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 107217,
+          "gap_pct": 0.0
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2323,
+          "gap_pct": 0.0
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6808,
+          "gap_pct": 0.5167577144544522
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8862,
+          "gap_pct": 0.6359300476947549
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15281,
+          "gap_pct": 0.0
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 254301,
+          "gap_pct": 0.5348925470847865
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 270877,
+          "gap_pct": 0.2509261692308362
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 323151,
+          "gap_pct": 2.0898096898930962
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 225124,
+          "gap_pct": 0.4596285487340035
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 154186,
+          "gap_pct": 0.7949271098908195
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 57797,
+          "gap_pct": 1.0419398262268231
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 37189,
+          "gap_pct": 0.7695434223005115
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 42031,
+          "gap_pct": 0.2887139107611514
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 239633,
+          "gap_pct": 0.14041128806461245
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 338353,
+          "gap_pct": 0.5339378884940293
+        }
+      }
+    },
+    "CEF v1.0 D3": {
+      "source_sha256": "5bd0bfdb7a37f6e72bd1775b505e5223a4dab4cc10803362f5467f9854766726",
+      "mean_gap_pct": 0.3399271166402536,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6128,
+          "gap_pct": 0.29459901800328314
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 52105,
+          "gap_pct": 2.5668786047518655
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 63331,
+          "gap_pct": 1.936325006438322
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15780,
+          "gap_pct": 0.0
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35002,
+          "gap_pct": 0.0
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49045,
+          "gap_pct": 0.27191691200523227
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 427,
+          "gap_pct": 0.23474178403755097
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20369,
+          "gap_pct": 1.202364982361992
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 22450,
+          "gap_pct": 0.903411389275921
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11861,
+          "gap_pct": 0.0
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2378,
+          "gap_pct": 0.0
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26132,
+          "gap_pct": 0.007654037504778444
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42336,
+          "gap_pct": 0.7304480239834321
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 57127,
+          "gap_pct": 0.8633779441364453
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34643,
+          "gap_pct": 0.0
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57293,
+          "gap_pct": 0.7048442663291743
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50778,
+          "gap_pct": 0.0
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 260794,
+          "gap_pct": 0.6751722673666638
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73682,
+          "gap_pct": 0.0
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 107217,
+          "gap_pct": 0.0
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2328,
+          "gap_pct": 0.21523891519585892
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6828,
+          "gap_pct": 0.8120478369998629
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8866,
+          "gap_pct": 0.6813536225301009
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15285,
+          "gap_pct": 0.026176297362745515
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 260149,
+          "gap_pct": 2.8468301785347094
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 272133,
+          "gap_pct": 0.7157687482189035
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 319330,
+          "gap_pct": 0.8826800111203736
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 225368,
+          "gap_pct": 0.5685114282399262
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 154320,
+          "gap_pct": 0.882525985487348
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 57859,
+          "gap_pct": 1.1503295396933622
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 36935,
+          "gap_pct": 0.0812897981303351
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 41968,
+          "gap_pct": 0.13839179193508855
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 240293,
+          "gap_pct": 0.4162191753344091
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 338530,
+          "gap_pct": 0.5865294334375326
+        }
+      }
+    },
+    "FCE v2.0 final": {
+      "source_sha256": "9f6f076c8702fda7c0ecb378708ea275627e6b9e3fb4d39bcc7a630ab284ae81",
+      "mean_gap_pct": 0.31962035351069934,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6110,
+          "gap_pct": 0.0
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 51529,
+          "gap_pct": 1.4330426566406151
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 63425,
+          "gap_pct": 2.087625547257277
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15784,
+          "gap_pct": 0.025348542458814016
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35099,
+          "gap_pct": 0.27712702131306166
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49157,
+          "gap_pct": 0.5008995747464828
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 426,
+          "gap_pct": 0.0
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20394,
+          "gap_pct": 1.3265762408704695
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 22545,
+          "gap_pct": 1.3303968717695236
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11861,
+          "gap_pct": 0.0
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2378,
+          "gap_pct": 0.0
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26130,
+          "gap_pct": 0.0
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42155,
+          "gap_pct": 0.2997930000713689
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 56900,
+          "gap_pct": 0.46258695575409625
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34645,
+          "gap_pct": 0.005773172069400978
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57282,
+          "gap_pct": 0.6855093862054407
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50785,
+          "gap_pct": 0.01378549765647108
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 260894,
+          "gap_pct": 0.7137755988341876
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73682,
+          "gap_pct": 0.0
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 109332,
+          "gap_pct": 1.9726349366238516
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2323,
+          "gap_pct": 0.0
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6813,
+          "gap_pct": 0.5905802450907993
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8826,
+          "gap_pct": 0.2271178741767077
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15362,
+          "gap_pct": 0.5300700215954413
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 256040,
+          "gap_pct": 1.2223856286667667
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 271880,
+          "gap_pct": 0.6221340567507561
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 318877,
+          "gap_pct": 0.7395683271413045
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 225231,
+          "gap_pct": 0.5073763688452138
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 153731,
+          "gap_pct": 0.49748316663398295
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 58013,
+          "gap_pct": 1.4195556021747935
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 37088,
+          "gap_pct": 0.49586776859504855
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 42104,
+          "gap_pct": 0.4628966833691184
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 240106,
+          "gap_pct": 0.3380736072746471
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 337866,
+          "gap_pct": 0.3892368580563188
+        }
+      }
+    },
+    "FCE v2.1 R2": {
+      "source_sha256": "ad553d0ac28251428351f6a4c958683e9cf1400791904d1bc6d5536296a0112f",
+      "mean_gap_pct": 0.4647456432239076,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6110,
+          "gap_pct": 0.0
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 51507,
+          "gap_pct": 1.3897364225113673
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 63379,
+          "gap_pct": 2.013584857069284
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15780,
+          "gap_pct": 0.0
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35093,
+          "gap_pct": 0.2599851437060652
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49130,
+          "gap_pct": 0.4456983971213635
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 426,
+          "gap_pct": 0.0
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20296,
+          "gap_pct": 0.8396681075172552
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 22527,
+          "gap_pct": 1.2494943592970431
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11877,
+          "gap_pct": 0.13489587724475616
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2391,
+          "gap_pct": 0.5466778805718997
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26132,
+          "gap_pct": 0.007654037504778444
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42318,
+          "gap_pct": 0.6876204525446683
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 57234,
+          "gap_pct": 1.0522970443871627
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34655,
+          "gap_pct": 0.03463903241636146
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57665,
+          "gap_pct": 1.3587147577866832
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50993,
+          "gap_pct": 0.42341171373430075
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 262491,
+          "gap_pct": 1.330270802370248
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73682,
+          "gap_pct": 0.0
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 107217,
+          "gap_pct": 0.0
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2328,
+          "gap_pct": 0.21523891519585892
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6813,
+          "gap_pct": 0.5905802450907993
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8871,
+          "gap_pct": 0.7381330910742667
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15300,
+          "gap_pct": 0.12433741247299679
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 259197,
+          "gap_pct": 2.4704682385312315
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 274478,
+          "gap_pct": 1.5836476078741946
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 324371,
+          "gap_pct": 2.4752318851568145
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 226403,
+          "gap_pct": 1.030371183521206
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 154651,
+          "gap_pct": 1.0989082826698082
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 58670,
+          "gap_pct": 2.568136920683206
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 37052,
+          "gap_pct": 0.39832001083863755
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 42059,
+          "gap_pct": 0.35552374135050524
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 242917,
+          "gap_pct": 1.5127644726010026
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 339749,
+          "gap_pct": 0.9487277005906902
+        }
+      }
+    },
+    "FCE v2.1 R3 draft": {
+      "source_sha256": "fdfaaf18be15d41241e09a7f73b54ba8f51beccba07acbe2782a4764301f50a0",
+      "mean_gap_pct": 0.28330138503209346,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6110,
+          "gap_pct": 0.0
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 51132,
+          "gap_pct": 0.6515619771264358
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 63011,
+          "gap_pct": 1.4212593355652947
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15780,
+          "gap_pct": 0.0
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35142,
+          "gap_pct": 0.3999771441631994
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49104,
+          "gap_pct": 0.39254170755642637
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 426,
+          "gap_pct": 0.0
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20229,
+          "gap_pct": 0.5067819347145619
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 22322,
+          "gap_pct": 0.32810463391612643
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11861,
+          "gap_pct": 0.0
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2380,
+          "gap_pct": 0.0841042893187538
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26130,
+          "gap_pct": 0.0
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42163,
+          "gap_pct": 0.3188274762663923
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 57095,
+          "gap_pct": 0.8068787739680117
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34657,
+          "gap_pct": 0.04041220448576244
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57622,
+          "gap_pct": 1.2831329536665992
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50785,
+          "gap_pct": 0.01378549765647108
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 261952,
+          "gap_pct": 1.1221988457603915
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73818,
+          "gap_pct": 0.18457696588041195
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 107217,
+          "gap_pct": 0.0
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2328,
+          "gap_pct": 0.21523891519585892
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6806,
+          "gap_pct": 0.48722870219990444
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8886,
+          "gap_pct": 0.9084714967067864
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15362,
+          "gap_pct": 0.5300700215954413
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 254594,
+          "gap_pct": 0.6507266315606275
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 272233,
+          "gap_pct": 0.7527785076924864
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 319048,
+          "gap_pct": 0.7935906184446617
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 225527,
+          "gap_pct": 0.6394637964425742
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 154399,
+          "gap_pct": 0.9341700987121726
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 57807,
+          "gap_pct": 1.059422038076252
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 37022,
+          "gap_pct": 0.31703021270830245
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 42119,
+          "gap_pct": 0.4986876640419968
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 241307,
+          "gap_pct": 0.8399603839580161
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 339306,
+          "gap_pct": 0.8171002745456901
+        }
+      }
+    },
+    "FCE R4 f7beab37": {
+      "source_sha256": "f7beab3796ec5ee289f7f849d628041fccb1aca5f38596224967c8014bf83869",
+      "mean_gap_pct": 0.24894642738566156,
+      "cases": {
+        "a280": {
+          "n": 280,
+          "reference": 2579,
+          "objective": 2579,
+          "gap_pct": 0.0
+        },
+        "berlin52": {
+          "n": 52,
+          "reference": 7542,
+          "objective": 7542,
+          "gap_pct": 0.0
+        },
+        "bier127": {
+          "n": 127,
+          "reference": 118282,
+          "objective": 118282,
+          "gap_pct": 0.0
+        },
+        "ch130": {
+          "n": 130,
+          "reference": 6110,
+          "objective": 6110,
+          "gap_pct": 0.0
+        },
+        "ch150": {
+          "n": 150,
+          "reference": 6528,
+          "objective": 6528,
+          "gap_pct": 0.0
+        },
+        "d1291": {
+          "n": 1291,
+          "reference": 50801,
+          "objective": 51224,
+          "gap_pct": 0.8326607743942116
+        },
+        "d1655": {
+          "n": 1655,
+          "reference": 62128,
+          "objective": 62578,
+          "gap_pct": 0.724311099665198
+        },
+        "d198": {
+          "n": 198,
+          "reference": 15780,
+          "objective": 15780,
+          "gap_pct": 0.0
+        },
+        "d493": {
+          "n": 493,
+          "reference": 35002,
+          "objective": 35108,
+          "gap_pct": 0.3028398377235675
+        },
+        "d657": {
+          "n": 657,
+          "reference": 48912,
+          "objective": 49048,
+          "gap_pct": 0.2780503761858011
+        },
+        "eil101": {
+          "n": 101,
+          "reference": 629,
+          "objective": 629,
+          "gap_pct": 0.0
+        },
+        "eil51": {
+          "n": 51,
+          "reference": 426,
+          "objective": 426,
+          "gap_pct": 0.0
+        },
+        "eil76": {
+          "n": 76,
+          "reference": 538,
+          "objective": 538,
+          "gap_pct": 0.0
+        },
+        "fl1400": {
+          "n": 1400,
+          "reference": 20127,
+          "objective": 20229,
+          "gap_pct": 0.5067819347145619
+        },
+        "fl1577": {
+          "n": 1577,
+          "reference": 22249,
+          "objective": 22366,
+          "gap_pct": 0.5258663310710565
+        },
+        "fl417": {
+          "n": 417,
+          "reference": 11861,
+          "objective": 11861,
+          "gap_pct": 0.0
+        },
+        "gil262": {
+          "n": 262,
+          "reference": 2378,
+          "objective": 2380,
+          "gap_pct": 0.0841042893187538
+        },
+        "kroA100": {
+          "n": 100,
+          "reference": 21282,
+          "objective": 21282,
+          "gap_pct": 0.0
+        },
+        "kroA150": {
+          "n": 150,
+          "reference": 26524,
+          "objective": 26524,
+          "gap_pct": 0.0
+        },
+        "kroA200": {
+          "n": 200,
+          "reference": 29368,
+          "objective": 29368,
+          "gap_pct": 0.0
+        },
+        "kroB100": {
+          "n": 100,
+          "reference": 22141,
+          "objective": 22141,
+          "gap_pct": 0.0
+        },
+        "kroB150": {
+          "n": 150,
+          "reference": 26130,
+          "objective": 26132,
+          "gap_pct": 0.007654037504778444
+        },
+        "kroB200": {
+          "n": 200,
+          "reference": 29437,
+          "objective": 29437,
+          "gap_pct": 0.0
+        },
+        "kroC100": {
+          "n": 100,
+          "reference": 20749,
+          "objective": 20749,
+          "gap_pct": 0.0
+        },
+        "kroD100": {
+          "n": 100,
+          "reference": 21294,
+          "objective": 21294,
+          "gap_pct": 0.0
+        },
+        "kroE100": {
+          "n": 100,
+          "reference": 22068,
+          "objective": 22068,
+          "gap_pct": 0.0
+        },
+        "lin105": {
+          "n": 105,
+          "reference": 14379,
+          "objective": 14379,
+          "gap_pct": 0.0
+        },
+        "lin318": {
+          "n": 318,
+          "reference": 42029,
+          "objective": 42253,
+          "gap_pct": 0.5329653334602336
+        },
+        "nrw1379": {
+          "n": 1379,
+          "reference": 56638,
+          "objective": 57094,
+          "gap_pct": 0.8051131749002405
+        },
+        "p654": {
+          "n": 654,
+          "reference": 34643,
+          "objective": 34657,
+          "gap_pct": 0.04041220448576244
+        },
+        "pcb1173": {
+          "n": 1173,
+          "reference": 56892,
+          "objective": 57504,
+          "gap_pct": 1.075722421430081
+        },
+        "pcb442": {
+          "n": 442,
+          "reference": 50778,
+          "objective": 50785,
+          "gap_pct": 0.01378549765647108
+        },
+        "pr1002": {
+          "n": 1002,
+          "reference": 259045,
+          "objective": 261279,
+          "gap_pct": 0.8623984249840788
+        },
+        "pr107": {
+          "n": 107,
+          "reference": 44303,
+          "objective": 44303,
+          "gap_pct": 0.0
+        },
+        "pr124": {
+          "n": 124,
+          "reference": 59030,
+          "objective": 59030,
+          "gap_pct": 0.0
+        },
+        "pr136": {
+          "n": 136,
+          "reference": 96772,
+          "objective": 96772,
+          "gap_pct": 0.0
+        },
+        "pr144": {
+          "n": 144,
+          "reference": 58537,
+          "objective": 58537,
+          "gap_pct": 0.0
+        },
+        "pr152": {
+          "n": 152,
+          "reference": 73682,
+          "objective": 73682,
+          "gap_pct": 0.0
+        },
+        "pr264": {
+          "n": 264,
+          "reference": 49135,
+          "objective": 49135,
+          "gap_pct": 0.0
+        },
+        "pr299": {
+          "n": 299,
+          "reference": 48191,
+          "objective": 48191,
+          "gap_pct": 0.0
+        },
+        "pr439": {
+          "n": 439,
+          "reference": 107217,
+          "objective": 107217,
+          "gap_pct": 0.0
+        },
+        "pr76": {
+          "n": 76,
+          "reference": 108159,
+          "objective": 108159,
+          "gap_pct": 0.0
+        },
+        "rat195": {
+          "n": 195,
+          "reference": 2323,
+          "objective": 2328,
+          "gap_pct": 0.21523891519585892
+        },
+        "rat575": {
+          "n": 575,
+          "reference": 6773,
+          "objective": 6801,
+          "gap_pct": 0.4134061715635573
+        },
+        "rat783": {
+          "n": 783,
+          "reference": 8806,
+          "objective": 8880,
+          "gap_pct": 0.8403361344537785
+        },
+        "rat99": {
+          "n": 99,
+          "reference": 1211,
+          "objective": 1211,
+          "gap_pct": 0.0
+        },
+        "rd100": {
+          "n": 100,
+          "reference": 7910,
+          "objective": 7910,
+          "gap_pct": 0.0
+        },
+        "rd400": {
+          "n": 400,
+          "reference": 15281,
+          "objective": 15317,
+          "gap_pct": 0.23558667626464302
+        },
+        "rl1304": {
+          "n": 1304,
+          "reference": 252948,
+          "objective": 254242,
+          "gap_pct": 0.5115675949207033
+        },
+        "rl1323": {
+          "n": 1323,
+          "reference": 270199,
+          "objective": 271916,
+          "gap_pct": 0.6354575701612575
+        },
+        "rl1889": {
+          "n": 1889,
+          "reference": 316536,
+          "objective": 319457,
+          "gap_pct": 0.9228018298076623
+        },
+        "st70": {
+          "n": 70,
+          "reference": 675,
+          "objective": 675,
+          "gap_pct": 0.0
+        },
+        "u1060": {
+          "n": 1060,
+          "reference": 224094,
+          "objective": 225397,
+          "gap_pct": 0.5814524262139908
+        },
+        "u1432": {
+          "n": 1432,
+          "reference": 152970,
+          "objective": 154269,
+          "gap_pct": 0.849186114924505
+        },
+        "u159": {
+          "n": 159,
+          "reference": 42080,
+          "objective": 42080,
+          "gap_pct": 0.0
+        },
+        "u1817": {
+          "n": 1817,
+          "reference": 57201,
+          "objective": 57953,
+          "gap_pct": 1.3146623310781314
+        },
+        "u574": {
+          "n": 574,
+          "reference": 36905,
+          "objective": 36948,
+          "gap_pct": 0.11651537732013661
+        },
+        "u724": {
+          "n": 724,
+          "reference": 41910,
+          "objective": 42037,
+          "gap_pct": 0.3030303030302939
+        },
+        "vm1084": {
+          "n": 1084,
+          "reference": 239297,
+          "objective": 240385,
+          "gap_pct": 0.4546651232568699
+        },
+        "vm1748": {
+          "n": 1748,
+          "reference": 336556,
+          "objective": 339754,
+          "gap_pct": 0.9502133374535093
+        }
+      }
+    }
+  }
+}

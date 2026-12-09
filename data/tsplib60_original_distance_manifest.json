@@ -1,0 +1,1309 @@
+{
+  "suite": "TSPLIB60",
+  "metric": "tsplib_original_distance_v1",
+  "instances": [
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "eil51",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil51.npz",
+      "reference": 426.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "db04e93c02e2b1acafdc657bb94cd00c138ced6978944e535d3b8bc966211633",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\eil51.tsp",
+          "sha256": "66c05ad077ffd64d5778e358bbd16be049f8c8ae880cbd24f034487331d1ccce"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 51,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "eil51"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil51.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil51.npz",
+          "sha256": "db04e93c02e2b1acafdc657bb94cd00c138ced6978944e535d3b8bc966211633"
+        }
+      },
+      "split": "test",
+      "n": 51,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "berlin52",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\berlin52.npz",
+      "reference": 7542.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "9a7f7265b179c59138d5b5e0e2b654f17efc876b3a567ddd31105440ab75c6ef",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\berlin52.tsp",
+          "sha256": "8496a5838133e3c3eb25a9fa8893b1ac302593fc8dc325350643a0cabd8abadc"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 52,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "berlin52"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/berlin52.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\berlin52.npz",
+          "sha256": "9a7f7265b179c59138d5b5e0e2b654f17efc876b3a567ddd31105440ab75c6ef"
+        }
+      },
+      "split": "test",
+      "n": 52,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "st70",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\st70.npz",
+      "reference": 675.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "aff6c29f97e5c3ad28d9d252fb4995794868b287c25ef8c42a55cd3e396ad5fa",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\st70.tsp",
+          "sha256": "60c09e8886609bf22d6dc699fe7d7aa1924207d084578aad1a377ec65cf15b1b"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 70,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "st70"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/st70.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\st70.npz",
+          "sha256": "aff6c29f97e5c3ad28d9d252fb4995794868b287c25ef8c42a55cd3e396ad5fa"
+        }
+      },
+      "split": "test",
+      "n": 70,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "eil76",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil76.npz",
+      "reference": 538.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "609b5bcf859f48abf95b5f19ce39d02e397a54c76aeb93adc9d5148e35a4b72a",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\eil76.tsp",
+          "sha256": "74a81d109969e0e46ecc62ff9bd051bfce36b508326bfcd22168e58d03af2447"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 76,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "eil76"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil76.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil76.npz",
+          "sha256": "609b5bcf859f48abf95b5f19ce39d02e397a54c76aeb93adc9d5148e35a4b72a"
+        }
+      },
+      "split": "test",
+      "n": 76,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr76",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr76.npz",
+      "reference": 108159.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "13b7e50c7d37befa2b3a6647098dbbffcd3432e9685d01a591f6c07bfc7bc8e2",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr76.tsp",
+          "sha256": "5746518c9358041835e887663ad6c8b65432ff4b21eabf69e46417b4324ddcec"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 76,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr76"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr76.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr76.npz",
+          "sha256": "13b7e50c7d37befa2b3a6647098dbbffcd3432e9685d01a591f6c07bfc7bc8e2"
+        }
+      },
+      "split": "test",
+      "n": 76,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "rat99",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rat99.npz",
+      "reference": 1211.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "ed178a18856e4de60362609a11316f3b712662628af2688d5dc9eb4ee77333b6",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rat99.tsp",
+          "sha256": "f880e9afe0b655b5b0deae0b8835a5b48622172e28a1c1fc9bf70100cb97b46a"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 99,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "rat99"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rat99.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rat99.npz",
+          "sha256": "ed178a18856e4de60362609a11316f3b712662628af2688d5dc9eb4ee77333b6"
+        }
+      },
+      "split": "test",
+      "n": 99,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroA100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA100.npz",
+      "reference": 21282.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "863501a71193c0ae2febe761b46f44e1857ac7c8db3d86af8c360c38b9943562",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroA100.tsp",
+          "sha256": "e103100c1cf31dfc06be95a9d04011b5a8753bb65a3339594ca34404e574bdf5"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroA100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA100.npz",
+          "sha256": "863501a71193c0ae2febe761b46f44e1857ac7c8db3d86af8c360c38b9943562"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroB100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB100.npz",
+      "reference": 22141.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "9e3ad3d925e30cb7cbe054cd5f9a2a848a150d2970ed9c5cdc96706f21ea2760",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroB100.tsp",
+          "sha256": "283d8c912e3334deea76cc9fe95e915d09111979e7753d0affaf14d9aa21cdbe"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroB100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB100.npz",
+          "sha256": "9e3ad3d925e30cb7cbe054cd5f9a2a848a150d2970ed9c5cdc96706f21ea2760"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroC100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroC100.npz",
+      "reference": 20749.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "d3ed0220ee4223c7368a1b8168bbfb3ce0affcbd25ce09d5fdb2ff6f3731794f",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroC100.tsp",
+          "sha256": "aef750b8051e011df3b0fae21f4d71273cf129bcf7f2a9b697c2406bcaec68d2"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroC100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroC100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroC100.npz",
+          "sha256": "d3ed0220ee4223c7368a1b8168bbfb3ce0affcbd25ce09d5fdb2ff6f3731794f"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroD100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroD100.npz",
+      "reference": 21294.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "8a0a088353dee7931625fe5cef15af296ddf49cdccf66fcac9116e2a2e5d0eb9",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroD100.tsp",
+          "sha256": "e2297d9c40abc8341792e7b785e7a9c04ed21dfda0c667d9388888b4ba8cb52d"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroD100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroD100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroD100.npz",
+          "sha256": "8a0a088353dee7931625fe5cef15af296ddf49cdccf66fcac9116e2a2e5d0eb9"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroE100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroE100.npz",
+      "reference": 22068.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "5f9af709f10fe18e952e7722eea640a9f3ba90358168eeb7f2e8412b448becce",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroE100.tsp",
+          "sha256": "de5a20663b3903407150d1798c9be517d2df2030d7a910ddc9fc3c024a5c3bb4"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroE100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroE100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroE100.npz",
+          "sha256": "5f9af709f10fe18e952e7722eea640a9f3ba90358168eeb7f2e8412b448becce"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "rd100",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rd100.npz",
+      "reference": 7910.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "926de650b9e98e2a32bf26b27c1ffcee00d931363efbd2513ec5c64ced8fd212",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rd100.tsp",
+          "sha256": "6f62863c4f5d9fe1d7226077923716b8d0ba76d58bae7eb65fdaff127c5cdf5c"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 100,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "rd100"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rd100.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rd100.npz",
+          "sha256": "926de650b9e98e2a32bf26b27c1ffcee00d931363efbd2513ec5c64ced8fd212"
+        }
+      },
+      "split": "test",
+      "n": 100,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "eil101",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil101.npz",
+      "reference": 629.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "6701ad32b7fd92c11ed08d90bb37d6e4394c615266e4262c453b9814b8783120",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\eil101.tsp",
+          "sha256": "537eb4836839ec6e4ff02fb9ca6833fa083a398b5fbb076b05954f0cbb7053c4"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 101,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "eil101"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil101.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\eil101.npz",
+          "sha256": "6701ad32b7fd92c11ed08d90bb37d6e4394c615266e4262c453b9814b8783120"
+        }
+      },
+      "split": "test",
+      "n": 101,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "lin105",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\lin105.npz",
+      "reference": 14379.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "28f4150e2d0881426428c7a0feaca6d27c9f2a428994c31ee7ee1b70072de03e",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\lin105.tsp",
+          "sha256": "8d34cafef4279bf6ab077a5c5c75bc4757a509f9cbbfd42f7e3170a5e280e1cb"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 105,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "lin105"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/lin105.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\lin105.npz",
+          "sha256": "28f4150e2d0881426428c7a0feaca6d27c9f2a428994c31ee7ee1b70072de03e"
+        }
+      },
+      "split": "test",
+      "n": 105,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr107",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr107.npz",
+      "reference": 44303.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "6ffbe791dc25599b1679622084bf47bbb111f6771d8b0a2cc1f6729a274c7b39",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr107.tsp",
+          "sha256": "e0d774d2e853fbb1a507f06e8aa83e625690edc29866268e970471ea6febf65b"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 107,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr107"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr107.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr107.npz",
+          "sha256": "6ffbe791dc25599b1679622084bf47bbb111f6771d8b0a2cc1f6729a274c7b39"
+        }
+      },
+      "split": "test",
+      "n": 107,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr124",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr124.npz",
+      "reference": 59030.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "d972ab25d0a2c9c724a94716669761039fcaa5f5c4908386ea80fc2e59c4eb2a",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr124.tsp",
+          "sha256": "88d68985ef106d22d1f71ed596dbb19d044b4ef6c848015ed42be5f36bb95f45"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 124,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr124"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr124.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr124.npz",
+          "sha256": "d972ab25d0a2c9c724a94716669761039fcaa5f5c4908386ea80fc2e59c4eb2a"
+        }
+      },
+      "split": "test",
+      "n": 124,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "bier127",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\bier127.npz",
+      "reference": 118282.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "612e42fb82653a575ef9e771d7f74c06f96741815a493fab730c7b730ee51d05",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\bier127.tsp",
+          "sha256": "a4c944ca4b32fc9facd00ab664e47ebc37853f4349b971e5094cea4215ff71da"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 127,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "bier127"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/bier127.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\bier127.npz",
+          "sha256": "612e42fb82653a575ef9e771d7f74c06f96741815a493fab730c7b730ee51d05"
+        }
+      },
+      "split": "test",
+      "n": 127,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "ch130",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\ch130.npz",
+      "reference": 6110.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "87c25c07dbc3844df25ad43b6bed1dafb211ef4c08a24d61a78aafc3396461f2",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\ch130.tsp",
+          "sha256": "b9304715dff0085925598a51f36c24b7cf390cb991bd8262f061dd7497bd8742"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 130,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "ch130"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/ch130.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\ch130.npz",
+          "sha256": "87c25c07dbc3844df25ad43b6bed1dafb211ef4c08a24d61a78aafc3396461f2"
+        }
+      },
+      "split": "test",
+      "n": 130,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr136",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr136.npz",
+      "reference": 96772.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "be5fb965b08781cd8f59f7c442d7bb91fa955e98c4e18599ee857da28e4e8739",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr136.tsp",
+          "sha256": "15b7b21610bcc291167d380367f9e2f220a9ba1ad8216567c899e9382f9952c4"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 136,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr136"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr136.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr136.npz",
+          "sha256": "be5fb965b08781cd8f59f7c442d7bb91fa955e98c4e18599ee857da28e4e8739"
+        }
+      },
+      "split": "test",
+      "n": 136,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr144",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr144.npz",
+      "reference": 58537.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "27ae496175152c4c5faa36c7a74372b0d4873d01611ba4703b82c055070a21e6",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr144.tsp",
+          "sha256": "b392bffad739740403404e3c7d4d2d8918fb6bd39f585ed18c5c42b62d96c0ad"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 144,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr144"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr144.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr144.npz",
+          "sha256": "27ae496175152c4c5faa36c7a74372b0d4873d01611ba4703b82c055070a21e6"
+        }
+      },
+      "split": "test",
+      "n": 144,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "ch150",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\ch150.npz",
+      "reference": 6528.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "440ba092d097e8a0db21952013b16016b540e7e0d6fb793ac33aa87bf7e7f872",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\ch150.tsp",
+          "sha256": "05abd424f773269b13477d367e534797aac080fb536a28074a72a9c0ba8064f5"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 150,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "ch150"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/ch150.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\ch150.npz",
+          "sha256": "440ba092d097e8a0db21952013b16016b540e7e0d6fb793ac33aa87bf7e7f872"
+        }
+      },
+      "split": "test",
+      "n": 150,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroA150",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA150.npz",
+      "reference": 26524.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "d3d1df4eca957902b642d1300b73db1f498310f2d6953de5637798c902df5813",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroA150.tsp",
+          "sha256": "acfeddc0cf4dd78ae69dd0c379b52b4031a4a8daa61a0cab3f46c1e3e2a616ba"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 150,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroA150"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA150.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA150.npz",
+          "sha256": "d3d1df4eca957902b642d1300b73db1f498310f2d6953de5637798c902df5813"
+        }
+      },
+      "split": "test",
+      "n": 150,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroB150",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB150.npz",
+      "reference": 26130.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "7586cb04b942f9a70f83edac3e85da4342b0131bc6190cc1d6897bc5605606c2",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroB150.tsp",
+          "sha256": "f6c573fc55f60d90573f09cee01c0c6e09eef87f1315ac8fb6cd2719a1cfd468"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 150,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroB150"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB150.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB150.npz",
+          "sha256": "7586cb04b942f9a70f83edac3e85da4342b0131bc6190cc1d6897bc5605606c2"
+        }
+      },
+      "split": "test",
+      "n": 150,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "pr152",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr152.npz",
+      "reference": 73682.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "c8a716b63e91e1d8fceab9cea10f09ced021b64723e31e069d6a140f7e63e04b",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr152.tsp",
+          "sha256": "3448615f2e08f5f1d5a0f6114893c0c0a3e6faae426bb245b8c64a89ff4d032b"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 152,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "pr152"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr152.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\pr152.npz",
+          "sha256": "c8a716b63e91e1d8fceab9cea10f09ced021b64723e31e069d6a140f7e63e04b"
+        }
+      },
+      "split": "test",
+      "n": 152,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "u159",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\u159.npz",
+      "reference": 42080.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "bab512db87693d2b7ccfacfe9e7bbef90cef2a000204bac01920ee058127cd16",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u159.tsp",
+          "sha256": "1659117da1c9b76e2d63a2a622a3991660a1df655c03f31bb9b2e95f5c7e0365"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 159,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "u159"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/u159.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\u159.npz",
+          "sha256": "bab512db87693d2b7ccfacfe9e7bbef90cef2a000204bac01920ee058127cd16"
+        }
+      },
+      "split": "test",
+      "n": 159,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "rat195",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rat195.npz",
+      "reference": 2323.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "9484ffcde0b4408a3332de36aa4a18f755451ade547fbc9f62e191a1f9b231e5",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rat195.tsp",
+          "sha256": "8218a9ebc7b7af2044cf8a27929513eb6975e75af2a87ddae8510c6f275796a5"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 195,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "rat195"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rat195.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\rat195.npz",
+          "sha256": "9484ffcde0b4408a3332de36aa4a18f755451ade547fbc9f62e191a1f9b231e5"
+        }
+      },
+      "split": "test",
+      "n": 195,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "d198",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\d198.npz",
+      "reference": 15780.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "a8ccbdfef13d6dd86b261b2bec48f6e49d114e6c7a1eda4f2918f976c5a75c59",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\d198.tsp",
+          "sha256": "d4383f7a91eabb83f8b1be9b4b7bf98bf15f8c87851ad99e6aa6719046d414df"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 198,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "d198"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/d198.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\d198.npz",
+          "sha256": "a8ccbdfef13d6dd86b261b2bec48f6e49d114e6c7a1eda4f2918f976c5a75c59"
+        }
+      },
+      "split": "test",
+      "n": 198,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroA200",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA200.npz",
+      "reference": 29368.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "61243cde746c395eeeede002df726c5b4590133b9c36bbd9f7aec1bfa4935ad2",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroA200.tsp",
+          "sha256": "fd1f7640e823286826796bfccd103787c25f0b52e7275fae7eabf286303c0cbe"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 200,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroA200"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA200.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroA200.npz",
+          "sha256": "61243cde746c395eeeede002df726c5b4590133b9c36bbd9f7aec1bfa4935ad2"
+        }
+      },
+      "split": "test",
+      "n": 200,
+      "workers": 4
+    },
+    {
+      "evaluation_metric": "tsplib_original_distance_v1",
+      "id": "kroB200",
+      "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB200.npz",
+      "reference": 29437.0,
+      "reference_kind": "frozen original published reference values under original TSPLIB distance rules",
+      "sha256": "24d26f46abda5e1616fbab4348d04ac5f7cadf5c81d54ec64f00528152858872",
+      "source": {
+        "coordinates": {
+          "path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\kroB200.tsp",
+          "sha256": "baa5fbfda220b226623cad864e30feb180889d4fff430332667eae0e726799d2"
+        },
+        "distance_rule": "original TSPLIB EUC_2D: floor(Euclidean edge length + 0.5); closed-tour sum",
+        "original": {
+          "distance": {
+            "dimension": 200,
+            "edge_weight_format": null,
+            "edge_weight_type": "EUC_2D",
+            "name": "kroB200"
+          },
+          "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB200.tsp"
+        },
+        "original_matrix": {
+          "path": "E:\\eohagent\\0921\\data\\bundles\\v2\\tsp_gls\\instances\\kroB200.npz",
+          "sha256": "24d26f46abda5e1616fbab4348d04ac5f7cadf5c81d54ec64f00528152858872"
+        }
+      },
+      "split": "test",
+      "n": 200,
+      "workers": 4
+    },
+    {
+      "id": "gil262",
+      "n": 262,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\gil262.npz",
+      "sha256": "152a962a08f2a77e62f7c790be5db3cf37d2543686ee5f3feb2fceadf886d225",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\gil262.tsp",
+      "raw_sha256": "662dac76952a676c709d250b124e689ce6b85782c7c595e8b9666217aaae9b65",
+      "reference": 2378,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pr264",
+      "n": 264,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pr264.npz",
+      "sha256": "2c59adefbddfa91f37f3cd25ed2454333885c9887a841a8845dda800659501cd",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr264.tsp",
+      "raw_sha256": "af8238a6cc962d77d50d4d8b3f0c9099fe972f7858994ef8cf4ccb2d31b2e6c0",
+      "reference": 49135,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "a280",
+      "n": 280,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\a280.npz",
+      "sha256": "f782952ca3428fdfbd26300395ce068511de6f584d52b9ef84f3facffc5678f8",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\a280.tsp",
+      "raw_sha256": "3fb489af4be6d04f2e84e73ec8302c32c65e6d344187b2347685fb311416e7bf",
+      "reference": 2579,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pr299",
+      "n": 299,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pr299.npz",
+      "sha256": "3cb03b17298b1c7215cc5603143295ce3b29f0ac68d63a590fcc3de4d5c735bc",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr299.tsp",
+      "raw_sha256": "5d6f56b38a570e6cb30742b5ef112026f18600828a80993c3f047d20760d976f",
+      "reference": 48191,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "lin318",
+      "n": 318,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\lin318.npz",
+      "sha256": "ff775cde1cbaa313dda1d9667d9fa8def8729915d299cd4e94b1ba3efce2b93d",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\lin318.tsp",
+      "raw_sha256": "0de63cddb2a3ae9b10f3eaee4390ece107e2355445cdb5240db65a90eb1fe5fc",
+      "reference": 42029,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rd400",
+      "n": 400,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rd400.npz",
+      "sha256": "478c88f15e5f7c1e90ec74743a5defb221b739c6413e5d1f564436d37db504f4",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rd400.tsp",
+      "raw_sha256": "1f2543164d67d93eaea4537f3033a94fa8f14d105f3caf8a817abaddcd346693",
+      "reference": 15281,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "fl417",
+      "n": 417,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\fl417.npz",
+      "sha256": "5dee2ab3cb08eb74171e88935b9c1abe9022e859287172bfc6f1eb198d537acb",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\fl417.tsp",
+      "raw_sha256": "9aa83df5f95d14156a1adabcfde6556148f51f6d9cf5938f11e220c0d616e146",
+      "reference": 11861,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pr439",
+      "n": 439,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pr439.npz",
+      "sha256": "68653f00ea596386532faf15978b5037f4fec1dc476393a01d599da7aa44cc3f",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr439.tsp",
+      "raw_sha256": "45118258cc9f42372f3eed76bcbc9a99902052b508ccdf65e5c5469398f1b2fa",
+      "reference": 107217,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pcb442",
+      "n": 442,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pcb442.npz",
+      "sha256": "5b33c2884463aebc74f79f5f0493ecf2de9c0a5629d387b275a240c384b14eea",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pcb442.tsp",
+      "raw_sha256": "0f58bc2f1aa0023764ebc14b3b0dcb6e765ffe173963fdc1cb8443d969842b51",
+      "reference": 50778,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "d493",
+      "n": 493,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\d493.npz",
+      "sha256": "40c9ed8b20228394ee352119a50386700f74893a34be6bd238db20798795a62e",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\d493.tsp",
+      "raw_sha256": "a017d8773a1bb279356929a3dd196df11d3fae7b9d45cc5e92d3385616252820",
+      "reference": 35002,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "u574",
+      "n": 574,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\u574.npz",
+      "sha256": "0d47b2099eef6a4f5b7fa1d586671ee1966420ebec2fb35bd3820183c7be697c",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u574.tsp",
+      "raw_sha256": "f6219abf1edc76e50e89126659257ba6d55d16551dcb25d6c6733b8566782ad3",
+      "reference": 36905,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rat575",
+      "n": 575,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rat575.npz",
+      "sha256": "761b5078d7f1bb1325a6002ac798c83fa60de43284ed30db411e79e123f30c41",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rat575.tsp",
+      "raw_sha256": "7790177e38dba62ddd3823e4ac94aa677fb8b518a8e1e8a70bbe604529fd8619",
+      "reference": 6773,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "p654",
+      "n": 654,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\p654.npz",
+      "sha256": "ebd497cb1195f823747dabd0f374f08a52036754c96bf09542fff438b28fff31",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\p654.tsp",
+      "raw_sha256": "6473052770dff7ccf9422545218f180cee38848391df77df54b2f0fd8928294e",
+      "reference": 34643,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "d657",
+      "n": 657,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\d657.npz",
+      "sha256": "4f7d758ed5d8555931c3be16a5e2c84edede0c3022b58c29c0970095ea244ca5",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\d657.tsp",
+      "raw_sha256": "5941905966fea245352cecbf32476508e5da1a4177972ca7e18ea6e4564c4f18",
+      "reference": 48912,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "u724",
+      "n": 724,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\u724.npz",
+      "sha256": "aded68ad8f0516d2c3ec5aa6e734f7c985f8369ab3294bc00f71539c66847a42",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u724.tsp",
+      "raw_sha256": "d13ca314d1c2cddebf473b4e049665ddd4c2814badf2be4b3ec15077dad6459f",
+      "reference": 41910,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rat783",
+      "n": 783,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rat783.npz",
+      "sha256": "18dfa7b58bad5430038936dc1f8716b34a6a1d5a3eb415727385f7b7064d64bb",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rat783.tsp",
+      "raw_sha256": "b9535dc5e44549f613bf6e34ee8667eed6f7a13e6b74c0b0451de95a480cabde",
+      "reference": 8806,
+      "edge_weight_type": "EUC_2D",
+      "workers": 4,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pr1002",
+      "n": 1002,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pr1002.npz",
+      "sha256": "5f07e64ee0386e8a44afb00e078cf1a1753dc6811e909771d42cf01d26f4bcb5",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pr1002.tsp",
+      "raw_sha256": "2211b491e3b8c6ad087d58ead2a8480f9b1bb006fc4b9a245fc594cedd2ee8a7",
+      "reference": 259045,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "u1060",
+      "n": 1060,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\u1060.npz",
+      "sha256": "8a123ed162268fc2ca2485fe77354375e5c8309f4e264e724d6581ec31cb95f1",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u1060.tsp",
+      "raw_sha256": "b650149d3662588d39be22024c04b68df2957c0c7ab2a351ef84b30e780505c0",
+      "reference": 224094,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "vm1084",
+      "n": 1084,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\vm1084.npz",
+      "sha256": "dcc89d99e89b8bce1c1f58b6bd100380e7d0cd4e831b8b41c266b9f9349109e0",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\vm1084.tsp",
+      "raw_sha256": "37bdb51ff01b47f7f76189ff366f9ee11ae56799860ca9cf53dbb2175376a34d",
+      "reference": 239297,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "pcb1173",
+      "n": 1173,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\pcb1173.npz",
+      "sha256": "bea10090e2e878c771cde15a726a2ba57b9faeaed8cdb71f3d21a82752325441",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\pcb1173.tsp",
+      "raw_sha256": "14f0665de450385aa6a59a6f002e8e99103d4550550d38525fa6deb5169d5920",
+      "reference": 56892,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "d1291",
+      "n": 1291,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\d1291.npz",
+      "sha256": "e98ea350be8e1a7a11e29dc7ccfbee5e81956df4a589720d9facc7659794471c",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\d1291.tsp",
+      "raw_sha256": "e87b34da0fb1176480c0f25bf5e7fde5cfe5b6e2081a20ab93b29906bbe6d17c",
+      "reference": 50801,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rl1304",
+      "n": 1304,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rl1304.npz",
+      "sha256": "43492fcb1fee32ad48675d4d4f42ca0609195d2be8b9cd208a44dc2c65f81ce0",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rl1304.tsp",
+      "raw_sha256": "5ff734892f9500f46491340b0cd58e844a322a373ec6a07e026687a253e568be",
+      "reference": 252948,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rl1323",
+      "n": 1323,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rl1323.npz",
+      "sha256": "c4ac51887c678e6922bd75f61e6e484845d6f89473b49624563b2cf74bdd6881",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rl1323.tsp",
+      "raw_sha256": "53bb2e53c7846fb6244bfbb3d7d8a92062d05fd9e1031cecd4060affe56d9521",
+      "reference": 270199,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "nrw1379",
+      "n": 1379,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\nrw1379.npz",
+      "sha256": "6cc4b0b63291842abf3dff6542db7ea1a49d82a28304baa67a5811cd35d4e4bc",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\nrw1379.tsp",
+      "raw_sha256": "3795847d716a49f196bdb17000eef8982a375c66f9f1b27e905e8bf98aa1c9e8",
+      "reference": 56638,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "fl1400",
+      "n": 1400,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\fl1400.npz",
+      "sha256": "6c3a0069433583cb11628a18201218def903405cfc3c1096b6a86ff1bd434e96",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\fl1400.tsp",
+      "raw_sha256": "7afc62a19f3c691f13193fbc55865938097071370882174c926aff722db42a7c",
+      "reference": 20127,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "u1432",
+      "n": 1432,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\u1432.npz",
+      "sha256": "0cb8ea1f0262eadbbc21fb60db16b5b8261382e2567f831ff6d7aca4700f5ef3",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u1432.tsp",
+      "raw_sha256": "3762b5ec208d8ba303863f6a1a0d2edbb4930edd9e4742b2046df07699199c2f",
+      "reference": 152970,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "fl1577",
+      "n": 1577,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\fl1577.npz",
+      "sha256": "1fc459b21db9df577d1ddcc3f2c936a2c26c970c733ec4570df9c34fd1c78ef0",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\fl1577.tsp",
+      "raw_sha256": "cb473802e29b1f4190980683bd4dd16a12e7fdcf3a80d0448c52fdda27d2e5a5",
+      "reference": 22249,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "d1655",
+      "n": 1655,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\d1655.npz",
+      "sha256": "d2d171d1546896f95192a918aaa832bd59c4f67fc4a5dc8ab7129ea0749c233b",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\d1655.tsp",
+      "raw_sha256": "d0467ac6193c1fcc09038c40691f7cc8bd061004a6ebfaf443e2675e9211f384",
+      "reference": 62128,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "vm1748",
+      "n": 1748,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\vm1748.npz",
+      "sha256": "ff5f8fab4dc843e26fc27db9bb0d321e2f8c2475f6ac6a31b32e08be280cd7ae",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\vm1748.tsp",
+      "raw_sha256": "7f7ee48f6af398c0a95cfa985f638a185268789bb191d6d31161ebcd465c7ca0",
+      "reference": 336556,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "u1817",
+      "n": 1817,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\u1817.npz",
+      "sha256": "c6c33e4dc6f146d6d100b55c5c3f1dfd0fb54c5ab6a63ac4c1f7548db858367a",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\u1817.tsp",
+      "raw_sha256": "a91126f8908ae999bd9358ad43bf4b88c7298cdef19c67acbfe9b6819d1d56b0",
+      "reference": 57201,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    },
+    {
+      "id": "rl1889",
+      "n": 1889,
+      "path": "E:\\eohagent\\0921\\acceptance\\tsplib_large_20261114\\instances\\rl1889.npz",
+      "sha256": "83e8d78f781ccb519c7082869307e1a3441bea6fa8c7e9527335891d3f0b62d9",
+      "raw_path": "E:\\eohagent\\0921\\data\\raw\\tsplib\\rl1889.tsp",
+      "raw_sha256": "6be6b4e2d3e3a2c4119bd2248ee209d1c6856741291ffa6523e4d7feea94d2f8",
+      "reference": 316536,
+      "edge_weight_type": "EUC_2D",
+      "workers": 2,
+      "split": "test",
+      "evaluation_metric": "tsplib_original_distance_v1"
+    }
+  ],
+  "definition": "TSPLIB29 plus the agreed 31 ordinary EUC_2D cases, 262..1889 cities; excludes fixed-edge linhp318"
+}

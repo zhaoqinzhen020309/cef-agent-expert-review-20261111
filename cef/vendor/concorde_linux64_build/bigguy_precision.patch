@@ -1,0 +1,82 @@
+--- a/INCLUDE/bigguy.h
++++ b/INCLUDE/bigguy.h
+@@ -19,10 +19,10 @@
+ #include "util.h"
+ 
+ #undef CC_BIGGUY_LONG
+-#undef CC_BIGGUY_LONGLONG
++#define CC_BIGGUY_LONGLONG
+ 
+ #ifdef  CC_BIGGUY_LONGLONG
+-typedef long long CCbigguy;
++typedef __int128 CCbigguy;
+ #define CC_BIGGUY_BUILTIN
+ #endif
+ 
+@@ -36,8 +36,8 @@
+ #define CCbigguy_FRACBITS 32
+ #define CCbigguy_DUALSCALE (((CCbigguy) 1) << CCbigguy_FRACBITS)
+ #define CCbigguy_FRACPART(x) ((x) & (CCbigguy_DUALSCALE-1))
+-#define CCbigguy_MAXBIGGUY (((((CCbigguy) 1) << 62) - 1) + \
+-                            (((CCbigguy) 1) << 62))
++#define CCbigguy_MAXBIGGUY (((((CCbigguy) 1) << 126) - 1) + \
++                            (((CCbigguy) 1) << 126))
+ #define CCbigguy_MINBIGGUY (-CCbigguy_MAXBIGGUY)
+ #define CCbigguy_bigguytod(x) (((double) (x)) / ((double) CCbigguy_DUALSCALE))
+ #define CCbigguy_itobigguy(d) ((CCbigguy) ((d) * (double) CCbigguy_DUALSCALE))
+@@ -46,7 +46,14 @@
+ #define CCbigguy_cmp(x,y) (((x) < (y)) ? -1 : ((x) > (y)) ? 1 : 0)
+ #define CCbigguy_ZERO ((CCbigguy) 0)
+ #define CCbigguy_ONE ((CCbigguy) CCbigguy_DUALSCALE)
+-#define CCbigguy_addmult(x,y,m) ((*x) += (y)*(m))
++static inline void CCbigguy_checked_addmult(CCbigguy *x, CCbigguy y, int m)
++{
++    CCbigguy product, total;
++    if (__builtin_mul_overflow(y, (CCbigguy)m, &product) ||
++        __builtin_add_overflow(*x, product, &total)) abort();
++    *x = total;
++}
++#define CCbigguy_addmult(x,y,m) CCbigguy_checked_addmult(x,y,m)
+ #define CCbigguy_dtobigguy(d) ((CCbigguy) ((d) * (double) CCbigguy_DUALSCALE))
+ 
+ #else /* CC_BIGGUY_BUILTIN */
+--- a/BIGGUY/bigguy.c
++++ b/BIGGUY/bigguy.c
+@@ -82,26 +82,22 @@
+ 
+ int CCbigguy_swrite (CC_SFILE *f, CCbigguy x)
+ {
+-    if (CCutil_swrite_ushort (f, (unsigned short) ((x>>48)&0xffff))) return -1;
+-    if (CCutil_swrite_ushort (f, (unsigned short) ((x>>32)&0xffff))) return -1;
+-    if (CCutil_swrite_ushort (f, (unsigned short) ((x>>16)&0xffff))) return -1;
+-    if (CCutil_swrite_ushort (f, (unsigned short) (x&0xffff))) return -1;
+-
++    int shift;
++    for (shift=112; shift>=0; shift-=16)
++        if (CCutil_swrite_ushort(f, (unsigned short)(((unsigned __int128)x >> shift)&0xffff))) return -1;
+     return 0;
+ }
+ 
+ int CCbigguy_sread (CC_SFILE *f, CCbigguy *x)
+ {
+-    unsigned short y;
+-
+-    if (CCutil_sread_ushort (f, &y)) return -1;
+-    *x = ((CCbigguy) y) << 48;
+-    if (CCutil_sread_ushort (f, &y)) return -1;
+-    *x |= ((CCbigguy) y) << 32;
+-    if (CCutil_sread_ushort (f, &y)) return -1;
+-    *x |= ((CCbigguy) y) << 16;
+-    if (CCutil_sread_ushort (f, &y)) return -1;
+-    *x |= ((CCbigguy) y);
++    unsigned __int128 value=0;
++    unsigned short word;
++    int i;
++    for (i=0;i<8;i++) {
++        if (CCutil_sread_ushort(f,&word)) return -1;
++        value=(value<<16)|word;
++    }
++    *x=(CCbigguy)value;
+     return 0;
+ }
+ 

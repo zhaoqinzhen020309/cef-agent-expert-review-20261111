@@ -1,0 +1,61 @@
+{
+  "contract_id": "tsp_gls_minimal_seeded_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "distance_matrix",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\train_0000.npz",
+      "reference": 7.68771425883794,
+      "reference_kind": "optimal",
+      "sha256": "a3aceac81f77fd0947c6de11a4417c9d066b088cb879e1d1ca47759900535844",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0001",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\train_0001.npz",
+      "reference": 8.42171125554211,
+      "reference_kind": "optimal",
+      "sha256": "f65b0eb94a76b3b41e678d93f083d5a6d27bc57477da079ebc07712c2781c885",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0002",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\train_0002.npz",
+      "reference": 7.932177977255744,
+      "reference_kind": "optimal",
+      "sha256": "185e66d6556d16838e29190f2138f39a70eaa99bb77c3be687cab85041670178",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    }
+  ],
+  "kind": "tsp_gls",
+  "schema": "task_dataset_v1",
+  "split": "train"
+}

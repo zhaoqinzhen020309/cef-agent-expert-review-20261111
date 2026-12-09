@@ -1,0 +1,308 @@
+{
+  "contract_id": "fssp_resource_contract_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "processing_times",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "20_5",
+      "id": "ta005",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta005.npz",
+      "reference": 1235.0,
+      "reference_kind": "optimal",
+      "sha256": "852b6121dd034fd96bee332239ea39709f7205324776d01de7bae33605abce44",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta010",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta010.npz",
+      "reference": 1108.0,
+      "reference_kind": "optimal",
+      "sha256": "89521c29fd13b67e9118d9a4fe6b717dbdef9372196472e1f3d6e7f843100fc8",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta015",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta015.npz",
+      "reference": 1419.0,
+      "reference_kind": "optimal",
+      "sha256": "c575425d3e7d3c503b81c434dcf0bc6fa5b2ca55a16491bf9561a810d8191a10",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta020",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta020.npz",
+      "reference": 1591.0,
+      "reference_kind": "optimal",
+      "sha256": "02eab5f4e570a9ebcbae8e85bd39524d200449ec889b5f88f7b6afae2466d310",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta025",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta025.npz",
+      "reference": 2291.0,
+      "reference_kind": "optimal",
+      "sha256": "74d99dc20a1eeca3c356b8e0cd3cea6992d73d7c7535fc6274863fd4d65a361d",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta030",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta030.npz",
+      "reference": 2178.0,
+      "reference_kind": "optimal",
+      "sha256": "ed89cc1323aee86d6fe1c263344f1da6f1ed7bab57a542347424299a64281bbc",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta035",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta035.npz",
+      "reference": 2863.0,
+      "reference_kind": "optimal",
+      "sha256": "75c2f4302afc29c0404fb6eac419dbe781a5d6714ccd034abbbddc91a240b4df",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta040",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta040.npz",
+      "reference": 2782.0,
+      "reference_kind": "optimal",
+      "sha256": "382832b639ff8eadeaf5b184c1fd0db93857b608d2b6b5c7d354f06fc4601907",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta045",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta045.npz",
+      "reference": 2976.0,
+      "reference_kind": "optimal",
+      "sha256": "34ec9970fa6ed103b93bbd05653c2c40c72e590b7b883b2a80a776d404480356",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta050",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta050.npz",
+      "reference": 3065.0,
+      "reference_kind": "optimal",
+      "sha256": "3fb848d002599b0e53da9a03d6525a52eb4b0b365c83e4cbcd378a74f665ea42",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta055",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta055.npz",
+      "reference": 3610.0,
+      "reference_kind": "best_known",
+      "sha256": "720c54d9ce7f21a0a7c95265facadbaf60af7156a04cb58e9229110f2fd732c5",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta060",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta060.npz",
+      "reference": 3755.0,
+      "reference_kind": "best_known",
+      "sha256": "66a7843bb54882af276619013270584ecfb5b3381cb94fa4e85918b10d4be3e6",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta065",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta065.npz",
+      "reference": 5250.0,
+      "reference_kind": "optimal",
+      "sha256": "2346c0a381f84148e2d8d88bfac6ade4b489daff4e753c7505aa3556b18a44eb",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta070",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta070.npz",
+      "reference": 5322.0,
+      "reference_kind": "optimal",
+      "sha256": "6a8802adef4f12cb4ca75d360232ce5e16890738a4bd548931633ae8d0d4e67d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta075",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta075.npz",
+      "reference": 5467.0,
+      "reference_kind": "optimal",
+      "sha256": "b473478f30534140b880abb18794be26160a91644237548ec4d875721204aa15",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta080",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta080.npz",
+      "reference": 5845.0,
+      "reference_kind": "optimal",
+      "sha256": "caeea579f9bfb1606fe450c19580e41523d8c2b1759397d867178f5d6b949420",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta085",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta085.npz",
+      "reference": 6285.0,
+      "reference_kind": "best_known",
+      "sha256": "aafa137b218a88fd48ab04b2b61e5596bb9ef64e88ef87c1d5f5e71a682753ea",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta090",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta090.npz",
+      "reference": 6404.0,
+      "reference_kind": "optimal",
+      "sha256": "ae4073e0d459a0a9293eb09ed59b56b180eecb91fac10864f5d8eaa41ed9d716",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta095",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta095.npz",
+      "reference": 10524.0,
+      "reference_kind": "optimal",
+      "sha256": "08b9cdf709e80e422e4d875038264aae54c65365b2709a61e0a7018b2f2e1049",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta100.npz",
+      "reference": 10675.0,
+      "reference_kind": "optimal",
+      "sha256": "fce4a9d837a603a2a8f422b6f79d044bd508040b92b9621d31f4ae61aa092735",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta105",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta105.npz",
+      "reference": 11259.0,
+      "reference_kind": "optimal",
+      "sha256": "339ac3504852b23872ab22b3444f9077e0f232b81c8be971db53223bbf960728",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta110",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\fssp\\instances\\ta110.npz",
+      "reference": 11284.0,
+      "reference_kind": "optimal",
+      "sha256": "01cd1b461133eb03a637c04af0c6a2ff1bc68ea28a11ac8de5ac39d1b014c3f2",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    }
+  ],
+  "kind": "fssp",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

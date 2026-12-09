@@ -1,0 +1,1166 @@
+{
+  "contract_id": "fssp_standalone_v2__neh_gls_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "processing_times",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "20_5",
+      "id": "ta002",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta002.npz",
+      "reference": 1359.0,
+      "reference_kind": "optimal",
+      "sha256": "796bff3128453fe96fa7ca9e09e22e9ee9dcac142f15def4c8938afa71d8a3ef",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta012",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta012.npz",
+      "reference": 1659.0,
+      "reference_kind": "optimal",
+      "sha256": "4c4620dcf5c139146fe3dd4526ba517bdfc8e48143ecec40aca452fb09a33c68",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta022",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta022.npz",
+      "reference": 2099.0,
+      "reference_kind": "optimal",
+      "sha256": "f1535c26ae38225a251ecf4683d79afc33477e001ba3a7205fd5326f129d7aa0",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta032",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta032.npz",
+      "reference": 2834.0,
+      "reference_kind": "optimal",
+      "sha256": "baf5431d3bde2709743ea1aeec484f01e7ae0197c238d53756f33606d5fb9ac2",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta042",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta042.npz",
+      "reference": 2867.0,
+      "reference_kind": "optimal",
+      "sha256": "08b99632bcfccc8ac72eb5cf4f5a194014a7a2f63386a908dc1b702d4be99c56",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta052",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta052.npz",
+      "reference": 3699.0,
+      "reference_kind": "optimal",
+      "sha256": "046fde7920fb39bfb2c951abe82d339c4c282632cd1f3a82d1740a3be2442133",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta062",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta062.npz",
+      "reference": 5268.0,
+      "reference_kind": "optimal",
+      "sha256": "b17168eff1c3a1a868d488d75ceae91e2a30b0f24cec712d11e298acd46ba150",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta072",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta072.npz",
+      "reference": 5349.0,
+      "reference_kind": "optimal",
+      "sha256": "e714db3aeb1cd004c1cf0ee5de422ed9feb945b32a7e1a2b613ccf9e025b457d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta082",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta082.npz",
+      "reference": 6183.0,
+      "reference_kind": "optimal",
+      "sha256": "bc7ad69857478f42366682b1072b9dc23a2a9ea878e146596f234a3eaa58c9a6",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta092",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta092.npz",
+      "reference": 10480.0,
+      "reference_kind": "optimal",
+      "sha256": "6ef07e21d1446b36c26e336e04a7027252c840eeee9809997a2ca7a7dfeadc6d",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta102",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta102.npz",
+      "reference": 11160.0,
+      "reference_kind": "best_known",
+      "sha256": "ff0b97eaa5c7746c3070dc21e727d14577f614f4f5c539486356d4e02e893fee",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta003",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta003.npz",
+      "reference": 1081.0,
+      "reference_kind": "optimal",
+      "sha256": "3ffc3fc8a0e749656a167cd482f0204c1973bac1ea2114ded7a06b582715889b",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta013",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta013.npz",
+      "reference": 1496.0,
+      "reference_kind": "optimal",
+      "sha256": "dd04f0998cea92ceda95499e3d396eec72725dd5aa21ad57893abe2fcd757e2e",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta023",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta023.npz",
+      "reference": 2326.0,
+      "reference_kind": "optimal",
+      "sha256": "c1a0d097693ae4e8452916e7a0d77f85add7a399e938d243c17a8b227c67fad5",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta033",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta033.npz",
+      "reference": 2621.0,
+      "reference_kind": "optimal",
+      "sha256": "adad2b80f97eef172b83196dcc1d156ae3c8f6edb7395eeff96e891143dafa5c",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta043",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta043.npz",
+      "reference": 2839.0,
+      "reference_kind": "optimal",
+      "sha256": "c0798139bf015d4cc77f6c0d4eb13cafbc092796f69a76c73079e202ee08fd9b",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta053",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta053.npz",
+      "reference": 3640.0,
+      "reference_kind": "optimal",
+      "sha256": "71d42f16a29cc32c260945432853904964f242f812776dbb7c7bbfa77c317e2b",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta063",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta063.npz",
+      "reference": 5175.0,
+      "reference_kind": "optimal",
+      "sha256": "6d231ef35450f95bf4f21b170c732f7b30a74af84b7000144a014f039e25554d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta073",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta073.npz",
+      "reference": 5676.0,
+      "reference_kind": "optimal",
+      "sha256": "553575a6d61967f5f02469f299dcdc87b1a43ff3e7a88db3e227e33e613ad6e6",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta083",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta083.npz",
+      "reference": 6252.0,
+      "reference_kind": "optimal",
+      "sha256": "abcca0c35c4bb30293f95eb352ed6901de33b1f4df3661e2fb5d4f5ec2712632",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta093",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta093.npz",
+      "reference": 10922.0,
+      "reference_kind": "optimal",
+      "sha256": "4ed59972b7202af60d6409d2e633259346729ec7cdd585aa44b962aec1e75d83",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta103",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta103.npz",
+      "reference": 11281.0,
+      "reference_kind": "optimal",
+      "sha256": "a4731675d671666074829fbfbae7250672d29e66fa95a163b7885f3d56a7e192",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta004",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta004.npz",
+      "reference": 1293.0,
+      "reference_kind": "optimal",
+      "sha256": "0644df353a8efb0e7ea98827cf4cd79310daab65d52f19ae725eb4a5d9c697c3",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta014",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta014.npz",
+      "reference": 1377.0,
+      "reference_kind": "optimal",
+      "sha256": "1f1cb8519e8b850d3f31f5c6c99dc6548db1a81714bed5990c0d420eb49735b2",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta024",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta024.npz",
+      "reference": 2223.0,
+      "reference_kind": "optimal",
+      "sha256": "07d44628337cf19f09e5d827ef994c866644d1d44646d260426943c496cc17ef",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta034",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta034.npz",
+      "reference": 2751.0,
+      "reference_kind": "optimal",
+      "sha256": "9005fb857c6746bb6b938d709e5af7e2f01920f4a8a33bde6159e579b07fa356",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta044",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta044.npz",
+      "reference": 3063.0,
+      "reference_kind": "optimal",
+      "sha256": "8b116e64ec9201b573a0c4f0a8664695ee827af71fd23be7cd34726573133878",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta054",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta054.npz",
+      "reference": 3719.0,
+      "reference_kind": "best_known",
+      "sha256": "3b3890dcab16177ea78790a2c296a37ef0e04e6261bc066c31a333e6b5135666",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta064",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta064.npz",
+      "reference": 5014.0,
+      "reference_kind": "optimal",
+      "sha256": "5a325b5107a0dc0a9894407e28fdb60deca8a790278d24a704c6906a5cf926a0",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta074",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta074.npz",
+      "reference": 5781.0,
+      "reference_kind": "optimal",
+      "sha256": "ae06c097821f438dff05fd2be4ce7354a6ae508f575c3518db94843af94d43b8",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta084",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta084.npz",
+      "reference": 6254.0,
+      "reference_kind": "optimal",
+      "sha256": "9b0bda6a3e0616eb4edbac920a33bbceab7d2f05bb96f23483c898b68611eb1e",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta094",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta094.npz",
+      "reference": 10889.0,
+      "reference_kind": "optimal",
+      "sha256": "9186f259ff7a9284549728e63f0d10d7e95de584ac7821416e354ca2ed5d4d06",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta104",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta104.npz",
+      "reference": 11275.0,
+      "reference_kind": "optimal",
+      "sha256": "b1f8f2c70694d217edc88620ba9048c7da26460ba8fee0e07eec86d87a6d1778",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta005",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta005.npz",
+      "reference": 1235.0,
+      "reference_kind": "optimal",
+      "sha256": "852b6121dd034fd96bee332239ea39709f7205324776d01de7bae33605abce44",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta015",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta015.npz",
+      "reference": 1419.0,
+      "reference_kind": "optimal",
+      "sha256": "c575425d3e7d3c503b81c434dcf0bc6fa5b2ca55a16491bf9561a810d8191a10",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta025",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta025.npz",
+      "reference": 2291.0,
+      "reference_kind": "optimal",
+      "sha256": "74d99dc20a1eeca3c356b8e0cd3cea6992d73d7c7535fc6274863fd4d65a361d",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta035",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta035.npz",
+      "reference": 2863.0,
+      "reference_kind": "optimal",
+      "sha256": "75c2f4302afc29c0404fb6eac419dbe781a5d6714ccd034abbbddc91a240b4df",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta045",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta045.npz",
+      "reference": 2976.0,
+      "reference_kind": "optimal",
+      "sha256": "34ec9970fa6ed103b93bbd05653c2c40c72e590b7b883b2a80a776d404480356",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta055",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta055.npz",
+      "reference": 3610.0,
+      "reference_kind": "best_known",
+      "sha256": "720c54d9ce7f21a0a7c95265facadbaf60af7156a04cb58e9229110f2fd732c5",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta065",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta065.npz",
+      "reference": 5250.0,
+      "reference_kind": "optimal",
+      "sha256": "2346c0a381f84148e2d8d88bfac6ade4b489daff4e753c7505aa3556b18a44eb",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta075",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta075.npz",
+      "reference": 5467.0,
+      "reference_kind": "optimal",
+      "sha256": "b473478f30534140b880abb18794be26160a91644237548ec4d875721204aa15",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta085",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta085.npz",
+      "reference": 6285.0,
+      "reference_kind": "best_known",
+      "sha256": "aafa137b218a88fd48ab04b2b61e5596bb9ef64e88ef87c1d5f5e71a682753ea",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta095",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta095.npz",
+      "reference": 10524.0,
+      "reference_kind": "optimal",
+      "sha256": "08b9cdf709e80e422e4d875038264aae54c65365b2709a61e0a7018b2f2e1049",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta105",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta105.npz",
+      "reference": 11259.0,
+      "reference_kind": "optimal",
+      "sha256": "339ac3504852b23872ab22b3444f9077e0f232b81c8be971db53223bbf960728",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta007",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta007.npz",
+      "reference": 1234.0,
+      "reference_kind": "optimal",
+      "sha256": "9cc858894c64e92a54b85fb749ca97dd4b35a6f2e16d9c996142792229e4b046",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta017",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta017.npz",
+      "reference": 1484.0,
+      "reference_kind": "optimal",
+      "sha256": "4f0079ef3b847ddff31d22e891d75af38ce0b105b3599353f2c2216d417a5317",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta027",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta027.npz",
+      "reference": 2273.0,
+      "reference_kind": "optimal",
+      "sha256": "06b0fbadc2b44f6081b161293b68fc16eb1d80c05bdbb3f989a370d2cd005d0d",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta037",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta037.npz",
+      "reference": 2725.0,
+      "reference_kind": "optimal",
+      "sha256": "8fd19c847924b01fb26449bdfafa648c9841438e0b314c1ddde2891c26282c44",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta047",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta047.npz",
+      "reference": 3093.0,
+      "reference_kind": "optimal",
+      "sha256": "b6677e166fbd39f6634cdebcc513a150d97667c1938cfd394a0ac77b400e009d",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta057",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta057.npz",
+      "reference": 3704.0,
+      "reference_kind": "optimal",
+      "sha256": "46d5dd259e87d109dea55200e21cac1217c18188151d001782b6f8fc64cd1d2a",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta067",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta067.npz",
+      "reference": 5246.0,
+      "reference_kind": "optimal",
+      "sha256": "8782fef5550fff8578991b80fb6c19642bc91e46c06fbb8032c0a3a8ae6f1bf4",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta077",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta077.npz",
+      "reference": 5595.0,
+      "reference_kind": "optimal",
+      "sha256": "648ee2360422d2b2ce72cd306037b1ba46cf1a71aa716e9140a0dd28a2f846a6",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta087",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta087.npz",
+      "reference": 6223.0,
+      "reference_kind": "best_known",
+      "sha256": "ca39cbb13f5c3d556bcbc2da189928461f7817127872fc54c4a84565ab8f7d40",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta097",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta097.npz",
+      "reference": 10854.0,
+      "reference_kind": "optimal",
+      "sha256": "fed62b647249c85c462bb0e3cfde5f19aa9b458067d8c00975c2895d3a81040f",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta107",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta107.npz",
+      "reference": 11337.0,
+      "reference_kind": "optimal",
+      "sha256": "e7ba0cc59dda6d3e40a17e07e5e1be7c0db4ce54d5c723f7ace55fd8e3bf33eb",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta008",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta008.npz",
+      "reference": 1206.0,
+      "reference_kind": "optimal",
+      "sha256": "c470ab303a1b57d38483c363c6a5f775d9a3b2cc2c0f741e34c7a54d2150ed05",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta018",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta018.npz",
+      "reference": 1538.0,
+      "reference_kind": "optimal",
+      "sha256": "d849f28925e91b191dbebcca6cac41dab059f58ff1ead3eefd7cd45affa8bf8e",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta028",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta028.npz",
+      "reference": 2200.0,
+      "reference_kind": "optimal",
+      "sha256": "c4081eb88b59a06ee1becdb8891b0904ed71e212a59c834386d638c4b6d33839",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta038",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta038.npz",
+      "reference": 2683.0,
+      "reference_kind": "optimal",
+      "sha256": "98d65d157dcc10f33043719ff8da8a47ad3620c1c5c93435c9d89536fbcc9e2a",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta048",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta048.npz",
+      "reference": 3037.0,
+      "reference_kind": "optimal",
+      "sha256": "873934c861396e6bc3a201bb1fb2503a97b703d246a27d377aaf289a180fee30",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta058",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta058.npz",
+      "reference": 3691.0,
+      "reference_kind": "optimal",
+      "sha256": "ddd42c3a9ae04a2f178a1b45298a89abe276e6de26e69d031e01009e86f553f2",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta068",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta068.npz",
+      "reference": 5094.0,
+      "reference_kind": "optimal",
+      "sha256": "ddcff99ebc7ac9fca35c11ec9529a3587e94c0b168da4bb488566f8bcf5fcb65",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta078",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta078.npz",
+      "reference": 5617.0,
+      "reference_kind": "optimal",
+      "sha256": "a777814e15c42b929ddb9c9fd888520baa5c859832da8f3374742c10b85097c0",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta088",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta088.npz",
+      "reference": 6372.0,
+      "reference_kind": "best_known",
+      "sha256": "c9ac643d67844c2da1f1f14ff68113467de003b276cad6a56a7d72aa91726d62",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta098",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta098.npz",
+      "reference": 10730.0,
+      "reference_kind": "optimal",
+      "sha256": "f90a6e375c6f3d98d6ca078f54a80ee1a211efc1299380b931c0c0d01d8d4f06",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta108",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta108.npz",
+      "reference": 11301.0,
+      "reference_kind": "optimal",
+      "sha256": "40a8f721484e149b26ce2f36222ca5a2a74b3e2caffc18f75b21c7c99e44bd7e",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta009",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta009.npz",
+      "reference": 1230.0,
+      "reference_kind": "optimal",
+      "sha256": "5b91c35c16c1f81848f2e3409e8f681badacc7f9fc7c16b91079a3f39729c74d",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta019",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta019.npz",
+      "reference": 1593.0,
+      "reference_kind": "optimal",
+      "sha256": "aa95de4e59017e549beb95f9d4c805d4a25d042fc3d18e0f4936ea1cfadebe46",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta029",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta029.npz",
+      "reference": 2237.0,
+      "reference_kind": "optimal",
+      "sha256": "d383ca9436fa030138d0ebfbc9e2a207b568dd3f9aee6d9293313e6a3e11693d",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta039",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta039.npz",
+      "reference": 2552.0,
+      "reference_kind": "optimal",
+      "sha256": "16631330305e343f5f3cf6608cc1692a8208f07b916a98535a58e834f8a69d13",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta049",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta049.npz",
+      "reference": 2897.0,
+      "reference_kind": "optimal",
+      "sha256": "fb24dd35bf779fd03ca6909c155e9f9feb7446f8806c8b367c22348977567a40",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta059",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta059.npz",
+      "reference": 3741.0,
+      "reference_kind": "best_known",
+      "sha256": "ab6cdd72e0c96ffd7d929d045501d72c330a5d62d757fcaad81464794b68bf04",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta069",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta069.npz",
+      "reference": 5448.0,
+      "reference_kind": "optimal",
+      "sha256": "0ec8f6779b6e3ad2c19f69b2055dc4348ae49b6c375263902cf9b9101d4e4cfe",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta079",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta079.npz",
+      "reference": 5871.0,
+      "reference_kind": "optimal",
+      "sha256": "1c6a56882b8cb299c77108afbc1fbcfc4ac47d6522aed821c2b7ecf11c3a361d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta089",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta089.npz",
+      "reference": 6247.0,
+      "reference_kind": "best_known",
+      "sha256": "8259ec4d25ed1f8e3d5440d8de429e40226bb040186c52c7575881113f41f54d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta099",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta099.npz",
+      "reference": 10438.0,
+      "reference_kind": "optimal",
+      "sha256": "6d9083f7be3a5b7c1d4d731b98c4761095377b91e0f0fc802343330e5b25ffac",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta109",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta109.npz",
+      "reference": 11146.0,
+      "reference_kind": "optimal",
+      "sha256": "af7e87ac14a8af6d924493e9d73c5fe94a1887b8fbea51b02b29c47f043a9e39",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_5",
+      "id": "ta010",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta010.npz",
+      "reference": 1108.0,
+      "reference_kind": "optimal",
+      "sha256": "89521c29fd13b67e9118d9a4fe6b717dbdef9372196472e1f3d6e7f843100fc8",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_10",
+      "id": "ta020",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta020.npz",
+      "reference": 1591.0,
+      "reference_kind": "optimal",
+      "sha256": "02eab5f4e570a9ebcbae8e85bd39524d200449ec889b5f88f7b6afae2466d310",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "20_20",
+      "id": "ta030",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta030.npz",
+      "reference": 2178.0,
+      "reference_kind": "optimal",
+      "sha256": "ed89cc1323aee86d6fe1c263344f1da6f1ed7bab57a542347424299a64281bbc",
+      "size": 20,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_5",
+      "id": "ta040",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta040.npz",
+      "reference": 2782.0,
+      "reference_kind": "optimal",
+      "sha256": "382832b639ff8eadeaf5b184c1fd0db93857b608d2b6b5c7d354f06fc4601907",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_10",
+      "id": "ta050",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta050.npz",
+      "reference": 3065.0,
+      "reference_kind": "optimal",
+      "sha256": "3fb848d002599b0e53da9a03d6525a52eb4b0b365c83e4cbcd378a74f665ea42",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "50_20",
+      "id": "ta060",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta060.npz",
+      "reference": 3755.0,
+      "reference_kind": "best_known",
+      "sha256": "66a7843bb54882af276619013270584ecfb5b3381cb94fa4e85918b10d4be3e6",
+      "size": 50,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_5",
+      "id": "ta070",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta070.npz",
+      "reference": 5322.0,
+      "reference_kind": "optimal",
+      "sha256": "6a8802adef4f12cb4ca75d360232ce5e16890738a4bd548931633ae8d0d4e67d",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_10",
+      "id": "ta080",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta080.npz",
+      "reference": 5845.0,
+      "reference_kind": "optimal",
+      "sha256": "caeea579f9bfb1606fe450c19580e41523d8c2b1759397d867178f5d6b949420",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "100_20",
+      "id": "ta090",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta090.npz",
+      "reference": 6404.0,
+      "reference_kind": "optimal",
+      "sha256": "ae4073e0d459a0a9293eb09ed59b56b180eecb91fac10864f5d8eaa41ed9d716",
+      "size": 100,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_10",
+      "id": "ta100",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta100.npz",
+      "reference": 10675.0,
+      "reference_kind": "optimal",
+      "sha256": "fce4a9d837a603a2a8f422b6f79d044bd508040b92b9621d31f4ae61aa092735",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    },
+    {
+      "family": "200_20",
+      "id": "ta110",
+      "path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\data\\bundles\\v2\\fssp\\instances\\ta110.npz",
+      "reference": 11284.0,
+      "reference_kind": "optimal",
+      "sha256": "01cd1b461133eb03a637c04af0c6a2ff1bc68ea28a11ac8de5ac39d1b014c3f2",
+      "size": 200,
+      "source": {
+        "csv_sha256": "d316dd99d7939afe5143f4357c1804720c3341ce8f45dc5c83dc37f50670db28",
+        "url": "https://zenodo.org/records/4542886"
+      }
+    }
+  ],
+  "kind": "fssp",
+  "schema": "task_dataset_v1",
+  "split": "train"
+}

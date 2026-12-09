@@ -1,0 +1,7 @@
+{
+  "source": "D:\\Work\\0919\\runs\\pilot_fssp_v2\\nodes\\node_0001\\versions\\742ac0ed4ffaf221355e9ceb70e3a61dd5e5d55de6c2fb75811fda055ecc3e0f\\solver.py",
+  "source_sha256": "caf961bd3e52dc8d5bbecd2a8445c5f93b80dd25cdfc0963880a6059f85f226b",
+  "output_sha256": "090b4f3f71d6721bbc7b69b5673e83666094a4bb1511d6beb0cdce1ce4797914",
+  "change": "Replace scalar max-plus DP with exact prefix maximum scans; preserve insertion scores and search rules",
+  "complexity": "O(n*m) arithmetic and workspace per insertion; Python loops reduced from O(n*m) to O(m)"
+}

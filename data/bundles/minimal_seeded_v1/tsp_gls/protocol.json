@@ -1,0 +1,79 @@
+{
+  "blind": {
+    "commitment": "not_registered:no_blind_claim"
+  },
+  "data_root": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v1\\tsp_gls",
+  "metadata": {
+    "original_baseline": "D:\\Work\\0919\\problems\\tsp_gls\\problem.py",
+    "parent_protocol": "D:\\Work\\0919\\data\\bundles\\minimal_v1\\tsp_gls\\protocol.json",
+    "target_gap_percent": 0.2,
+    "validation_seen_historically": true,
+    "acceptance_scope": "fixed_minimal_validation_only",
+    "full_validation_requested": false,
+    "warm_start": {
+      "status": "TRAINING_SELECTED",
+      "name": "optimized_ils",
+      "source": {
+        "path": "D:\\Work\\0919\\runs\\minimal_controls_v2\\candidates\\tsp_gls\\optimized_ils\\solver.py",
+        "sha256": "cf62b840e5d812cbf21f0a8415a6c211888d9a74481ffcefa61d67dd6cd25290",
+        "origin": "D:\\Work\\0919\\problems\\tsp_gls\\engineering_controls\\historical_ils_optimized.py"
+      },
+      "training_gap_percent": 0.19031142469389342,
+      "validation_used_for_selection": false
+    },
+    "baseline_interpretation": "training-selected engineering seed, shared by every compared search method"
+  },
+  "protocol_id": "tsp_gls_minimal_seeded_v1",
+  "task": {
+    "baseline_path": "D:\\Work\\0919\\problems\\tsp_gls\\minimal_seed_v1\\solver.py",
+    "description": "Minimize the cost of a symmetric TSP Hamiltonian cycle. Return a permutation of all nodes. Input is the original distance matrix. Deadline is an absolute time.time timestamp; return before it. Initialization, local search, perturbation, acceptance and restart may be redesigned. Costs and feasibility are computed externally.",
+    "entry_contract": {
+      "class_name": "SearchStrategy",
+      "input_kind": "array",
+      "method_name": "solve",
+      "output_kind": "permutation",
+      "parameters": [
+        "self",
+        "distance_matrix",
+        "deadline",
+        "iteration_limit",
+        "seed"
+      ]
+    },
+    "evaluator_module": "agent_ahd.evaluators.manifest_evaluator",
+    "name": "tsp_gls",
+    "operating_spec": {
+      "deployment_family": "fixed TSPLIB29; integer distances with ties",
+      "design_size": 100,
+      "max_input_size": 1000
+    }
+  },
+  "train": {
+    "family_by_instance": {
+      "train_0000": "random_euclidean_tsp100",
+      "train_0001": "random_euclidean_tsp100",
+      "train_0002": "random_euclidean_tsp100"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "train_0000",
+      "train_0001",
+      "train_0002"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v1\\tsp_gls\\train.json"
+  },
+  "validation": {
+    "family_by_instance": {
+      "eil51": "eil",
+      "kroA100": "kroa",
+      "ch150": "ch"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "eil51",
+      "kroA100",
+      "ch150"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v1\\tsp_gls\\validation.json"
+  }
+}

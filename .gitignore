@@ -1,0 +1,10 @@
+.env
+.env.*
+.venv/
+.baseline-venv/
+.tools/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+runs/

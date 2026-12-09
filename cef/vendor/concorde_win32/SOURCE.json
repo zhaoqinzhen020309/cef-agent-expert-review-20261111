@@ -1,0 +1,159 @@
+{
+  "concorde_source": "https://www.math.uwaterloo.ca/tsp/concorde/downloads/codes/win/concorde1.1.exe",
+  "python_source": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-win32.zip",
+  "label": "Concorde GUI 1.1 native libraries; Python 3.11.9 embedded Win32",
+  "files": [
+    {
+      "path": "lib/license.txt",
+      "sha256": "70b668023ead31359fa3aae604fd70abe0479a260d0cfd21dc384bf389f087e2"
+    },
+    {
+      "path": "lib/MSVCP70.dll",
+      "sha256": "9255c60b194cf849f3db54587627e1b8fce10c88875748642b58ee8e27e22536"
+    },
+    {
+      "path": "lib/MSVCR70.dll",
+      "sha256": "f68e4cdbc879423ea47d763a6768567f5f8063924f13a74239750c13fa8d168a"
+    },
+    {
+      "path": "lib/QSConcorde.dll",
+      "sha256": "df24c21ebea34913fcecdcc5b172b50f934d36447eaf3eafff3e069deaaad596"
+    },
+    {
+      "path": "lib/QSopt.dll",
+      "sha256": "11435542893dc499e6be5836e00be2193ec15b0e54ce7e83dec0ac3ed9571bdc"
+    },
+    {
+      "path": "python32/_asyncio.pyd",
+      "sha256": "06e8fbe984c071aba8afd4295c51118ea130b434c8ca5a0b1f5ce3ba153e791b"
+    },
+    {
+      "path": "python32/_bz2.pyd",
+      "sha256": "f2f775916f24d7b949b68d460fd34cdc86825f542b3d6207733b84106cb43e2e"
+    },
+    {
+      "path": "python32/_ctypes.pyd",
+      "sha256": "157f928b0bf79b7cab8f67b5ccaefee6cfd81e8d417eac77ac830b173488f997"
+    },
+    {
+      "path": "python32/_decimal.pyd",
+      "sha256": "82da78dd1a701e5d3560db1c9b5069d7eb55918a7ea84ccaa8e9706220866185"
+    },
+    {
+      "path": "python32/_elementtree.pyd",
+      "sha256": "3db741bea8eee095b889bdcf55e2457adffd87557259000c5e2b08b531ceff72"
+    },
+    {
+      "path": "python32/_hashlib.pyd",
+      "sha256": "c6cb5b01ac5f2c18d99540960855bef93ef177557c3d73cb8599186d4a08c130"
+    },
+    {
+      "path": "python32/_lzma.pyd",
+      "sha256": "03da5f3cfbd22c024bc30623123d6eb200d8cd51fd6911a26dba9c6bd742dfdc"
+    },
+    {
+      "path": "python32/_msi.pyd",
+      "sha256": "e1f91426e42d96edd5b3bf74527f9d9fcf98b493adb8f7877d4d3e3faafd3b27"
+    },
+    {
+      "path": "python32/_multiprocessing.pyd",
+      "sha256": "91758225ea7c110ff703214a5e20ef6109e34373477a668aae3ecf565695f452"
+    },
+    {
+      "path": "python32/_overlapped.pyd",
+      "sha256": "0ace22e9c30f9ab3ab7f292e17949fdfd3e7f0d4121464bea2aa7170eee8d289"
+    },
+    {
+      "path": "python32/_queue.pyd",
+      "sha256": "1cc522afa8efd21280af65ac3015c1439cc6654ecc88053dd76a491ec1a3fbe4"
+    },
+    {
+      "path": "python32/_socket.pyd",
+      "sha256": "f819d0444aeff705aea0f011f3787a04220f426eef0130a899b84d4848f78627"
+    },
+    {
+      "path": "python32/_sqlite3.pyd",
+      "sha256": "2142af38192bd79dad5c0d41626f198e0af18fb74ed5df84e74e715bcb21bfaa"
+    },
+    {
+      "path": "python32/_ssl.pyd",
+      "sha256": "b48adf6f1286a0f2dd8a4442fe8a2200db7addd8400dfe99080556f815d40cff"
+    },
+    {
+      "path": "python32/_uuid.pyd",
+      "sha256": "5ca04e3c06ccae8e63afa25f9acc0df1f28afe6bf97e4d1995dee68e3af7141d"
+    },
+    {
+      "path": "python32/_zoneinfo.pyd",
+      "sha256": "36162dc92c0f9da6f9f6975681097435e3f7b18a14a284adf37299858b92d97e"
+    },
+    {
+      "path": "python32/libcrypto-3.dll",
+      "sha256": "7de51a1913ca3b10027f83d99ccccb166d6a3c06ca5d6358f260342dbacdbf6a"
+    },
+    {
+      "path": "python32/libffi-8.dll",
+      "sha256": "b982741576a050860c3f3608c7b269dbd35ab296429192b8afa53f1f190069c0"
+    },
+    {
+      "path": "python32/libssl-3.dll",
+      "sha256": "b777ccc04c05ca5b0a6ff68e6c46ad9837dc02311ee132ad6a81910f4a1ed54f"
+    },
+    {
+      "path": "python32/LICENSE.txt",
+      "sha256": "e502c6b880ff58d614901495a9009c136539cd0b1e2a2abb8fc00b934c203419"
+    },
+    {
+      "path": "python32/pyexpat.pyd",
+      "sha256": "b1a9d71229caeeed9dcdc5f20e05e1c58e484bc120cc640bffd2977a4841065b"
+    },
+    {
+      "path": "python32/python.cat",
+      "sha256": "2849892e62cfd5116e2c991192a01e6e25dead045ca702823f31903fc927f602"
+    },
+    {
+      "path": "python32/python.exe",
+      "sha256": "e60592888c3128132df3489a2462716bb268063bfe3564bfe1f2f3dbe9ceafd1"
+    },
+    {
+      "path": "python32/python3.dll",
+      "sha256": "4e5d4e72033eda5cd5e6e30e6ddaed4f4ff82c41f3ea89ffce2e9fb7d7b9f370"
+    },
+    {
+      "path": "python32/python311._pth",
+      "sha256": "2e49845005576acc75d1fa54ca0aa29589c2714499a4d8d8122cb342b14ca446"
+    },
+    {
+      "path": "python32/python311.dll",
+      "sha256": "4c70503cd8ec785604eae405d0e59aaf649b6a62d284deccebeaa51da47d6c6c"
+    },
+    {
+      "path": "python32/python311.zip",
+      "sha256": "9c4b0eefae058b482905b78756f73156e8b19e84a32785389dcb116f74b31a43"
+    },
+    {
+      "path": "python32/pythonw.exe",
+      "sha256": "a527542852595dd7c80455f9ad5f995585928345e7fb548e94f51150d72e5fd3"
+    },
+    {
+      "path": "python32/select.pyd",
+      "sha256": "2af9f8340f380b51dc0673d5e458caf3e56f3a395f6884962c71f9293391c70b"
+    },
+    {
+      "path": "python32/sqlite3.dll",
+      "sha256": "784987eff3300ace9b9cc4c4aae06b647d925c15b811953f0b6281272157478f"
+    },
+    {
+      "path": "python32/unicodedata.pyd",
+      "sha256": "d3dce2bf827156d0b94a78059f1c2504e8337b90b23f758a125fa38e047fe684"
+    },
+    {
+      "path": "python32/vcruntime140.dll",
+      "sha256": "70dd90f6ee01854cecf18b1b6d1dfbf30d33c5170ba07ad8b64721f0bdcc235e"
+    },
+    {
+      "path": "python32/winsound.pyd",
+      "sha256": "b414123d3e9f7e25d35f1d5fac501dea9d66cd3c406ed4db77df182f11afdb8a"
+    }
+  ]
+}

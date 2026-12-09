@@ -1,0 +1,97 @@
+{
+  "contract_id": "cvrp_minimal_seeded_v2",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "mapping",
+    "method_name": "solve",
+    "output_kind": "routes",
+    "parameters": [
+      "self",
+      "instance",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "size_band_0",
+      "id": "X-n101-k25",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\cvrp\\instances\\X-n101-k25.npz",
+      "reference": 27591.0,
+      "reference_kind": "best_known",
+      "sha256": "682fd32a0c052d337cd552395fd8abbd25eb4bbfce37f32442a2430fa3b978ba",
+      "size": 101,
+      "source": {
+        "bytes": 2244,
+        "downloaded_at_utc": "2026-09-18T14:29:49Z",
+        "sha256": "38ba943084fc5ef2e7e681bfad2c926ec93c5870dbe2d180cc02b08f748113cb",
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n101-k25.vrp"
+      }
+    },
+    {
+      "family": "size_band_1",
+      "id": "X-n219-k73",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\cvrp\\instances\\X-n219-k73.npz",
+      "reference": 117595.0,
+      "reference_kind": "best_known",
+      "sha256": "638d124691211fa5bfb73e218d19ec7f10263b47826181d3e34418926c87dac3",
+      "size": 219,
+      "source": {
+        "bytes": 4593,
+        "downloaded_at_utc": "2026-09-18T14:33:39Z",
+        "sha256": "36099c8e8dcfa8318b1fdf7601aa0449ffdf45f4cc08ae6b65200637a59aa31b",
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n219-k73.vrp"
+      }
+    },
+    {
+      "family": "size_band_2",
+      "id": "X-n420-k130",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\cvrp\\instances\\X-n420-k130.npz",
+      "reference": 107798.0,
+      "reference_kind": "best_known",
+      "sha256": "7fdb30291a08ebd6bb0a1a73b97148981adcc698f93f71a1cb6bbe85e049ba17",
+      "size": 420,
+      "source": {
+        "bytes": 8422,
+        "downloaded_at_utc": "2026-09-18T14:34:15Z",
+        "sha256": "a015956fd982706c909004a8ee9a7b78ec75d53c2681f6e22a77d9ac12772cfa",
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n420-k130.vrp"
+      }
+    },
+    {
+      "family": "size_band_3",
+      "id": "X-n655-k131",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\cvrp\\instances\\X-n655-k131.npz",
+      "reference": 106780.0,
+      "reference_kind": "best_known",
+      "sha256": "e17ee85b0a092a8dd4f90d5b8efff2d1843bf3f3857562a4e62f2326805ac1a8",
+      "size": 655,
+      "source": {
+        "bytes": 13128,
+        "downloaded_at_utc": "2026-09-18T14:34:28Z",
+        "sha256": "25a6970b0f43fccb94ce2735c78e4951d0b9b0b6924d8fb8f31b5d2e62721fb4",
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n655-k131.vrp"
+      }
+    },
+    {
+      "family": "size_band_4",
+      "id": "X-n819-k171",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\cvrp\\instances\\X-n819-k171.npz",
+      "reference": 158121.0,
+      "reference_kind": "best_known",
+      "sha256": "bc6c3220e523178580ce08c20b50d5b6c7274b144ab9ecb39c856b646203f212",
+      "size": 819,
+      "source": {
+        "bytes": 16956,
+        "downloaded_at_utc": "2026-09-18T14:36:03Z",
+        "sha256": "2b1f92252f985d6f707684ddd138cc21d23d808d55fa781c133e1172c0942924",
+        "url": "https://raw.githubusercontent.com/PyVRP/Instances/7474b068a8effa7f39448b241314b615c9271525/CVRP/X-n819-k171.vrp"
+      }
+    }
+  ],
+  "kind": "cvrp",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

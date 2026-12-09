@@ -1,0 +1,8 @@
+Copyright:
+      David Appletgate, 
+      Robert Bixby, 
+      Vasek Chvatal
+      William Cook, 
+      Monika Mevenkamp
+
+All rights are reserved by the authors.

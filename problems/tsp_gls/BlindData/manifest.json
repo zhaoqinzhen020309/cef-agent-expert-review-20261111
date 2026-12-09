@@ -1,0 +1,14 @@
+{
+  "protocol_id": "tsp_gls_blind_tsplib_v1",
+  "distance_semantics": "canonical TSPLIB EDGE_WEIGHT_TYPE and EDGE_WEIGHT_FORMAT",
+  "instances": [
+    {"name": "ulysses16.tsp", "optimum": 6859.0, "family": "geo_small"},
+    {"name": "fri26.tsp", "optimum": 937.0, "family": "explicit_small"},
+    {"name": "bayg29.tsp", "optimum": 1610.0, "family": "explicit_small"},
+    {"name": "att48.tsp", "optimum": 10628.0, "family": "att_medium"},
+    {"name": "gr96.tsp", "optimum": 55209.0, "family": "geo_medium"},
+    {"name": "tsp225.tsp", "optimum": 3916.0, "family": "euclidean_large"},
+    {"name": "a280.tsp", "optimum": 2579.0, "family": "euclidean_large"},
+    {"name": "pcb442.tsp", "optimum": 50778.0, "family": "euclidean_large"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "evidence_type": "human_engineering_control_not_agent_discovery",
+  "selected_by": "mean_training_gap_only",
+  "selection_candidates": [
+    "ig_batch_8",
+    "ig_batch_24"
+  ],
+  "selected": "ig_batch_24",
+  "source_sha256": "bab5bc43b78eb067a6c500fbfb30dbc98582703334156c422e7cc4e76bf0cfb4",
+  "budget": {
+    "n_instances": 11,
+    "time_limit": 10,
+    "ite_max": 1000,
+    "seeds": [
+      68001,
+      68002
+    ]
+  },
+  "training_gap_percent": 0.6263672475654716,
+  "validation_status": "NOT_RUN",
+  "algorithm_family": "Iterated Greedy; local implementation, not published-code reproduction",
+  "reference": "https://doi.org/10.1016/j.ejor.2005.12.009",
+  "whole_solver_auxiliary_space": "O(B*n*m), bounded batch B=24; input O(n*m)",
+  "batch_equivalence": "same random job order and first-improvement tie handling as scalar insertion LS"
+}

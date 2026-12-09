@@ -1,0 +1,854 @@
+{
+  "contract_id": "tsp_gls_standalone_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "distance_matrix",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0000.npz",
+      "reference": 7.68771425883794,
+      "reference_kind": "optimal",
+      "sha256": "a3aceac81f77fd0947c6de11a4417c9d066b088cb879e1d1ca47759900535844",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0001",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0001.npz",
+      "reference": 8.42171125554211,
+      "reference_kind": "optimal",
+      "sha256": "f65b0eb94a76b3b41e678d93f083d5a6d27bc57477da079ebc07712c2781c885",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0002",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0002.npz",
+      "reference": 7.932177977255744,
+      "reference_kind": "optimal",
+      "sha256": "185e66d6556d16838e29190f2138f39a70eaa99bb77c3be687cab85041670178",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0003",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0003.npz",
+      "reference": 7.561385850620926,
+      "reference_kind": "optimal",
+      "sha256": "3a29c08dd5c45d5545b679c7b13868c06bb64d2fa3a532199e9380eb590a715d",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0004",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0004.npz",
+      "reference": 8.039041891411866,
+      "reference_kind": "optimal",
+      "sha256": "2fa6f49c8c55f3435a3ae758996eafd91653a68ebdb219772f69877415d5e079",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0005",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0005.npz",
+      "reference": 7.729080940975604,
+      "reference_kind": "optimal",
+      "sha256": "ddddebf490a9f5c91ce0701e79e3be3931aa884c5a6d592dd0264f8e467f9ae2",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0006",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0006.npz",
+      "reference": 7.448029800005175,
+      "reference_kind": "optimal",
+      "sha256": "907672e02b0c70382919b4b75623f74f2783a4cf0e1ca89dce81d28396ed13c9",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0007",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0007.npz",
+      "reference": 7.282976372922648,
+      "reference_kind": "optimal",
+      "sha256": "c376c5c72818ed154702d2611a75366040f1a0785c096e7cb745d58552216e40",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0008",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0008.npz",
+      "reference": 7.572886154350231,
+      "reference_kind": "optimal",
+      "sha256": "f383122b7d8d48d19a0a859642dc55147c5cf475f3aa77c76acb59f30cdc2a26",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0009",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0009.npz",
+      "reference": 7.641729279764908,
+      "reference_kind": "optimal",
+      "sha256": "95516cb8f7da2e4fdd8317cc71553d9b5265f01daee72889cfd6a200208ac913",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0010",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0010.npz",
+      "reference": 7.6398982982375525,
+      "reference_kind": "optimal",
+      "sha256": "1f69377b11b4b4c8dc16a38318228db652e17f4d4157b20fd4859ccab49ba712",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0011",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0011.npz",
+      "reference": 7.344471691663174,
+      "reference_kind": "optimal",
+      "sha256": "45acbfe39bda29c49f1c3817d178ee9b0fba8cbaf9f152ee13c9a451eef7c7c4",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0012",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0012.npz",
+      "reference": 7.818692751086347,
+      "reference_kind": "optimal",
+      "sha256": "289cf187d64325b77c9d36fe31a73ece0f34228c7a77e1127f07d2cc99061b38",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0013",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0013.npz",
+      "reference": 7.702289929346654,
+      "reference_kind": "optimal",
+      "sha256": "4acafbdb70bdfec6e6d6055fafc32ecd5a5d8df188c443bdc1f2a005a61cf4b2",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0014",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0014.npz",
+      "reference": 7.57775473204889,
+      "reference_kind": "optimal",
+      "sha256": "9915b97f19833f1f0e686f60bb413caf0c366e6d39d28b4b8ae75931dae8b519",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0015",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0015.npz",
+      "reference": 7.658484011186273,
+      "reference_kind": "optimal",
+      "sha256": "79a2c1d7db6e12fd03430255486a85bd3da7c279ca12d862b1d08fdc58691156",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0016",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0016.npz",
+      "reference": 7.860033952024719,
+      "reference_kind": "optimal",
+      "sha256": "608966fffbc2a2290ec16b995a616ce8b7c23c294aeca83a4e1ea08da7c1bb84",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0017",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0017.npz",
+      "reference": 7.424606329216049,
+      "reference_kind": "optimal",
+      "sha256": "0f39a6aa2a39374f61f5f00adafd721956e60b2997b77dc13072fe5c5143bac5",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0018",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0018.npz",
+      "reference": 8.044463418847316,
+      "reference_kind": "optimal",
+      "sha256": "e13bb4b5674c1700d3006dc0ea5b6c99967ed6bffa11e81b6efefa8575169e4a",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0019",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0019.npz",
+      "reference": 7.958255285008137,
+      "reference_kind": "optimal",
+      "sha256": "3a032c25ed55c52107211d2c9612a91c70487311b5821efd47c7cbc41f25699f",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0020",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0020.npz",
+      "reference": 7.72672135324206,
+      "reference_kind": "optimal",
+      "sha256": "f9e6bb74b2607622d8609e53ef7d11fbe7e413daad0f91de7416aa264e59e6dc",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0021",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0021.npz",
+      "reference": 7.571471349116092,
+      "reference_kind": "optimal",
+      "sha256": "f4a27bcf2163adefbc729d142c07b953d5a6531e4ab072a5d4387b8ad5571e2a",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0022",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0022.npz",
+      "reference": 7.766638935783451,
+      "reference_kind": "optimal",
+      "sha256": "5d5b3cb22da821158702a55307c9af9d9f53331ee765b246c7f6c6e52fcf4804",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0023",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0023.npz",
+      "reference": 7.803825380095805,
+      "reference_kind": "optimal",
+      "sha256": "c766bd1dfcb35def0b6a23d4afc33dc70811c50e748d1055179411be2e26f075",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0024",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0024.npz",
+      "reference": 7.758951622483159,
+      "reference_kind": "optimal",
+      "sha256": "64b2b742fd60197e90a4eae8a8a914ad5ed294f7d147cca782e0982e91b993de",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0025",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0025.npz",
+      "reference": 7.364361701124892,
+      "reference_kind": "optimal",
+      "sha256": "e7b76ed9499f99ef6ea63c24c4594f79369b6c4ae3b143175ebdd536d7781135",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0026",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0026.npz",
+      "reference": 8.05396194058715,
+      "reference_kind": "optimal",
+      "sha256": "9bbded0c98d643e0a6da86a8edd54150f020bb340e5c7179703de33791a3e7c1",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0027",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0027.npz",
+      "reference": 7.885150144307851,
+      "reference_kind": "optimal",
+      "sha256": "f889defb303decbf090ad883b073dcf044a272a567eca9b0375fba435ad3343b",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0028",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0028.npz",
+      "reference": 7.958602295779249,
+      "reference_kind": "optimal",
+      "sha256": "6ea5e26d5f06041884136eb394d3c87762d78c5d8ad59e3bce83b98f44e99911",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0029",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0029.npz",
+      "reference": 8.14897072181612,
+      "reference_kind": "optimal",
+      "sha256": "b47b1257271d8ce3340538958ee55d36a486f0a6d3cff48951b9a084ddc116a5",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0030",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0030.npz",
+      "reference": 7.386804827207458,
+      "reference_kind": "optimal",
+      "sha256": "f2c19d6f5586c8494b9684e4a1a5bd773687168dd86940be0749cdb3c8d15e76",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0031",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0031.npz",
+      "reference": 7.905630981618968,
+      "reference_kind": "optimal",
+      "sha256": "907987be5175ff79b1b191a7555356f0cff39c1880e72907ac196dbdb34c3d74",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0032",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0032.npz",
+      "reference": 8.002135138757758,
+      "reference_kind": "optimal",
+      "sha256": "be5b3d4b7c64ce83ad0a5b64e566c30e9ef0e6b7af015c4fad050512d22cae8d",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0033",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0033.npz",
+      "reference": 7.7723132207032135,
+      "reference_kind": "optimal",
+      "sha256": "fe845de177237800046b10d5af985e3a2aa7b46f06bc3f6700cb1b85f1a33331",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0034",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0034.npz",
+      "reference": 7.790163841332145,
+      "reference_kind": "optimal",
+      "sha256": "82eb2e456384b8bdb2b60a6004040e8a48f469fd927d1ee900340b315e2e8294",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0035",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0035.npz",
+      "reference": 7.904173095566785,
+      "reference_kind": "optimal",
+      "sha256": "37db88ff716e175782ff521240f60275d129c92d461cfb583138c6dc99945e35",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0036",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0036.npz",
+      "reference": 7.599118345232359,
+      "reference_kind": "optimal",
+      "sha256": "a7bc54d60fa86a92461cd19c0c9449d7d6cc3a98edc2ad6022afc59547c931ba",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0037",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0037.npz",
+      "reference": 7.288200073712,
+      "reference_kind": "optimal",
+      "sha256": "97a3368d3912ea4d29e79dfb800da5152cba500b44db48988e5b84f491c95789",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0038",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0038.npz",
+      "reference": 7.634956024320582,
+      "reference_kind": "optimal",
+      "sha256": "f2562da36d42d8d8fed6e9c852beaedaacf7e62d104f18a2c75e8757e447159e",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0039",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0039.npz",
+      "reference": 7.854444814748222,
+      "reference_kind": "optimal",
+      "sha256": "e247eb8aefb1c1f7c95d981abc371b54d17d89ed87c363a044aa6a110db254eb",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0040",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0040.npz",
+      "reference": 7.863401174494667,
+      "reference_kind": "optimal",
+      "sha256": "9e5a7a9afcbb1b28a6f045ac1b25b9f85609a26afc5764c5b743ae417e8587e4",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0041",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0041.npz",
+      "reference": 7.99815912518568,
+      "reference_kind": "optimal",
+      "sha256": "661a490150218f9f8b8c39fe6813d9ac0db83cba3110569470d58e9393147133",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0042",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0042.npz",
+      "reference": 7.66230987899644,
+      "reference_kind": "optimal",
+      "sha256": "06d78569af613b0537c884c23979f3b839d96f2058f1537d91b8581a03d3276f",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0043",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0043.npz",
+      "reference": 7.431415073057343,
+      "reference_kind": "optimal",
+      "sha256": "5117880dfc8ecc12e72c03fd26c9ed30b165a0cc7e7fff12b50485a2054b9f40",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0044",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0044.npz",
+      "reference": 7.987959485537303,
+      "reference_kind": "optimal",
+      "sha256": "812ca161579386c08aabbc1f1b5c9829cb8b5d15edeea73c1333d070ea5e5646",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0045",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0045.npz",
+      "reference": 7.990962832936504,
+      "reference_kind": "optimal",
+      "sha256": "820508eafb6aa82df1278882dee6bcec70ea7593b741225ef192e0e6d5d367fd",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0046",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0046.npz",
+      "reference": 8.041342640445011,
+      "reference_kind": "optimal",
+      "sha256": "1233bdf5600e4bbd0cb87d02d92e7b61852e7dea36208a8db60ad97763db7916",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0047",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0047.npz",
+      "reference": 7.868888091855036,
+      "reference_kind": "optimal",
+      "sha256": "e477d7d18938267a9eb3b4df2899907fc4880c50b08de2d31ee05adbf09ff69e",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0048",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0048.npz",
+      "reference": 7.854435807182125,
+      "reference_kind": "optimal",
+      "sha256": "7504a2643e2be652405bd50b827b815746ba63278da029e539926e2fa29aee8d",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0049",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0049.npz",
+      "reference": 7.808501122617056,
+      "reference_kind": "optimal",
+      "sha256": "f78ff987d26d978ff3d2015f65ad330c07d96530c85efad8098d4c7ac165de9c",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0050",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0050.npz",
+      "reference": 8.078951327709929,
+      "reference_kind": "optimal",
+      "sha256": "64ebc6791f3d102eecddb7393eb6d28ca2800393f351f70897ed8446cc8c0660",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0051",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0051.npz",
+      "reference": 7.556817961400586,
+      "reference_kind": "optimal",
+      "sha256": "c0609fba2518c74db2666a8e58a31b24cbef67dd57a3f5699d51c09736e49e82",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0052",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0052.npz",
+      "reference": 7.80166046970334,
+      "reference_kind": "optimal",
+      "sha256": "9e63057645b0e6cc08ced1554d716aa5a91b4a450fc1397ba17012a369fbab83",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0053",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0053.npz",
+      "reference": 7.6411322171731,
+      "reference_kind": "optimal",
+      "sha256": "ca1f01e357dbf5306824959f1ab0f210d9467a41a548c381507c26223a4832d3",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0054",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0054.npz",
+      "reference": 7.696177257543447,
+      "reference_kind": "optimal",
+      "sha256": "8273887ff333e2aa43820f560881956f2894a6d958322b13da2d282aab85f722",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0055",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0055.npz",
+      "reference": 7.96505913495729,
+      "reference_kind": "optimal",
+      "sha256": "ab03139fcb4b3dae9349bad3041e7b518e28c95e22267bc76893445b56d35c72",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0056",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0056.npz",
+      "reference": 7.589033567904092,
+      "reference_kind": "optimal",
+      "sha256": "fe2cefa61a984ee7915346240a672dd4a1003ce5a746166d8b69b1d47dba4c55",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0057",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0057.npz",
+      "reference": 7.826702753954723,
+      "reference_kind": "optimal",
+      "sha256": "678412a84475a737652facf056cf2faae97dc2eff59912ffbfb88091964924eb",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0058",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0058.npz",
+      "reference": 7.966003480386063,
+      "reference_kind": "optimal",
+      "sha256": "639af9689036bc639bd09401868cbb59a400d8da59e2bb641a07f5105a3dbeec",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0059",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0059.npz",
+      "reference": 7.582060121118401,
+      "reference_kind": "optimal",
+      "sha256": "16def26ad456af4ff1b338d9a4312baa850a266159b8cf989f7ba8bb73f0ff7d",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0060",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0060.npz",
+      "reference": 7.814936300008659,
+      "reference_kind": "optimal",
+      "sha256": "9d7aa3d2787419051730a6d1bee02bbb32317a3dd462f8d58d1f13f094a6c525",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0061",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0061.npz",
+      "reference": 7.72806554719411,
+      "reference_kind": "optimal",
+      "sha256": "d11fc0860ea6fadab3172da113174289e55dbb684d62a5665d7937ef936d5d8d",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0062",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0062.npz",
+      "reference": 7.729945802903867,
+      "reference_kind": "optimal",
+      "sha256": "b31693154356a6baaef0a5a4be99160bd109e8a65c8547c9f285774abcff06fd",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    },
+    {
+      "family": "random_euclidean_tsp100",
+      "id": "train_0063",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_gls\\instances\\train_0063.npz",
+      "reference": 7.166806413603184,
+      "reference_kind": "optimal",
+      "sha256": "62c744c0872d3b30be8669cdaa31fc11b6685a92c1b3046f83fefd5436fc0941",
+      "size": 100,
+      "source": {
+        "path": "D:\\Work\\0919\\problems\\tsp_gls\\TrainingData\\TSPAEL64.pkl",
+        "sha256": "ffc20cddb07758f461f7585e5f040b18e9d7c53a6d2f16c7346da838a27c4ae1"
+      }
+    }
+  ],
+  "kind": "tsp_gls",
+  "schema": "task_dataset_v1",
+  "split": "train"
+}

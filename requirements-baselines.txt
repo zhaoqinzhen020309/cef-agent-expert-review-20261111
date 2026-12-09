@@ -1,0 +1,6 @@
+# Pinned LLM4AD controller subset; Python 3.12. Generated solvers use main Python.
+numpy==1.26.4
+scipy==1.14.1
+pytz==2025.2
+tqdm==4.67.1
+colorama==0.4.6

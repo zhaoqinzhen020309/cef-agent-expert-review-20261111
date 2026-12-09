@@ -1,0 +1,354 @@
+--- a/LINKERN/linkern.c
++++ b/LINKERN/linkern.c
+@@ -130,7 +130,7 @@
+ typedef struct edgelook {
+     struct edgelook *next;
+     int other;
+-    int diff;
++    long long diff;
+     int over;
+     int seq;
+     int side;
+@@ -196,7 +196,7 @@
+        double *val, int *win_cycle, flipstack *w, flipstack *fstack,
+        CCptrworld *intptr_world, CCptrworld *edgelook_world),
+    look_ahead_noback (graph *G, distobj *D, adddel *E, CClk_flipper *F,
+-       int first, int last, int gain, edgelook *winner),
++       int first, int last, long long gain, edgelook *winner),
+ #ifdef USE_HEAP
+    turn (int n, aqueue *Q, CClk_flipper *F, distobj *D, graph *G),
+ #else
+@@ -235,6 +235,10 @@
+    linkern_free_world (CCptrworld *intptr_world, CCptrworld *edgelook_world),
+    free_flipstack (flipstack *f);
+ 
++static long long weird_second_step (graph *G, distobj *D, adddel *E, aqueue *Q,
++       CClk_flipper *F, long long gain, int t1, int t2, flipstack *fstack,
++       CCptrworld *intptr_world, CCptrworld *edgelook_world);
++
+ static int
+    buildgraph (graph *G, int ncount, int ecount, int *elist, distobj *D),
+    repeated_lin_kernighan (graph *G, distobj *D, int *cyc,
+@@ -242,17 +246,14 @@
+        double length_bound,  char *saveit_name, int silent, int kicktype,
+        CCptrworld *intptr_world, CCptrworld *edgelook_world,
+         CCrandstate *rstate),
+-   weird_second_step (graph *G, distobj *D, adddel *E, aqueue *Q,
+-       CClk_flipper *F, int gain, int t1, int t2, flipstack *fstack,
+-       CCptrworld *intptr_world, CCptrworld *edgelook_world),
+    step (graph *G, distobj *D, adddel *E, aqueue *Q, CClk_flipper *F,
+-       int level, int gain, int *Gstar, int first, int last, flipstack *fstack,
++       int level, long long gain, long long *Gstar, int first, int last, flipstack *fstack,
+        CCptrworld *intptr_world, CCptrworld *edgelook_world),
+    step_noback (graph *G, distobj *D, adddel *E, aqueue *Q, CClk_flipper *F,
+-       int level, int gain, int *Gstar, int first, int last,
++       int level, long long gain, long long *Gstar, int first, int last,
+        flipstack *fstack, CCptrworld *intptr_world),
+    kick_step_noback (graph *G, distobj *D, adddel *E, aqueue *Q, CClk_flipper *F,
+-       int level, int gain, int *Gstar, int first, int last, flipstack *win,
++       int level, long long gain, long long *Gstar, int first, int last, flipstack *win,
+        flipstack *fstack, CCptrworld *intptr_world),
+    find_geometric_four (graph *G, distobj *D, CClk_flipper *F, CCkdtree *kdt,
+        int *t1, int *t2, int *t3, int *t4,
+@@ -278,12 +279,12 @@
+ 
+ static edgelook
+    *look_ahead (graph *G, distobj *D, adddel *E, CClk_flipper *F, int first,
+-       int last, int gain, int level, CCptrworld *edgelook_world),
+-   *weird_look_ahead  (graph *G, distobj *D, CClk_flipper *F, int gain, int t1,
++       int last, long long gain, int level, CCptrworld *edgelook_world),
++   *weird_look_ahead  (graph *G, distobj *D, CClk_flipper *F, long long gain, int t1,
+        int t2, CCptrworld *edgelook_world),
+-   *weird_look_ahead2 (graph *G, distobj *D, CClk_flipper *F, int gain, int t2,
++   *weird_look_ahead2 (graph *G, distobj *D, CClk_flipper *F, long long gain, int t2,
+        int t3, int t4, CCptrworld *edgelook_world),
+-   *weird_look_ahead3 (graph *G, distobj *D, CClk_flipper *F, int gain, int t2,
++   *weird_look_ahead3 (graph *G, distobj *D, CClk_flipper *F, long long gain, int t2,
+        int t3, int t6, CCptrworld *edgelook_world);
+ 
+ 
+@@ -293,7 +294,7 @@
+ 
+ CC_PTRWORLD_ROUTINES(edgelook, edgelookalloc, edgelook_bulkalloc, edgelookfree)
+ CC_PTRWORLD_LISTFREE_ROUTINE(edgelook, edgelook_listfree, edgelookfree)
+-CC_PTRWORLD_LEAKS_ROUTINE(edgelook, edgelook_check_leaks, diff, int)
++CC_PTRWORLD_LEAKS_ROUTINE(edgelook, edgelook_check_leaks, diff, long long)
+ 
+ 
+ int CClinkern_tour (int ncount, CCdatagroup *dat, int ecount,
+@@ -721,7 +722,7 @@
+         CCptrworld *intptr_world, CCptrworld *edgelook_world)
+ {
+     int t2 = CClinkern_flipper_next (F, t1);
+-    int gain, Gstar = 0;
++    long long gain, Gstar = 0;
+ 
+     gain = Edgelen (t1, t2, D);
+     markedge_del (t1, t2, E);
+@@ -741,11 +742,12 @@
+ }
+ 
+ static int step (graph *G, distobj *D, adddel *E, aqueue *Q, CClk_flipper *F,
+-        int level, int gain, int *Gstar, int first, int last,
++        int level, long long gain, long long *Gstar, int first, int last,
+         flipstack *fstack, CCptrworld *intptr_world, 
+         CCptrworld *edgelook_world)
+ {
+-    int val, this, newlast, hit = 0, oldG = gain;
++    int this, newlast, hit = 0;
++    long long val, oldG = gain;
+ #if defined(MAK_MORTON) && defined(FULL_MAK_MORTON)
+     int newfirst;
+ #endif
+@@ -827,7 +829,7 @@
+ }
+ 
+ static int step_noback (graph *G, distobj *D, adddel *E, aqueue *Q,
+-        CClk_flipper *F, int level, int gain, int *Gstar, int first, int last,
++        CClk_flipper *F, int level, long long gain, long long *Gstar, int first, int last,
+         flipstack *fstack, CCptrworld *intptr_world)
+ {
+     edgelook e;
+@@ -861,7 +863,7 @@
+             int newlast = e.other;
+             int next = e.under;
+             int prev = e.over;
+-            int val;
++            long long val;
+ 
+             gain -= e.diff;
+             val = gain - Edgelen (newlast, first, D);
+@@ -905,7 +907,7 @@
+                 int hit = 0;
+                 int this = e.other;
+                 int newfirst = e.over;
+-                int val;
++                long long val;
+ 
+                 gain -= e.diff;
+                 val = gain - Edgelen (newfirst, last, D);
+@@ -938,7 +940,7 @@
+                 int hit = 0;
+                 int this = e.other;
+                 int newlast = e.over;
+-                int val;
++                long long val;
+ 
+                 gain -= e.diff;
+                 val = gain - Edgelen (newlast, first, D);
+@@ -978,7 +980,7 @@
+         CCptrworld *intptr_world)
+ {
+     int t1, t2;
+-    int gain, Gstar = 0;
++    long long gain, Gstar = 0;
+     int hit = 0;
+ 
+     do {
+@@ -999,19 +1001,19 @@
+ #define G_MULT 1.5 
+ 
+ static int kick_step_noback (graph *G, distobj *D, adddel *E, aqueue *Q, 
+-        CClk_flipper *F, int level, int gain, int *Gstar, int first, int last,
++        CClk_flipper *F, int level, long long gain, long long *Gstar, int first, int last,
+         flipstack *win, flipstack *fstack, CCptrworld *intptr_world)
+ {
+     edgelook winner;
+-    int val;
++    long long val;
+     int this, prev, newlast;
+     int lastnext = CClinkern_flipper_next (F, last);
+     int i;
+-    int cutoff = (int) (G_MULT * (double) gain);
++    long long cutoff = (long long) (G_MULT * (double) gain);
+     edge **goodlist = G->goodlist;
+ 
+     winner.diff = BIGINT;
+-    for (i = 0; goodlist[last][i].weight < cutoff; i++) {
++    for (i = 0; goodlist[last][i].weight < BIGINT && goodlist[last][i].weight < cutoff; i++) {
+         this = goodlist[last][i].other;
+         if (!is_it_deleted (last, this, E) && this != first &&
+                                               this != lastnext) {
+@@ -1056,12 +1058,13 @@
+     }
+ }
+ 
+-static int weird_second_step (graph *G, distobj *D, adddel *E, aqueue *Q,
+-        CClk_flipper *F, int len_t1_t2, int t1, int t2, flipstack *fstack,
++static long long weird_second_step (graph *G, distobj *D, adddel *E, aqueue *Q,
++        CClk_flipper *F, long long len_t1_t2, int t1, int t2, flipstack *fstack,
+         CCptrworld *intptr_world, CCptrworld *edgelook_world)
+ {
+     int t3, t4, t5, t6, t7, t8;
+-    int oldG, gain, tG, Gstar = 0, val, hit;
++    int hit;
++    long long oldG, gain, tG, Gstar = 0, val;
+     int t3prev, t4next;
+     edgelook *e, *f, *h, *list, *list2, *list3;
+ 
+@@ -1256,14 +1259,15 @@
+ }
+ 
+ static edgelook *look_ahead (graph *G, distobj *D, adddel *E, CClk_flipper *F,
+-       int first, int last, int gain, int level, CCptrworld *edgelook_world)
++       int first, int last, long long gain, int level, CCptrworld *edgelook_world)
+ {
+     edgelook *list = (edgelook *) NULL, *el;
+-    int i, val;
++    int i;
++    long long val;
+     int this, prev;
+     int lastnext = CClinkern_flipper_next (F, last);
+     int other[MAX_BACK], save[MAX_BACK];
+-    int value[MAX_BACK + 1];
++    long long value[MAX_BACK + 1];
+ #if defined(MAK_MORTON) && defined(FULL_MAK_MORTON)
+     int mm[MAX_BACK];
+ #endif
+@@ -1279,9 +1283,9 @@
+     value[ahead] = -BIGINT;
+ 
+ #ifdef USE_LESS_OR_EQUAL
+-    for (i = 0; goodlist[last][i].weight <= gain; i++) {
++    for (i = 0; goodlist[last][i].weight < BIGINT && goodlist[last][i].weight <= gain; i++) {
+ #else
+-    for (i = 0; goodlist[last][i].weight < gain; i++) {
++    for (i = 0; goodlist[last][i].weight < BIGINT && goodlist[last][i].weight < gain; i++) {
+ #endif
+         this = goodlist[last][i].other;
+         if (!is_it_deleted (last, this, E) && this != first &&
+@@ -1309,9 +1313,9 @@
+         int next;
+        
+ #ifdef USE_LESS_OR_EQUAL
+-        for (i = 0; goodlist[first][i].weight <= gain; i++) {
++        for (i = 0; goodlist[first][i].weight < BIGINT && goodlist[first][i].weight <= gain; i++) {
+ #else
+-        for (i = 0; goodlist[first][i].weight < gain; i++) {
++        for (i = 0; goodlist[first][i].weight < BIGINT && goodlist[first][i].weight < gain; i++) {
+ #endif
+             this = goodlist[first][i].other;
+             if (!is_it_deleted (first, this, E) && this != last &&
+@@ -1355,9 +1359,9 @@
+ }
+ 
+ static void look_ahead_noback (graph *G, distobj *D, adddel *E, CClk_flipper *F,
+-        int first, int last, int gain, edgelook *winner)
+-{
+-    int val;
++        int first, int last, long long gain, edgelook *winner)
++{
++    long long val;
+     int this, prev;
+     int lastnext = CClinkern_flipper_next (F, last);
+     int i;
+@@ -1367,7 +1371,7 @@
+     edge **goodlist = G->goodlist;
+ 
+     winner->diff = BIGINT;
+-    for (i = 0; goodlist[last][i].weight < gain; i++) {
++    for (i = 0; goodlist[last][i].weight < BIGINT && goodlist[last][i].weight < gain; i++) {
+         this = goodlist[last][i].other;
+         if (!is_it_deleted (last, this, E) && this != first &&
+                                               this != lastnext) {
+@@ -1406,7 +1410,7 @@
+     {
+         int firstprev = CClinkern_flipper_prev (F, first);
+ 
+-        for (i = 0; goodlist[first][i].weight < gain; i++) {
++        for (i = 0; goodlist[first][i].weight < BIGINT && goodlist[first][i].weight < gain; i++) {
+             this = goodlist[first][i].other;
+             if (!is_it_deleted (first, this, E) && this != last && 
+                                                    this != firstprev) {
+@@ -1430,13 +1434,14 @@
+ }
+ 
+ static edgelook *weird_look_ahead (graph *G, distobj *D, CClk_flipper *F,
+-        int gain, int t1, int t2, CCptrworld *edgelook_world)
++        long long gain, int t1, int t2, CCptrworld *edgelook_world)
+ {
+     edgelook *list, *el;
+     int i, this, next;
+     int other[MAX_BACK], save[MAX_BACK];
+-    int value[MAX_BACK + 1];
+-    int k, val, ahead;
++    long long value[MAX_BACK + 1];
++    int k, ahead;
++    long long val;
+     edge **goodlist = G->goodlist;
+ 
+     list = (edgelook *) NULL;
+@@ -1446,9 +1451,9 @@
+     value[ahead] = -BIGINT;
+ 
+ #ifdef USE_LESS_OR_EQUAL
+-    for (i = 0; goodlist[t2][i].weight <= gain; i++) {
++    for (i = 0; goodlist[t2][i].weight < BIGINT && goodlist[t2][i].weight <= gain; i++) {
+ #else
+-    for (i = 0; goodlist[t2][i].weight < gain; i++) {
++    for (i = 0; goodlist[t2][i].weight < BIGINT && goodlist[t2][i].weight < gain; i++) {
+ #endif
+         this = goodlist[t2][i].other;
+         if (this != t1) {
+@@ -1480,14 +1485,15 @@
+ }
+ 
+ static edgelook *weird_look_ahead2 (graph *G, distobj *D, CClk_flipper *F,
+-       int gain, int t2, int t3, int t4, CCptrworld *edgelook_world)
++       long long gain, int t2, int t3, int t4, CCptrworld *edgelook_world)
+ {
+     edgelook *list = (edgelook *) NULL;
+     edgelook *el;
+     int i, t5, t6;
+     int other[MAX_BACK], save[MAX_BACK], seq[MAX_BACK], side[MAX_BACK];
+-    int value[MAX_BACK + 1];
+-    int k, val;
++    long long value[MAX_BACK + 1];
++    int k;
++    long long val;
+     int ahead = weird_backtrack_count[1];
+     edge **goodlist = G->goodlist;
+     int  *weirdmark = G->weirdmark;
+@@ -1498,9 +1504,9 @@
+     value[ahead] = -BIGINT;
+ 
+ #ifdef USE_LESS_OR_EQUAL
+-    for (i = 0; goodlist[t4][i].weight <= gain; i++) {
++    for (i = 0; goodlist[t4][i].weight < BIGINT && goodlist[t4][i].weight <= gain; i++) {
+ #else
+-    for (i = 0; goodlist[t4][i].weight < gain; i++) {
++    for (i = 0; goodlist[t4][i].weight < BIGINT && goodlist[t4][i].weight < gain; i++) {
+ #endif
+         t5 = goodlist[t4][i].other;
+         if (weirdmark[t5] != weirdmagic) {
+@@ -1574,14 +1580,15 @@
+ }
+ 
+ static edgelook *weird_look_ahead3 (graph *G, distobj *D, CClk_flipper *F,
+-        int gain, int t2, int t3, int t6, CCptrworld *edgelook_world)
++        long long gain, int t2, int t3, int t6, CCptrworld *edgelook_world)
+ {
+     edgelook *list = (edgelook *) NULL;
+     edgelook *el;
+     int i, t7, t8;
+     int other[MAX_BACK], save[MAX_BACK], side[MAX_BACK];
+-    int value[MAX_BACK + 1];
+-    int k, val;
++    long long value[MAX_BACK + 1];
++    int k;
++    long long val;
+     int ahead = weird_backtrack_count[2];
+     edge **goodlist = G->goodlist;
+     int  *weirdmark = G->weirdmark;
+@@ -1592,9 +1599,9 @@
+     value[ahead] = -BIGINT;
+ 
+ #ifdef USE_LESS_OR_EQUAL
+-    for (i = 0; goodlist[t6][i].weight <= gain; i++) {
++    for (i = 0; goodlist[t6][i].weight < BIGINT && goodlist[t6][i].weight <= gain; i++) {
+ #else 
+-    for (i = 0; goodlist[t6][i].weight < gain; i++) {
++    for (i = 0; goodlist[t6][i].weight < BIGINT && goodlist[t6][i].weight < gain; i++) {
+ #endif
+         t7 = goodlist[t6][i].other;   /* Need t7 != t2, t3, t2next, t3prev */
+         if (weirdmark[t7] != weirdmagic &&

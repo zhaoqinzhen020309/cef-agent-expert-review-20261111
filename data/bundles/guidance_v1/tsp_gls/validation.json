@@ -1,0 +1,544 @@
+{
+  "contract_id": "tsp_gls_resource_contract_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "distance_matrix",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "eil",
+      "id": "eil51",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\eil51.npz",
+      "reference": 426.0,
+      "reference_kind": "optimal",
+      "sha256": "db04e93c02e2b1acafdc657bb94cd00c138ced6978944e535d3b8bc966211633",
+      "size": 51,
+      "source": {
+        "distance": {
+          "dimension": 51,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "eil51"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil51.tsp"
+      }
+    },
+    {
+      "family": "berlin",
+      "id": "berlin52",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\berlin52.npz",
+      "reference": 7542.0,
+      "reference_kind": "optimal",
+      "sha256": "9a7f7265b179c59138d5b5e0e2b654f17efc876b3a567ddd31105440ab75c6ef",
+      "size": 52,
+      "source": {
+        "distance": {
+          "dimension": 52,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "berlin52"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/berlin52.tsp"
+      }
+    },
+    {
+      "family": "st",
+      "id": "st70",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\st70.npz",
+      "reference": 675.0,
+      "reference_kind": "optimal",
+      "sha256": "aff6c29f97e5c3ad28d9d252fb4995794868b287c25ef8c42a55cd3e396ad5fa",
+      "size": 70,
+      "source": {
+        "distance": {
+          "dimension": 70,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "st70"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/st70.tsp"
+      }
+    },
+    {
+      "family": "eil",
+      "id": "eil76",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\eil76.npz",
+      "reference": 538.0,
+      "reference_kind": "optimal",
+      "sha256": "609b5bcf859f48abf95b5f19ce39d02e397a54c76aeb93adc9d5148e35a4b72a",
+      "size": 76,
+      "source": {
+        "distance": {
+          "dimension": 76,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "eil76"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil76.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr76",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr76.npz",
+      "reference": 108159.0,
+      "reference_kind": "optimal",
+      "sha256": "13b7e50c7d37befa2b3a6647098dbbffcd3432e9685d01a591f6c07bfc7bc8e2",
+      "size": 76,
+      "source": {
+        "distance": {
+          "dimension": 76,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr76"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr76.tsp"
+      }
+    },
+    {
+      "family": "rat",
+      "id": "rat99",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\rat99.npz",
+      "reference": 1211.0,
+      "reference_kind": "optimal",
+      "sha256": "ed178a18856e4de60362609a11316f3b712662628af2688d5dc9eb4ee77333b6",
+      "size": 99,
+      "source": {
+        "distance": {
+          "dimension": 99,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "rat99"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rat99.tsp"
+      }
+    },
+    {
+      "family": "rd",
+      "id": "rd100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\rd100.npz",
+      "reference": 7910.0,
+      "reference_kind": "optimal",
+      "sha256": "926de650b9e98e2a32bf26b27c1ffcee00d931363efbd2513ec5c64ced8fd212",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "rd100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rd100.tsp"
+      }
+    },
+    {
+      "family": "kroa",
+      "id": "kroA100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroA100.npz",
+      "reference": 21282.0,
+      "reference_kind": "optimal",
+      "sha256": "863501a71193c0ae2febe761b46f44e1857ac7c8db3d86af8c360c38b9943562",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroA100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA100.tsp"
+      }
+    },
+    {
+      "family": "krob",
+      "id": "kroB100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroB100.npz",
+      "reference": 22141.0,
+      "reference_kind": "optimal",
+      "sha256": "9e3ad3d925e30cb7cbe054cd5f9a2a848a150d2970ed9c5cdc96706f21ea2760",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroB100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB100.tsp"
+      }
+    },
+    {
+      "family": "kroc",
+      "id": "kroC100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroC100.npz",
+      "reference": 20749.0,
+      "reference_kind": "optimal",
+      "sha256": "d3ed0220ee4223c7368a1b8168bbfb3ce0affcbd25ce09d5fdb2ff6f3731794f",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroC100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroC100.tsp"
+      }
+    },
+    {
+      "family": "krod",
+      "id": "kroD100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroD100.npz",
+      "reference": 21294.0,
+      "reference_kind": "optimal",
+      "sha256": "8a0a088353dee7931625fe5cef15af296ddf49cdccf66fcac9116e2a2e5d0eb9",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroD100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroD100.tsp"
+      }
+    },
+    {
+      "family": "kroe",
+      "id": "kroE100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroE100.npz",
+      "reference": 22068.0,
+      "reference_kind": "optimal",
+      "sha256": "5f9af709f10fe18e952e7722eea640a9f3ba90358168eeb7f2e8412b448becce",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroE100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroE100.tsp"
+      }
+    },
+    {
+      "family": "eil",
+      "id": "eil101",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\eil101.npz",
+      "reference": 629.0,
+      "reference_kind": "optimal",
+      "sha256": "6701ad32b7fd92c11ed08d90bb37d6e4394c615266e4262c453b9814b8783120",
+      "size": 101,
+      "source": {
+        "distance": {
+          "dimension": 101,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "eil101"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil101.tsp"
+      }
+    },
+    {
+      "family": "lin",
+      "id": "lin105",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\lin105.npz",
+      "reference": 14379.0,
+      "reference_kind": "optimal",
+      "sha256": "28f4150e2d0881426428c7a0feaca6d27c9f2a428994c31ee7ee1b70072de03e",
+      "size": 105,
+      "source": {
+        "distance": {
+          "dimension": 105,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "lin105"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/lin105.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr107",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr107.npz",
+      "reference": 44303.0,
+      "reference_kind": "optimal",
+      "sha256": "6ffbe791dc25599b1679622084bf47bbb111f6771d8b0a2cc1f6729a274c7b39",
+      "size": 107,
+      "source": {
+        "distance": {
+          "dimension": 107,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr107"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr107.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr124",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr124.npz",
+      "reference": 59030.0,
+      "reference_kind": "optimal",
+      "sha256": "d972ab25d0a2c9c724a94716669761039fcaa5f5c4908386ea80fc2e59c4eb2a",
+      "size": 124,
+      "source": {
+        "distance": {
+          "dimension": 124,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr124"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr124.tsp"
+      }
+    },
+    {
+      "family": "bier",
+      "id": "bier127",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\bier127.npz",
+      "reference": 118282.0,
+      "reference_kind": "optimal",
+      "sha256": "612e42fb82653a575ef9e771d7f74c06f96741815a493fab730c7b730ee51d05",
+      "size": 127,
+      "source": {
+        "distance": {
+          "dimension": 127,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "bier127"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/bier127.tsp"
+      }
+    },
+    {
+      "family": "ch",
+      "id": "ch130",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\ch130.npz",
+      "reference": 6110.0,
+      "reference_kind": "optimal",
+      "sha256": "87c25c07dbc3844df25ad43b6bed1dafb211ef4c08a24d61a78aafc3396461f2",
+      "size": 130,
+      "source": {
+        "distance": {
+          "dimension": 130,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "ch130"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/ch130.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr136",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr136.npz",
+      "reference": 96772.0,
+      "reference_kind": "optimal",
+      "sha256": "be5fb965b08781cd8f59f7c442d7bb91fa955e98c4e18599ee857da28e4e8739",
+      "size": 136,
+      "source": {
+        "distance": {
+          "dimension": 136,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr136"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr136.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr144",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr144.npz",
+      "reference": 58537.0,
+      "reference_kind": "optimal",
+      "sha256": "27ae496175152c4c5faa36c7a74372b0d4873d01611ba4703b82c055070a21e6",
+      "size": 144,
+      "source": {
+        "distance": {
+          "dimension": 144,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr144"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr144.tsp"
+      }
+    },
+    {
+      "family": "ch",
+      "id": "ch150",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\ch150.npz",
+      "reference": 6528.0,
+      "reference_kind": "optimal",
+      "sha256": "440ba092d097e8a0db21952013b16016b540e7e0d6fb793ac33aa87bf7e7f872",
+      "size": 150,
+      "source": {
+        "distance": {
+          "dimension": 150,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "ch150"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/ch150.tsp"
+      }
+    },
+    {
+      "family": "kroa",
+      "id": "kroA150",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroA150.npz",
+      "reference": 26524.0,
+      "reference_kind": "optimal",
+      "sha256": "d3d1df4eca957902b642d1300b73db1f498310f2d6953de5637798c902df5813",
+      "size": 150,
+      "source": {
+        "distance": {
+          "dimension": 150,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroA150"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA150.tsp"
+      }
+    },
+    {
+      "family": "krob",
+      "id": "kroB150",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroB150.npz",
+      "reference": 26130.0,
+      "reference_kind": "optimal",
+      "sha256": "7586cb04b942f9a70f83edac3e85da4342b0131bc6190cc1d6897bc5605606c2",
+      "size": 150,
+      "source": {
+        "distance": {
+          "dimension": 150,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroB150"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB150.tsp"
+      }
+    },
+    {
+      "family": "pr",
+      "id": "pr152",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\pr152.npz",
+      "reference": 73682.0,
+      "reference_kind": "optimal",
+      "sha256": "c8a716b63e91e1d8fceab9cea10f09ced021b64723e31e069d6a140f7e63e04b",
+      "size": 152,
+      "source": {
+        "distance": {
+          "dimension": 152,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "pr152"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/pr152.tsp"
+      }
+    },
+    {
+      "family": "u",
+      "id": "u159",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\u159.npz",
+      "reference": 42080.0,
+      "reference_kind": "optimal",
+      "sha256": "bab512db87693d2b7ccfacfe9e7bbef90cef2a000204bac01920ee058127cd16",
+      "size": 159,
+      "source": {
+        "distance": {
+          "dimension": 159,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "u159"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/u159.tsp"
+      }
+    },
+    {
+      "family": "rat",
+      "id": "rat195",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\rat195.npz",
+      "reference": 2323.0,
+      "reference_kind": "optimal",
+      "sha256": "9484ffcde0b4408a3332de36aa4a18f755451ade547fbc9f62e191a1f9b231e5",
+      "size": 195,
+      "source": {
+        "distance": {
+          "dimension": 195,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "rat195"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/rat195.tsp"
+      }
+    },
+    {
+      "family": "d",
+      "id": "d198",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\d198.npz",
+      "reference": 15780.0,
+      "reference_kind": "optimal",
+      "sha256": "a8ccbdfef13d6dd86b261b2bec48f6e49d114e6c7a1eda4f2918f976c5a75c59",
+      "size": 198,
+      "source": {
+        "distance": {
+          "dimension": 198,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "d198"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/d198.tsp"
+      }
+    },
+    {
+      "family": "kroa",
+      "id": "kroA200",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroA200.npz",
+      "reference": 29368.0,
+      "reference_kind": "optimal",
+      "sha256": "61243cde746c395eeeede002df726c5b4590133b9c36bbd9f7aec1bfa4935ad2",
+      "size": 200,
+      "source": {
+        "distance": {
+          "dimension": 200,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroA200"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA200.tsp"
+      }
+    },
+    {
+      "family": "krob",
+      "id": "kroB200",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroB200.npz",
+      "reference": 29437.0,
+      "reference_kind": "optimal",
+      "sha256": "24d26f46abda5e1616fbab4348d04ac5f7cadf5c81d54ec64f00528152858872",
+      "size": 200,
+      "source": {
+        "distance": {
+          "dimension": 200,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroB200"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroB200.tsp"
+      }
+    }
+  ],
+  "kind": "tsp_gls",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

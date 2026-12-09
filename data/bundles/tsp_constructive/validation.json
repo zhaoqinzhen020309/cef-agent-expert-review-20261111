@@ -1,0 +1,2902 @@
+{
+  "contract_id": "tsp_constructive_standalone_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "constructive_tsp",
+    "method_name": "select_next_node",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "current_node",
+      "destination_node",
+      "unvisited_nodes",
+      "distance_matrix"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "N=50",
+      "id": "val50_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0000.npz",
+      "reference": 5.694124583578052,
+      "reference_kind": "optimal",
+      "sha256": "b319581cfe68fcda698115788b9a94e21b19e7d20f3b625552d6685a3021ecd8",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0001",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0001.npz",
+      "reference": 5.7654204596007155,
+      "reference_kind": "optimal",
+      "sha256": "0198c31555c9539f83b73badf427719b9395cfb09984b57691044a4efdaf4828",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0002",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0002.npz",
+      "reference": 5.992925802831182,
+      "reference_kind": "optimal",
+      "sha256": "b5f8f1c469b9a8f9b5abed949340ac0c587b6d210c644e17606d41cc9fbefb45",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0003",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0003.npz",
+      "reference": 6.036604808828199,
+      "reference_kind": "optimal",
+      "sha256": "9456b454bd5eda412cbca929cc18318455e008f4b8eae7133b06fa3c8f5996c5",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0004",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0004.npz",
+      "reference": 5.519518957676107,
+      "reference_kind": "optimal",
+      "sha256": "33c3cdd07118a9d618b3227f77c3e818d9e0d5db70d177a3718106c55eff7376",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0005",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0005.npz",
+      "reference": 5.673198371596721,
+      "reference_kind": "optimal",
+      "sha256": "3ba214ba559277fde1404d4dd2c0edf955e9fea4b21c46183974ddec0d744e9d",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0006",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0006.npz",
+      "reference": 5.6509145627865625,
+      "reference_kind": "optimal",
+      "sha256": "243d5301d9792d776f45d0b6c9c5fde3efa4f826e763150049becf406555a75e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0007",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0007.npz",
+      "reference": 5.450224061579845,
+      "reference_kind": "optimal",
+      "sha256": "64a83afe74763419e7c9195d9787c3ace19d01f6fd757a6f65cc755d81ce6b69",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0008",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0008.npz",
+      "reference": 5.854638927030762,
+      "reference_kind": "optimal",
+      "sha256": "19c10792abe70ed54aa9c3ab32b291c2419ef4f1fbf0623b7daae075fd7c3be2",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0009",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0009.npz",
+      "reference": 5.602730463583081,
+      "reference_kind": "optimal",
+      "sha256": "ec9f34505f711e8da9503bcd92a1ae4d7d0161374444d923730e5731ca23c968",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0010",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0010.npz",
+      "reference": 5.995699891362116,
+      "reference_kind": "optimal",
+      "sha256": "0aef45236c78e757e687a49554d7ff7f2b93e9adf0a2830e2145ad993a74eaeb",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0011",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0011.npz",
+      "reference": 5.808582963557586,
+      "reference_kind": "optimal",
+      "sha256": "e3b2f7f6a13b6e3ea5c756617e263cdaf9100ab9ed754227ecd45a8b9c2bb030",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0012",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0012.npz",
+      "reference": 6.026754054076647,
+      "reference_kind": "optimal",
+      "sha256": "bf560e57b00627109ac8c43ff39d802c81a9f8382e2e26f44202459ccc661c5f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0013",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0013.npz",
+      "reference": 6.035896886305424,
+      "reference_kind": "optimal",
+      "sha256": "6892befc559162a7c2e019fd7e5e51c5d5ff237e5e9a952fc60c52078b588e3f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0014",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0014.npz",
+      "reference": 5.630337728614678,
+      "reference_kind": "optimal",
+      "sha256": "b68e7ef06b47a5ed267e9509341f8a6de1921f2e3316fa97f2dfec908080b2b3",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0015",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0015.npz",
+      "reference": 5.702546009822625,
+      "reference_kind": "optimal",
+      "sha256": "6dddc03c78314ff57d29092728fde5d65de59961e8705bdb5071498fd518b195",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0016",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0016.npz",
+      "reference": 5.8383078246501015,
+      "reference_kind": "optimal",
+      "sha256": "d78c7d2e4c7cd1c24c3026edcd47c7b14f85b981e5a4f54fdfe33ca6c05fabe4",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0017",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0017.npz",
+      "reference": 5.878282730836696,
+      "reference_kind": "optimal",
+      "sha256": "0ab57637c244c7253688b01ceed2312297810b639f41b3cb8806026869bd27e4",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0018",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0018.npz",
+      "reference": 5.725765349747541,
+      "reference_kind": "optimal",
+      "sha256": "3171b723c1c17c757faa6c47f55a65e4c841a34fd66d2cf0029ded29bf25a3cc",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0019",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0019.npz",
+      "reference": 5.873611776271396,
+      "reference_kind": "optimal",
+      "sha256": "29b5dd6d76ec87b2245d502ee7af41ec47c5ce2fbf7dc95b1c0228a55135c680",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0020",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0020.npz",
+      "reference": 5.849178229348025,
+      "reference_kind": "optimal",
+      "sha256": "60da764203ad09db496d4b38164ca5fa337bad075af5b9b18ff03f20f17f5ce0",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0021",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0021.npz",
+      "reference": 5.93948082703228,
+      "reference_kind": "optimal",
+      "sha256": "8f751282f5d715d85d5256ea13b949facc559bb71a9d4ef513e2b98d67d9178f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0022",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0022.npz",
+      "reference": 5.543595643857183,
+      "reference_kind": "optimal",
+      "sha256": "03c19145618a40df281ecbaa9f34b714fe8e2f0afaf2a7c3b76c8d2a011b0488",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0023",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0023.npz",
+      "reference": 5.855376159002207,
+      "reference_kind": "optimal",
+      "sha256": "6d9a102a6bd486f3855c0ee4a929157b4146bfc95da00eece1fb13045670d0ac",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0024",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0024.npz",
+      "reference": 5.779411401532869,
+      "reference_kind": "optimal",
+      "sha256": "3a4925b14c868241e5ffe466cbd4da399ccee554527a4fff433c5baee00c5c74",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0025",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0025.npz",
+      "reference": 6.0020272724192925,
+      "reference_kind": "optimal",
+      "sha256": "c3341caf48ced0d924d2bc20bd7d1e2ab8871c67ee35e02bff179ec9e47fa794",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0026",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0026.npz",
+      "reference": 5.7656708454392405,
+      "reference_kind": "optimal",
+      "sha256": "aa7d437df8bb2d44997ad75748a8aac094a297a84ff34bec293f1e38cf9eeaa1",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0027",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0027.npz",
+      "reference": 5.864812114312877,
+      "reference_kind": "optimal",
+      "sha256": "021be8ba34b733289c6a70575f0e9ac884c1174e829635aa7190c4029a30ffb3",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0028",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0028.npz",
+      "reference": 5.602837889781187,
+      "reference_kind": "optimal",
+      "sha256": "41aa3022f43a862d203b6520d9dbf6aa7b0d333cc2e213624b53954f42ffad23",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0029",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0029.npz",
+      "reference": 5.688062245763858,
+      "reference_kind": "optimal",
+      "sha256": "adb080220ea734f5bc250fc6a309fae57b884a181299e6ef2d6fc872a1818390",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0030",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0030.npz",
+      "reference": 5.584576757208227,
+      "reference_kind": "optimal",
+      "sha256": "4a8d1b7cba2c881ce5f1149a4c38304f19c01702d7aac1d363243142e87323c2",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0031",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0031.npz",
+      "reference": 5.77889276341675,
+      "reference_kind": "optimal",
+      "sha256": "13f545d4c964af0274d78515a84c02ca14c18a57f98e67c10eaea0cdf64ce849",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0032",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0032.npz",
+      "reference": 5.481880942290463,
+      "reference_kind": "optimal",
+      "sha256": "357c79d184e3d949591cbf172ba9e4ef38d6feaf9a7d4cad9cde588320d15925",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0033",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0033.npz",
+      "reference": 5.5687997349237515,
+      "reference_kind": "optimal",
+      "sha256": "53ca32fd97fe51f092c8988690c3d9b918c07c55fda9d949d4485b00ea5c485f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0034",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0034.npz",
+      "reference": 5.6017105754007614,
+      "reference_kind": "optimal",
+      "sha256": "4aeb78ce0cd67c7ef2375c119dfdbeafcd35f5845d6eca69d67994396f03f3dc",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0035",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0035.npz",
+      "reference": 5.838837962920519,
+      "reference_kind": "optimal",
+      "sha256": "311bc873e07da00d7d3f02d2efdc3987adf932eebf7a1a6594d2d3cd5d21d799",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0036",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0036.npz",
+      "reference": 5.647429933256056,
+      "reference_kind": "optimal",
+      "sha256": "ae65b06f0c121c55b1a3574b5f9d749decc1b589b756a444752ddf187fbe4ef9",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0037",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0037.npz",
+      "reference": 5.901674783967881,
+      "reference_kind": "optimal",
+      "sha256": "5fa3313e115aab40380e1cf0c162a1c168d5a08feef4820d571a5d3c62d0e6e4",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0038",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0038.npz",
+      "reference": 5.660369765957516,
+      "reference_kind": "optimal",
+      "sha256": "1893c21e6f2670c957ba0993221e1c43d5b5b92ae25d8d56926b1841263b0704",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0039",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0039.npz",
+      "reference": 5.899947410223799,
+      "reference_kind": "optimal",
+      "sha256": "60364432a806020563fda503fde7e1a2d9834351a7205f580a1fedcae0b20e4a",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0040",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0040.npz",
+      "reference": 6.111565457902247,
+      "reference_kind": "optimal",
+      "sha256": "832d93ad52aaab8600d6a514412a12adc8a8ce4549c6a2a279a033223b9bb03e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0041",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0041.npz",
+      "reference": 5.9418077431243885,
+      "reference_kind": "optimal",
+      "sha256": "340821c728999f8ee6a6cfd04812f688acac28535f1049c447a4ae03bad1cf2e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0042",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0042.npz",
+      "reference": 6.051848710383176,
+      "reference_kind": "optimal",
+      "sha256": "ebfbb6de572176c098767bb863ebd6432855435b2d7678dbd8daca9ba1a4759e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0043",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0043.npz",
+      "reference": 5.516942309891826,
+      "reference_kind": "optimal",
+      "sha256": "809fac1b8dd57e0ae23c789aa0f763de758673e750d08e8cd830e41668aac442",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0044",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0044.npz",
+      "reference": 6.117082726063342,
+      "reference_kind": "optimal",
+      "sha256": "551d9d1c945a1073892b36e5171f005303d51bd7f4c415e7583762430bcc3046",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0045",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0045.npz",
+      "reference": 5.653222355398501,
+      "reference_kind": "optimal",
+      "sha256": "f123983e0be257a34d5a568935c79b1bc6cb46da8d082b091d5c300ce3931411",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0046",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0046.npz",
+      "reference": 5.841732143809791,
+      "reference_kind": "optimal",
+      "sha256": "1a096d31626420687c3b63f769dd17b60a5bd951c752662b7ddd6aa63c090b9f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0047",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0047.npz",
+      "reference": 5.282433743890517,
+      "reference_kind": "optimal",
+      "sha256": "429b87d67cb271a4f3766fb4ed573f78f19b18c0f018710fa37c35b10bbf142a",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0048",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0048.npz",
+      "reference": 5.283502874377917,
+      "reference_kind": "optimal",
+      "sha256": "6e2f8baa625d02cc72673743ffd6454f9410da9165639e484531a4d308c8840e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0049",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0049.npz",
+      "reference": 5.938934969650319,
+      "reference_kind": "optimal",
+      "sha256": "1d5cd1a58edd7b87e9ddfa5edea74499b76d0b8a91f2c6ef1a9d7c0d0f874c69",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0050",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0050.npz",
+      "reference": 5.803199088875168,
+      "reference_kind": "optimal",
+      "sha256": "6c96fb3439ea34ff35e082a94749f25e15f8efb639d2f34f01e1971b6d6e2f5c",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0051",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0051.npz",
+      "reference": 6.106201444342779,
+      "reference_kind": "optimal",
+      "sha256": "22a3a530aa1cf63ff30277f8acad442d6e8e31212c0339d3fdde63b95ef3156f",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0052",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0052.npz",
+      "reference": 5.804452820834566,
+      "reference_kind": "optimal",
+      "sha256": "cb7f6896718c65fee036215f220915a651fb77bc47c56dea54b45d28684213d9",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0053",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0053.npz",
+      "reference": 5.381734151464108,
+      "reference_kind": "optimal",
+      "sha256": "deeee1ad4f98ca4ed46ac7bbda752541efd1815a714ef91c4a8256187b2a692e",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0054",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0054.npz",
+      "reference": 6.041185831932017,
+      "reference_kind": "optimal",
+      "sha256": "da45fd73e39acd961613afa2ff21f327d87f7ee864a071aa9238182218be6c44",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0055",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0055.npz",
+      "reference": 5.560357231741134,
+      "reference_kind": "optimal",
+      "sha256": "e32fdd2629d2d568b837afa74b37bb0905c74b43a319aa99c8b624f7d806ebbf",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0056",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0056.npz",
+      "reference": 5.84856458523722,
+      "reference_kind": "optimal",
+      "sha256": "0435652304ca7de7604a58e447262c71a9ddc4213723588867dd40d2676eae19",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0057",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0057.npz",
+      "reference": 5.846545212099545,
+      "reference_kind": "optimal",
+      "sha256": "26fec4f8198e41e6496672f00bf39e3c8da74d0e1f0eada8f0aeeafae77f124c",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0058",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0058.npz",
+      "reference": 5.693629068411067,
+      "reference_kind": "optimal",
+      "sha256": "c1e2ccde85214781af69ca66a7edd3beca0328b07da7ddf795f5281751e0d094",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0059",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0059.npz",
+      "reference": 5.578497312159024,
+      "reference_kind": "optimal",
+      "sha256": "8e44fb60dccec051fea47ce30b35cae05d718cee482494fecd3d37ebbb9f26c6",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0060",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0060.npz",
+      "reference": 5.435145718680696,
+      "reference_kind": "optimal",
+      "sha256": "3c144233d23911c1ca9f60f61f2d3b2b8843ccd4e5308750b0f214c29db0e48c",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0061",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0061.npz",
+      "reference": 5.276537270316641,
+      "reference_kind": "optimal",
+      "sha256": "221773c4b3ec8422f7bdc95c556868494b59f149f92352342b661fff4d2fe2bb",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0062",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0062.npz",
+      "reference": 5.945642453866852,
+      "reference_kind": "optimal",
+      "sha256": "09da5bc226273b6cbbd2cccbc4c8ad67ce63ec896016377ba9b7ffd535b13c15",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=50",
+      "id": "val50_0063",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0063.npz",
+      "reference": 5.605723646214786,
+      "reference_kind": "optimal",
+      "sha256": "ffbdb0b1825fd89f9d3e8d568cf3fd0cbd050bfceb571c8a9ca35f48646ddb79",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0000.npz",
+      "reference": 8.078720043092039,
+      "reference_kind": "optimal",
+      "sha256": "6dd37330ffd49c9980850223d582e1dd6bc0d01c5f3f8c285df06f26161ed9f3",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0001",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0001.npz",
+      "reference": 7.711187872923206,
+      "reference_kind": "optimal",
+      "sha256": "21af3810b4b09590de7375279e7379cceb82c0b18870f52ec47c5f7a0064782e",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0002",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0002.npz",
+      "reference": 8.02460568181474,
+      "reference_kind": "optimal",
+      "sha256": "c8c87790c5d76ac07bf275f35748ed803d8d930d46eb20233b1dd94602351a17",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0003",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0003.npz",
+      "reference": 7.719182946238831,
+      "reference_kind": "optimal",
+      "sha256": "63c41c21b786d4f3164e88b429a711d35e5a5a023ccdfddc436a073168df49ea",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0004",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0004.npz",
+      "reference": 7.79063078286156,
+      "reference_kind": "optimal",
+      "sha256": "d34a38fb9f668d24a390a1b1d7a38fd617ac96ff0312ab1b1d05045a27c5b26c",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0005",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0005.npz",
+      "reference": 7.845499686134752,
+      "reference_kind": "optimal",
+      "sha256": "6f3de1e65e695fcf40c36f6b416182ec51318b7d7510bb5c83c9f517d0634862",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0006",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0006.npz",
+      "reference": 7.365895605887246,
+      "reference_kind": "optimal",
+      "sha256": "1a5a28107827e96a30c7e95d6a24bbbe35a51b7b2d3ff3012f8b5b788cba60d5",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0007",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0007.npz",
+      "reference": 7.928688910455266,
+      "reference_kind": "optimal",
+      "sha256": "976ecea98fe31d52da601c45a27e240d9d33f709f30f00a913c0b990f1a00009",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0008",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0008.npz",
+      "reference": 7.64882954623351,
+      "reference_kind": "optimal",
+      "sha256": "e1332682fcbb3155e92591f6e8baf24d723a2038e9cc928f8f57842680be710a",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0009",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0009.npz",
+      "reference": 7.91934265909055,
+      "reference_kind": "optimal",
+      "sha256": "73c9b0bb856545802f0cd21658a15ce3e0211ea10df46f93927d51d867faf29c",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0010",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0010.npz",
+      "reference": 7.927487868704138,
+      "reference_kind": "optimal",
+      "sha256": "863f1e50684444078653ca77b2858584913ae85cc85f30d40537f3e01342aac7",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0011",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0011.npz",
+      "reference": 7.778133474921376,
+      "reference_kind": "optimal",
+      "sha256": "35ae801021defb2a535d9dec9940f96dd5b204cce1e32efd597d30bb62360bbb",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0012",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0012.npz",
+      "reference": 7.478996957821845,
+      "reference_kind": "optimal",
+      "sha256": "905735da84c8a3ea746c735621b0534c649fe7cdc3b9fc03fc8d7dbff29570ee",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0013",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0013.npz",
+      "reference": 7.537097104867723,
+      "reference_kind": "optimal",
+      "sha256": "05f1b37635a245e5fb181397599d3e4e0ddb00464090776b12f569ddc286f476",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0014",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0014.npz",
+      "reference": 7.906170832910361,
+      "reference_kind": "optimal",
+      "sha256": "33cac37cc271886f59328713c8adddf90ee76cb1fb5eab3be9bad4dd38df2c40",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0015",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0015.npz",
+      "reference": 8.00891739160936,
+      "reference_kind": "optimal",
+      "sha256": "5469f2ff7dbf18fc03e7d9ba0c4f7e770880db150049e6b2bf02051b6b5b6538",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0016",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0016.npz",
+      "reference": 7.796923198927032,
+      "reference_kind": "optimal",
+      "sha256": "c94214f8046209652339ea420167b97d4695b7c0c9714cc43bd3b539f7a0f270",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0017",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0017.npz",
+      "reference": 7.892208721706584,
+      "reference_kind": "optimal",
+      "sha256": "8fd549c8b0a4df491d2edb4bafc528cfe40fd08f0bfc779c2a7a1368c065ad11",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0018",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0018.npz",
+      "reference": 7.359091952250592,
+      "reference_kind": "optimal",
+      "sha256": "5904d561291defa41924deb962add86184c2bb43cd7c23a23a51d1b71b9aef19",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0019",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0019.npz",
+      "reference": 8.16340697308042,
+      "reference_kind": "optimal",
+      "sha256": "b77c3440b7a5009e8b79e052c4e47a1a172d5591417336a2ce0570d8c24fe926",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0020",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0020.npz",
+      "reference": 7.444015243327025,
+      "reference_kind": "optimal",
+      "sha256": "c18eb0afcaf5c8518c343b51c2cc1870a5e1d738ee9a7248f12cfb1a776a9c9b",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0021",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0021.npz",
+      "reference": 7.4006191062717335,
+      "reference_kind": "optimal",
+      "sha256": "b79f27e54de37afe56538377a7619f2fbeb7e8b4373534b9b727f0143822d111",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0022",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0022.npz",
+      "reference": 7.717670224658117,
+      "reference_kind": "optimal",
+      "sha256": "97bd586c00590d4700ec2c1c3ff89a33459939c8591eb20d92ccd5f54832a910",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0023",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0023.npz",
+      "reference": 8.00074422727978,
+      "reference_kind": "optimal",
+      "sha256": "b112f153ceb1f29ac69ce1601c30aadd913eb5fd2ac9ac63260aa69573d7bee1",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0024",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0024.npz",
+      "reference": 8.020293781767638,
+      "reference_kind": "optimal",
+      "sha256": "3b8a056ab2a7fd100fd195844e5a8beac9b926c3e4ca5f13739c2365cca4f25d",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0025",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0025.npz",
+      "reference": 8.085065401909542,
+      "reference_kind": "optimal",
+      "sha256": "ef350be70699130f01e5cf710271baf0646740bbd27b4e4a0fbf353accbdc413",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0026",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0026.npz",
+      "reference": 7.705880143986553,
+      "reference_kind": "optimal",
+      "sha256": "5d74332f292fb9711de33604d0ffad8c20e853f2f4ffafb3a1c4d1dbb320e65f",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0027",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0027.npz",
+      "reference": 7.293988192456532,
+      "reference_kind": "optimal",
+      "sha256": "22b780caa64bfa2dac6402ed60b06712592d052a6f9755cb30b55cb1419f6f5e",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0028",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0028.npz",
+      "reference": 7.732486087559547,
+      "reference_kind": "optimal",
+      "sha256": "e486cd0f6ed8b217cce9e0f610b5a1ca20f293ffe0e655303a9b658b33c2e1a6",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0029",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0029.npz",
+      "reference": 7.562578431508769,
+      "reference_kind": "optimal",
+      "sha256": "37644c9ffe722e59322fb0ab1d62d02fd6c9879b694329701f99b1b269ca5d24",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0030",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0030.npz",
+      "reference": 7.837098817322674,
+      "reference_kind": "optimal",
+      "sha256": "fb0bf4bec3123ae47e508fee18d972422dd61489bf28f046b89bdd64152dadd1",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0031",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0031.npz",
+      "reference": 7.817424270978804,
+      "reference_kind": "optimal",
+      "sha256": "7523d0ced008391c1d6eaac408b923ce2f6123553cf60b20938c295b57f5b01a",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0032",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0032.npz",
+      "reference": 7.959788439082866,
+      "reference_kind": "optimal",
+      "sha256": "6491d8756f6f93637a83a229aaf3cd958bfcb14f433b29c135b33c6e24267a83",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0033",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0033.npz",
+      "reference": 7.426921575443525,
+      "reference_kind": "optimal",
+      "sha256": "a82fd11639d29968ae36e95ba154d890d67424ed7e61b504c36c2fd0faf9f626",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0034",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0034.npz",
+      "reference": 7.895178309393713,
+      "reference_kind": "optimal",
+      "sha256": "69837aadc7ee7533031be4941dd41097397ed87a516ed9962e09d6380fce18b8",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0035",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0035.npz",
+      "reference": 7.874529213790903,
+      "reference_kind": "optimal",
+      "sha256": "0c02f7cb4a4d6f312558145956c06344c10344e0e9593091a14220bce087559c",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0036",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0036.npz",
+      "reference": 7.910342940136791,
+      "reference_kind": "optimal",
+      "sha256": "23d314ba47f98e77fac47e04169c528caaf31efc393ed1c182cb3f90cd844e1d",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0037",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0037.npz",
+      "reference": 7.4635359143639155,
+      "reference_kind": "optimal",
+      "sha256": "b6b6a9e733d69239c5bb66db49034f5b610005dbba0d487eefc91ff201d84db6",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0038",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0038.npz",
+      "reference": 7.5554104951511105,
+      "reference_kind": "optimal",
+      "sha256": "06b8c7d5816923efbe95b0980d51882a90751281e8c8c3f622b1d77715ece941",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0039",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0039.npz",
+      "reference": 7.719517403960074,
+      "reference_kind": "optimal",
+      "sha256": "e1057a147bb53b4890c458d6cc347a0d9a5603c5dc48316d7d39d338caa54f94",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0040",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0040.npz",
+      "reference": 8.193460337734965,
+      "reference_kind": "optimal",
+      "sha256": "c2af4d4166db86772b785c7dd9a6f5541fd4cc53d6eada407bb6b9d403d8b015",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0041",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0041.npz",
+      "reference": 7.9004923689765345,
+      "reference_kind": "optimal",
+      "sha256": "1b3d0a862bc224e251bc7720b657fce2f4e182fe53f0af292ec7cf72547abba3",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0042",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0042.npz",
+      "reference": 7.480547206581799,
+      "reference_kind": "optimal",
+      "sha256": "555b8e24e9368a69886738341a0ab6f58cc62e9bfd5e8314551e8b837a857794",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0043",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0043.npz",
+      "reference": 7.550333208942273,
+      "reference_kind": "optimal",
+      "sha256": "f89383306585b743d75e4199c8ee0e8127a2dbc12d7a48a2a3c1dd4866b58e07",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0044",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0044.npz",
+      "reference": 7.953982861675492,
+      "reference_kind": "optimal",
+      "sha256": "35e4f2a3daf8b3917d298a5d266c029d5121e4a73cc0d4f91b95b3e84bfb2d3e",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0045",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0045.npz",
+      "reference": 7.657484676518199,
+      "reference_kind": "optimal",
+      "sha256": "2e6e5fa14a1e5bff9e7ede389e2fde6eeac6b43d5bc14d4bd7ba7ef43ef68fea",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0046",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0046.npz",
+      "reference": 7.589024977219194,
+      "reference_kind": "optimal",
+      "sha256": "a5d12624a8ddce41f38356921914556fbd3cbd656b5359628c93b11dd9e4bdad",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0047",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0047.npz",
+      "reference": 7.571942615205252,
+      "reference_kind": "optimal",
+      "sha256": "6f5ff162242902d523c588af7bbb4d9e6b1e271d07fdec92c3fdca2c0fd10fb2",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0048",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0048.npz",
+      "reference": 7.677142937531771,
+      "reference_kind": "optimal",
+      "sha256": "da0de3e6bb0574f945dc1400842ff0820b148290bfccb68746df9a38529939fa",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0049",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0049.npz",
+      "reference": 7.337034578013034,
+      "reference_kind": "optimal",
+      "sha256": "2675199d9ead84d81a01729f53ae32c304d91b2ff8110b9f8892ae77d6cfaeee",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0050",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0050.npz",
+      "reference": 7.3315877149366,
+      "reference_kind": "optimal",
+      "sha256": "85ac740b99fe8f6f6f4f854eacfbe20470adc4421517c6db2fefb024ba6146fa",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0051",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0051.npz",
+      "reference": 8.008185464790456,
+      "reference_kind": "optimal",
+      "sha256": "e2f31b82b351fb3c7dd3205cd0f6eb27864a6e682ed6995a8a50989932abe3f3",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0052",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0052.npz",
+      "reference": 7.763626791755428,
+      "reference_kind": "optimal",
+      "sha256": "820f2e4dadc3bb069a9cb505aee60e9309315179e02461c5dd5bc65bab9813fb",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0053",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0053.npz",
+      "reference": 7.665514949274153,
+      "reference_kind": "optimal",
+      "sha256": "86865198946268e1f0933dde649ce039b84962466011c47e3b1e48494f76d437",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0054",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0054.npz",
+      "reference": 7.796186327387127,
+      "reference_kind": "optimal",
+      "sha256": "e16baa340ea09010f86f328380e4bc7400b33d1ead576843c56d1776e9a6ed0d",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0055",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0055.npz",
+      "reference": 7.142772061482058,
+      "reference_kind": "optimal",
+      "sha256": "6731f7d1c642c001210b348857a6576d184aab92f76079e9f3a30311075db599",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0056",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0056.npz",
+      "reference": 7.232110392907877,
+      "reference_kind": "optimal",
+      "sha256": "276e29995841ffb066cd043d50ede315f051d7dfbe567cc08a8ae2f8407230ac",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0057",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0057.npz",
+      "reference": 7.768458776293848,
+      "reference_kind": "optimal",
+      "sha256": "b548f834981f0595309a2122542d5081b78e32ffd05d07297ce7626c92055fd3",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0058",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0058.npz",
+      "reference": 7.743842816640046,
+      "reference_kind": "optimal",
+      "sha256": "2a3f8e9a6183c2e070ecbb5e7d4d1c6972fcbe57609088a9731bd5fb89f1d3cd",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0059",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0059.npz",
+      "reference": 7.673726676665618,
+      "reference_kind": "optimal",
+      "sha256": "e0b572cacd06a4697f1e40b0a57d5b128f29e2bd0d541705c13cbd2c84e7bddf",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0060",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0060.npz",
+      "reference": 8.201653802716736,
+      "reference_kind": "optimal",
+      "sha256": "5fac817eda48b978f83c0561812a6745c6f5ee272e1c99861f4a715b62c001b7",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0061",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0061.npz",
+      "reference": 7.597127991479161,
+      "reference_kind": "optimal",
+      "sha256": "b676cafc7094515ddcc989c6698548a477c99c8b34efbaaeddc9fc91b31724de",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0062",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0062.npz",
+      "reference": 7.586909708419031,
+      "reference_kind": "optimal",
+      "sha256": "614b5fd4d213bb4e0671b07363c7171067fd43fb2c8e45c473bf3c38cdafb501",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0063",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0063.npz",
+      "reference": 7.739526775569731,
+      "reference_kind": "optimal",
+      "sha256": "1f4a40be9b9baccea11dcb591fc1cbe7f7a8cba72053b83236e231ca1818cb1a",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0000.npz",
+      "reference": 10.735109490558013,
+      "reference_kind": "optimal",
+      "sha256": "a2ff62ac04bee38f47b7c085e173ea1bc453c266001d040ff1e515befcf85c0f",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0001",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0001.npz",
+      "reference": 10.579788864819562,
+      "reference_kind": "optimal",
+      "sha256": "164cea40680b8c97714cf4605b2531ce922144c36567ef937754c9f6b7c019fc",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0002",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0002.npz",
+      "reference": 10.85761405377061,
+      "reference_kind": "optimal",
+      "sha256": "1ebf3010eb2b5b0e116e55f95d3948f0e3fcdb7c335d8dca702a8c408831eea7",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0003",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0003.npz",
+      "reference": 10.913946690732624,
+      "reference_kind": "optimal",
+      "sha256": "8f0b31629cfd0e283b7f44056c7c77497ed778f1ad63915ffe99bec316106065",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0004",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0004.npz",
+      "reference": 10.718040350143859,
+      "reference_kind": "optimal",
+      "sha256": "5fcf530abd0bcab0bd85c87571ca27a08a4481b9b6149208303b6cf0de9a012b",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0005",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0005.npz",
+      "reference": 10.822879333591446,
+      "reference_kind": "optimal",
+      "sha256": "583def6f75e01cc67fa50557a01c09bfd0d779bd596c0d4f2cb6c55785201b19",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0006",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0006.npz",
+      "reference": 10.774396326840128,
+      "reference_kind": "optimal",
+      "sha256": "05a6598269e825fb63d67b7e0cd5677f99f8ad771fcee590fba28fcbcf9e06d9",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0007",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0007.npz",
+      "reference": 10.374941466457988,
+      "reference_kind": "optimal",
+      "sha256": "ca7e927d487b4784d25966110149cfb75ee28452bfa2b5ff7e1b0b4c48bd0630",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0008",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0008.npz",
+      "reference": 10.506172953102817,
+      "reference_kind": "optimal",
+      "sha256": "978087c8de78c3279f0b53eb39674570789de2669cc635f918ddd1cc117c4a95",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0009",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0009.npz",
+      "reference": 10.980937345166009,
+      "reference_kind": "optimal",
+      "sha256": "543312ace75f3f521f150b546257094d9ea78942d7f09519537deb0008960d15",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0010",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0010.npz",
+      "reference": 10.558567525400486,
+      "reference_kind": "optimal",
+      "sha256": "9f9d35051cb701ee7f85685bc65a824e014f32fba235015b0e0578bebde4b361",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0011",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0011.npz",
+      "reference": 10.928129276973753,
+      "reference_kind": "optimal",
+      "sha256": "57316af916bfd02f8874167f90c7d8c8a4545eaf2915301c552e3ddf799dca0d",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0012",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0012.npz",
+      "reference": 10.46474315506477,
+      "reference_kind": "optimal",
+      "sha256": "42713b62ebb318176838552cb58b089a6ff432a5cac3b9a47b8dee0d095fd990",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0013",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0013.npz",
+      "reference": 10.910687760110646,
+      "reference_kind": "optimal",
+      "sha256": "9191583eed178fbed76292d3e69dcbf874be65a62d8d6486b2b05eb45489a644",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0014",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0014.npz",
+      "reference": 10.417843836892018,
+      "reference_kind": "optimal",
+      "sha256": "8a0911aa55695384c4f9610380faad4cdbfa60b98adecd7f2b30bca6147be12b",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0015",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0015.npz",
+      "reference": 10.7449209663826,
+      "reference_kind": "optimal",
+      "sha256": "a5e38c93a3cd9caf972848db7d388191af0952e23ddc6cd651365c6f6684d49d",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0016",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0016.npz",
+      "reference": 10.893302969946737,
+      "reference_kind": "optimal",
+      "sha256": "271a30a7080900f538202ebcb9afe8e2ec2a5c47b2aebadee24b1b578335ff14",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0017",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0017.npz",
+      "reference": 10.702623520867384,
+      "reference_kind": "optimal",
+      "sha256": "2f481a8630aee868f4ece33ed13f3c4ca949010d0ca8d4f42dc24d614a42edf9",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0018",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0018.npz",
+      "reference": 10.946201252024785,
+      "reference_kind": "optimal",
+      "sha256": "7108004b6e16a69e8c670d1ba220cbd85e859a17714424c603b683da5061d79d",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0019",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0019.npz",
+      "reference": 10.863290880865254,
+      "reference_kind": "optimal",
+      "sha256": "de99b44eba61ef146753f59ff25c1cf4c237d1e9d52e42b75ca2e4a1b5d27c48",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0020",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0020.npz",
+      "reference": 10.817991284531294,
+      "reference_kind": "optimal",
+      "sha256": "5dddbe7c9148d23634d538fa8be700b7d144cecd32fff707fb693acb8e160189",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0021",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0021.npz",
+      "reference": 10.871351997420488,
+      "reference_kind": "optimal",
+      "sha256": "2a363f40b563025acd6f1c0bb48ea4752961002cf6dd094f34df622c8100d804",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0022",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0022.npz",
+      "reference": 10.96890904685039,
+      "reference_kind": "optimal",
+      "sha256": "0edd7516d2c731eb05b541aa7c9ca262d31f9d6eacde5ef281f28759bd6ea95b",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0023",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0023.npz",
+      "reference": 10.75065364445735,
+      "reference_kind": "optimal",
+      "sha256": "74949b6a756943c247bbcae3dd2116fa93071d7bd9de19276d87af84828c8894",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0024",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0024.npz",
+      "reference": 10.905741947329082,
+      "reference_kind": "optimal",
+      "sha256": "e78922bff6e80e6a78b2f32abeb04deb19746a19b98f123df09c4d23b0963181",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0025",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0025.npz",
+      "reference": 10.76857259874798,
+      "reference_kind": "optimal",
+      "sha256": "01adc943995be12a28d244674ec59624237333123609573516c98df1d8acd833",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0026",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0026.npz",
+      "reference": 10.467197423803075,
+      "reference_kind": "optimal",
+      "sha256": "ce44f9df80c5ac2f797f8d9f9c292bbd0af1f0f99db06ae3f17909979b0af2c9",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0027",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0027.npz",
+      "reference": 10.38230696732568,
+      "reference_kind": "optimal",
+      "sha256": "005cf97b1beae4d9d72ff87de00a4550ec78f99107cd345554652247af810308",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0028",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0028.npz",
+      "reference": 10.904790750812367,
+      "reference_kind": "optimal",
+      "sha256": "9759d32a75107c29fbf53d67b31a40088899d58e1b4b1c2982f83c91bea1d314",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0029",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0029.npz",
+      "reference": 10.667298992020628,
+      "reference_kind": "optimal",
+      "sha256": "42d7822b8e2a7b8ab6d490e4f9501c1e3f705f93320ae365eb6472d543c227b5",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0030",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0030.npz",
+      "reference": 10.151160043925522,
+      "reference_kind": "optimal",
+      "sha256": "3c33872d6fc95d62c3c7aeef139ecd25970a9f5dc2be74d52108ebb7a5b823ac",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0031",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0031.npz",
+      "reference": 11.029639465657363,
+      "reference_kind": "optimal",
+      "sha256": "9a88413124e9d5b62bf741f7129b9236e0db00ae6418ac841eaf58e86e7bfe26",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0032",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0032.npz",
+      "reference": 10.942279307978872,
+      "reference_kind": "optimal",
+      "sha256": "97f67f137cb8622efd73fe4e9dcb83677028bf4b8cbb20c1ed057ea397721628",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0033",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0033.npz",
+      "reference": 10.619179681336096,
+      "reference_kind": "optimal",
+      "sha256": "eefca5cf4e2fc9a439b21cced2fca5300f7730494011b583c66f9742f1f72353",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0034",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0034.npz",
+      "reference": 10.636428133435679,
+      "reference_kind": "optimal",
+      "sha256": "27fb7630195256f6f15adccb8bf71070f53a89dd77acb62a3910a504c5c69f5a",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0035",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0035.npz",
+      "reference": 10.800635430613497,
+      "reference_kind": "optimal",
+      "sha256": "6514cea011c5104d5c7a68976535de43ca5b376f81c8027b04de916f6b11e111",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0036",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0036.npz",
+      "reference": 10.571183040451453,
+      "reference_kind": "optimal",
+      "sha256": "ca90998dfda811de480bda92b6d71f21ad8d6b4ecfc6eaaf1a17ab329b1aa9bf",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0037",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0037.npz",
+      "reference": 10.722984179597514,
+      "reference_kind": "optimal",
+      "sha256": "3e5ba00cd64e31e4a6e24da2f53b07e3ffac43804936a5f7299c002223113ce7",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0038",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0038.npz",
+      "reference": 10.772935975011562,
+      "reference_kind": "optimal",
+      "sha256": "0852d6c909bc2a2d24acc4b7bc6896aa93c170710762a98f06b64b1a8dc95bad",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0039",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0039.npz",
+      "reference": 10.837063469941086,
+      "reference_kind": "optimal",
+      "sha256": "e0778b85fcd026581a1a1e59a50ab4b07fc859e040d463baf661e58a0fac1786",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0040",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0040.npz",
+      "reference": 10.75619644943542,
+      "reference_kind": "optimal",
+      "sha256": "4093155c24b1cce73e6787b9f100b6d801e772edb98e27b380f12a45a42cd4b1",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0041",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0041.npz",
+      "reference": 10.662033791675436,
+      "reference_kind": "optimal",
+      "sha256": "3789f8933dfaa2cd4038224a96add9c905d5e467f3e54fa88a521387d167e780",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0042",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0042.npz",
+      "reference": 10.843490022432729,
+      "reference_kind": "optimal",
+      "sha256": "ca287aa730d2bbdd82025a6ae927a152818a8ec2d9af0f6ec3b64cf5a708f21d",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0043",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0043.npz",
+      "reference": 10.744404393828257,
+      "reference_kind": "optimal",
+      "sha256": "0c9723528502d9ebea9e77c54955e2c7df3daff07e3173e1d56f89337ead90a8",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0044",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0044.npz",
+      "reference": 10.625354618659697,
+      "reference_kind": "optimal",
+      "sha256": "1b04dcf4c31f7fc085818fdc869d3ad704fe8d94bba7272f2587eccf2b898b4c",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0045",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0045.npz",
+      "reference": 10.556700702355396,
+      "reference_kind": "optimal",
+      "sha256": "4ab15e9897ee4f1b71384a4281e3c23db6beaacc7c60f2b24ce639ba264e1488",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0046",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0046.npz",
+      "reference": 10.888493267983911,
+      "reference_kind": "optimal",
+      "sha256": "9a21ee126d575606517ab4539b437edcf02163d2cd735ec2b1e55d32c7bed49d",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0047",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0047.npz",
+      "reference": 10.429198407310182,
+      "reference_kind": "optimal",
+      "sha256": "2ac6777f18d9edbeb79b89b17066d175a63695c13d396f018edf4f9a3de7d8dd",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0048",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0048.npz",
+      "reference": 10.764338813647303,
+      "reference_kind": "optimal",
+      "sha256": "11e1e7ee96ff90a520aee1978e2e83dd4e63e49a0699fe985fe3d1d7618bc5c7",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0049",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0049.npz",
+      "reference": 11.076000650355837,
+      "reference_kind": "optimal",
+      "sha256": "a0fe6d6dcc3a3f81cdb9cdea6317d0d5eb3c85ecfe55fda2d9d0a00346efab9f",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0050",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0050.npz",
+      "reference": 10.762693613754525,
+      "reference_kind": "optimal",
+      "sha256": "ccfa83811ca8864e9eda94db8e17b6c407ed26ba112703ba36ae2e94dd95b508",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0051",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0051.npz",
+      "reference": 10.504512922794902,
+      "reference_kind": "optimal",
+      "sha256": "05f6795acdf7126e647cf31bde9d968e8ab6b9476d87f338006a2b5199881215",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0052",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0052.npz",
+      "reference": 10.794386209821477,
+      "reference_kind": "optimal",
+      "sha256": "bc377a1be5fd3327b4e4719b4081b7951ddd353a34e8649d96cda626b673b611",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0053",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0053.npz",
+      "reference": 10.567130009392,
+      "reference_kind": "optimal",
+      "sha256": "327c1a16e0f2a78951e082b89ea11e212c0e68fb02dcefa315b46977cba7ea09",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0054",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0054.npz",
+      "reference": 10.384909347143381,
+      "reference_kind": "optimal",
+      "sha256": "eaa1b5b5ac7f2e4de0d8eb784cd96304ca5eaed987892955a2ba2ba7390d4206",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0055",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0055.npz",
+      "reference": 10.851699769297502,
+      "reference_kind": "optimal",
+      "sha256": "c6f248693d643a07ff38b8d430feab7af274b534bc21c89cd719455b6b9d6f87",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0056",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0056.npz",
+      "reference": 10.412464124654589,
+      "reference_kind": "optimal",
+      "sha256": "7c673ac942b85ab6143d3f024fa1acf5a26444519c4a8422dc2d5a695753263c",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0057",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0057.npz",
+      "reference": 10.576425913802051,
+      "reference_kind": "optimal",
+      "sha256": "0d821025d60847feb7dceaf67775116435830dda222a6cd49af6558484a9c5c1",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0058",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0058.npz",
+      "reference": 10.22878919914716,
+      "reference_kind": "optimal",
+      "sha256": "3204b9503ac09dd7056311b021ab5574d21518916dffc4f75c03e0b14104a5d1",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0059",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0059.npz",
+      "reference": 10.453549602232934,
+      "reference_kind": "optimal",
+      "sha256": "d14ed9ffa7345d17b3575745939fae2577fe55d183e7020adb89fb158d2ad54f",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0060",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0060.npz",
+      "reference": 10.313498537015246,
+      "reference_kind": "optimal",
+      "sha256": "f918c6c566dc3c77c264fdc4a417cf369247083f940509e5ebb0f0b1a86362ea",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0061",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0061.npz",
+      "reference": 10.688451611884176,
+      "reference_kind": "optimal",
+      "sha256": "4a2ce35d83f09cf2cb5d024bf170bac663b3695de621343558ed266a623c54e1",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0062",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0062.npz",
+      "reference": 10.788218484956174,
+      "reference_kind": "optimal",
+      "sha256": "81a6ee09b02fe74067eb76dcfe3e45ff033b6e37b3cce61fbd5ace409f10b1c4",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0063",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0063.npz",
+      "reference": 10.587744779438989,
+      "reference_kind": "optimal",
+      "sha256": "6d016d14c20c482dd60d1091711df4f92a5c1233abf18ca8a53ba06f51477b0a",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    }
+  ],
+  "kind": "tsp_constructive",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

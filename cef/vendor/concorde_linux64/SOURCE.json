@@ -1,0 +1,27 @@
+{
+  "concorde_source": "https://www.math.uwaterloo.ca/tsp/concorde/downloads/codes/src/co031219.tgz",
+  "qsopt_source": "https://www.math.uwaterloo.ca/~bico/qsopt/beta/codes/linux64/qsopt.a",
+  "label": "Concorde co031219 x86_64; 64-bit LK gain, 128-bit fixed-point proof; QSopt 070825",
+  "files": [
+    {
+      "path": "bigguy_precision.patch",
+      "sha256": "b81ab1deb70c54dcf8f055e3cc4360bac398816f17bae75789e7367463033bfc"
+    },
+    {
+      "path": "BUILD.txt",
+      "sha256": "cfea69e8dd400e9acbe7271e4134647ab43e0ab6cc0f37ba4e54d1a1e56b6cfb"
+    },
+    {
+      "path": "concorde",
+      "sha256": "ab8b09344facc9e2bd2b55f0b986bb5c79415a37986a8475e8dd43a1a0287557"
+    },
+    {
+      "path": "concorde_original.tgz",
+      "sha256": "c3650a59c8d57e0a00e81c1288b994a99c5aa03e5d96a314834c2d8f9505c724"
+    },
+    {
+      "path": "linkern_precision.patch",
+      "sha256": "5943b4d1d81c191baa3b6015d51056f6f527fc655195e0b7112c37043186e0ea"
+    }
+  ]
+}

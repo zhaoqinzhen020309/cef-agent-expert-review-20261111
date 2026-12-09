@@ -1,0 +1,76 @@
+{
+  "contract_id": "tsp_gls_minimal_seeded_v2",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "array",
+    "method_name": "solve",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "distance_matrix",
+      "deadline",
+      "iteration_limit",
+      "seed"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "eil",
+      "id": "eil51",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\eil51.npz",
+      "reference": 426.0,
+      "reference_kind": "optimal",
+      "sha256": "db04e93c02e2b1acafdc657bb94cd00c138ced6978944e535d3b8bc966211633",
+      "size": 51,
+      "source": {
+        "distance": {
+          "dimension": 51,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "eil51"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/eil51.tsp"
+      }
+    },
+    {
+      "family": "kroa",
+      "id": "kroA100",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\kroA100.npz",
+      "reference": 21282.0,
+      "reference_kind": "optimal",
+      "sha256": "863501a71193c0ae2febe761b46f44e1857ac7c8db3d86af8c360c38b9943562",
+      "size": 100,
+      "source": {
+        "distance": {
+          "dimension": 100,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "kroA100"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/kroA100.tsp"
+      }
+    },
+    {
+      "family": "ch",
+      "id": "ch150",
+      "path": "D:\\Work\\0919\\data\\bundles\\v2\\tsp_gls\\instances\\ch150.npz",
+      "reference": 6528.0,
+      "reference_kind": "optimal",
+      "sha256": "440ba092d097e8a0db21952013b16016b540e7e0d6fb793ac33aa87bf7e7f872",
+      "size": 150,
+      "source": {
+        "distance": {
+          "dimension": 150,
+          "edge_weight_format": null,
+          "edge_weight_type": "EUC_2D",
+          "name": "ch150"
+        },
+        "url": "https://raw.githubusercontent.com/mastqe/tsplib/775541365dc3f7f3cd6faa8d0e206036d2c45e0e/ch150.tsp"
+      }
+    }
+  ],
+  "kind": "tsp_gls",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

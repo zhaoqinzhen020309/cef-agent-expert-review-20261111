@@ -1,0 +1,418 @@
+{
+  "scope": "One synthetic 12-customer smoke case only; not proof of all-instance compatibility",
+  "constructive": [
+    {
+      "file": "heuristics_cvrp_eoh_run1_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_eoh_run2_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_eoh_run3_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_funsearch_run1_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_funsearch_run2_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_funsearch_run3_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_reevo_run1_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_reevo_run2_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    },
+    {
+      "file": "heuristics_cvrp_reevo_run3_top10.py",
+      "checks": [
+        {
+          "index": 0,
+          "valid": true
+        },
+        {
+          "index": 1,
+          "valid": true
+        },
+        {
+          "index": 2,
+          "valid": true
+        },
+        {
+          "index": 3,
+          "valid": true
+        },
+        {
+          "index": 4,
+          "valid": true
+        },
+        {
+          "index": 5,
+          "valid": true
+        },
+        {
+          "index": 6,
+          "valid": true
+        },
+        {
+          "index": 7,
+          "valid": true
+        },
+        {
+          "index": 8,
+          "valid": true
+        },
+        {
+          "index": 9,
+          "valid": true
+        }
+      ]
+    }
+  ],
+  "atlas": {
+    "valid": true,
+    "elapsed_s": 1.3279999999940628,
+    "customer_indexing": "Published ATLAS returns zero-based customer indices; project adapter must add one"
+  },
+  "vrpagent": {
+    "status": "Source downloaded only; missing AgentDesigned.h and Utils.h in this release prevents standalone compilation"
+  }
+}

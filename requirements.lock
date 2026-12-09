@@ -1,0 +1,4 @@
+# Canonical formal-protocol runtime: D:\Anaconda3\envs\llm4ad\python.exe.
+# Locked on 2026-08-10 after verifying the active conda environment.
+numpy==1.26.4
+jsonschema==4.26.0

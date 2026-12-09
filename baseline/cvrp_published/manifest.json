@@ -1,0 +1,278 @@
+[
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_eoh_run1_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_eoh_run1_top10.py",
+    "sha256": "576e1f1a0080d4d822600a3a19d073bfd9574c1bbb29495c34ea66c507672101",
+    "bytes": 15033,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_eoh_run2_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_eoh_run2_top10.py",
+    "sha256": "9971c8c0f3e824b5a53f5b6246b8662c1d98f33ab4d29ea9fef29ce1834805af",
+    "bytes": 14686,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_eoh_run3_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_eoh_run3_top10.py",
+    "sha256": "51081cc4381379948d4b93876a7917cde7e05c80426914dae4a8b337cb6eccc9",
+    "bytes": 16653,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_reevo_run1_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_reevo_run1_top10.py",
+    "sha256": "9147f36b3bc602e3468c1aeb0d2a60aef3f081510bf64b6c3f4ac02e1c549460",
+    "bytes": 43111,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_reevo_run2_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_reevo_run2_top10.py",
+    "sha256": "0adf9ff7a4b8d9eece340fd0650b67ddf8a44378e9647cb83c079a0556287aa1",
+    "bytes": 29386,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_reevo_run3_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_reevo_run3_top10.py",
+    "sha256": "2e69af680d4a81fc44d8dd238644696e73dcdab6284033b4898bf674ec621f6f",
+    "bytes": 44768,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_funsearch_run1_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_funsearch_run1_top10.py",
+    "sha256": "cc894f2aa28765eb3e89d096c77a8698a38ef39e4897d2bdb0a3138921972864",
+    "bytes": 16344,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_funsearch_run2_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_funsearch_run2_top10.py",
+    "sha256": "b5580d87f06740526e8f3bbb23b5e91398b740df68902d68e28410a54ff6397e",
+    "bytes": 17131,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "FeiLiu36/EoH-S",
+    "commit": "7d4b1f77d1b101125cd713b1d247e3a2e46cf407",
+    "path": "heuristics/heuristics/heuristics_cvrp_funsearch_run3_top10.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\FeiLiu36__EoH-S\\heuristics\\heuristics\\heuristics_cvrp_funsearch_run3_top10.py",
+    "sha256": "2b82936c1001a5ba5b487e94240dfeb4742ea6ac872b504daae73bd70baf55de",
+    "bytes": 13813,
+    "functions": 10,
+    "provenance": "EoH-S authors reproduction, not original-method author artifact",
+    "loading": "Remove brace-only description lines and compile each function separately; raw file is not an importable module"
+  },
+  {
+    "repository": "Danial-Yazdani/ATLAS",
+    "commit": "93f6b69948bd928cae83cbf80b6ec6bec0c5c116",
+    "path": "LICENSE",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\Danial-Yazdani__ATLAS\\LICENSE",
+    "url": "https://raw.githubusercontent.com/Danial-Yazdani/ATLAS/93f6b69948bd928cae83cbf80b6ec6bec0c5c116/LICENSE",
+    "sha256": "fe495f76c0c17e93b9a40ce3d2cdf331adda82eb198ad93baf7755ea8e46e0a4",
+    "bytes": 1098
+  },
+  {
+    "repository": "Danial-Yazdani/ATLAS",
+    "commit": "93f6b69948bd928cae83cbf80b6ec6bec0c5c116",
+    "path": "SAMPLE_SYNTHESIZED_ALGORITHMS/README.md",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\Danial-Yazdani__ATLAS\\SAMPLE_SYNTHESIZED_ALGORITHMS\\README.md",
+    "url": "https://raw.githubusercontent.com/Danial-Yazdani/ATLAS/93f6b69948bd928cae83cbf80b6ec6bec0c5c116/SAMPLE_SYNTHESIZED_ALGORITHMS/README.md",
+    "sha256": "4a11be50980ba5967fe7fa8d6f2b73d1284b617c19dc9669f2907005fc900149",
+    "bytes": 1795
+  },
+  {
+    "repository": "Danial-Yazdani/ATLAS",
+    "commit": "93f6b69948bd928cae83cbf80b6ec6bec0c5c116",
+    "path": "SAMPLE_SYNTHESIZED_ALGORITHMS/CVRP/Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\Danial-Yazdani__ATLAS\\SAMPLE_SYNTHESIZED_ALGORITHMS\\CVRP\\Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.py",
+    "url": "https://raw.githubusercontent.com/Danial-Yazdani/ATLAS/93f6b69948bd928cae83cbf80b6ec6bec0c5c116/SAMPLE_SYNTHESIZED_ALGORITHMS/CVRP/Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.py",
+    "sha256": "109e72901eb7fd646dbd24d25745f73c4969f1493c2140a619a252e0a8a09ca1",
+    "bytes": 22651,
+    "syntax_valid": true,
+    "entry_points": [
+      "solve_cvrp"
+    ],
+    "runtime_lines": [
+      "random.seed(42)",
+      "time_limit = min(max(15.0, 0.12 * n), 120.0)",
+      "def improve_with_lns(seed_routes, time_budget):",
+      "while it < max_iters and (time.time() - start_t) < time_budget:",
+      "per_seed_time = max(3.0, time_limit / max(1, len(unique_seeds)))",
+      "rem_time = time_limit - (time.time() - time_start)"
+    ]
+  },
+  {
+    "repository": "Danial-Yazdani/ATLAS",
+    "commit": "93f6b69948bd928cae83cbf80b6ec6bec0c5c116",
+    "path": "SAMPLE_SYNTHESIZED_ALGORITHMS/CVRP/Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.json",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\Danial-Yazdani__ATLAS\\SAMPLE_SYNTHESIZED_ALGORITHMS\\CVRP\\Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.json",
+    "url": "https://raw.githubusercontent.com/Danial-Yazdani/ATLAS/93f6b69948bd928cae83cbf80b6ec6bec0c5c116/SAMPLE_SYNTHESIZED_ALGORITHMS/CVRP/Hybrid_Multi-Start_Clustered-Repair_Large_Neighborhood_Search_for_CVRP.json",
+    "sha256": "d0b7005ff48923b3c42d7ccfcb754fd455eea2c2d11e748e15697e9f74207176",
+    "bytes": 25863
+  },
+  {
+    "repository": "ai4co/reevo",
+    "commit": "6dce18257da5e11db2d138e417a2fffc5c72d05f",
+    "path": "LICENSE",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__reevo\\LICENSE",
+    "url": "https://raw.githubusercontent.com/ai4co/reevo/6dce18257da5e11db2d138e417a2fffc5c72d05f/LICENSE",
+    "sha256": "6e9394ee2d42f54bb6cb88a8695e7dca34de2788897a182ceea907844f25667c",
+    "bytes": 1066
+  },
+  {
+    "repository": "ai4co/reevo",
+    "commit": "6dce18257da5e11db2d138e417a2fffc5c72d05f",
+    "path": "problems/cvrp_aco/aco.py",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__reevo\\problems\\cvrp_aco\\aco.py",
+    "url": "https://raw.githubusercontent.com/ai4co/reevo/6dce18257da5e11db2d138e417a2fffc5c72d05f/problems/cvrp_aco/aco.py",
+    "sha256": "511674415d57b0da25cef3fd1a3feb90a40254ea8a037b875cb9c101d11eba76",
+    "bytes": 5334,
+    "syntax_valid": true,
+    "entry_points": [],
+    "runtime_lines": []
+  },
+  {
+    "repository": "ai4co/reevo",
+    "commit": "6dce18257da5e11db2d138e417a2fffc5c72d05f",
+    "path": "problems/cvrp_aco/test.ipynb",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__reevo\\problems\\cvrp_aco\\test.ipynb",
+    "url": "https://raw.githubusercontent.com/ai4co/reevo/6dce18257da5e11db2d138e417a2fffc5c72d05f/problems/cvrp_aco/test.ipynb",
+    "sha256": "596aa7f2e7a60ef817a13f58d34fea6ef75dec28dc57e48c9940dfe54a73234a",
+    "bytes": 6820
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "README.md",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\README.md",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/README.md",
+    "sha256": "cb47dbcdb987abcefe0836215df1d10209f8dc3bffa49b99da039ed585135db9",
+    "bytes": 240
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.3972.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.3972.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.3972.cpp",
+    "sha256": "bc98d6110f60995294c42f3b33df7982f1a6d168e906de868e05e832bd9e1c5b",
+    "bytes": 23524
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.3980.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.3980.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.3980.cpp",
+    "sha256": "ddeb65498ef51558199f33766a488a7aa6ad8367ad4c44b2f60e797beae8cfa3",
+    "bytes": 11584
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4030.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4030.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4030.cpp",
+    "sha256": "e9ce01168e818ef0659569508cebeb200bff305ef6d32e69ed5fb5f6c52cdb8f",
+    "bytes": 14959
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4060.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4060.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4060.cpp",
+    "sha256": "a8d46943e6b16e43872c690dd4284920dd45c794914069477a60c30ac5dba4d0",
+    "bytes": 22018
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4121.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4121.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4121.cpp",
+    "sha256": "3cad4afa08f4cd455a3e31daee59433868998fc48b4cc5e92420375130ef0278",
+    "bytes": 13730
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4173.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4173.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4173.cpp",
+    "sha256": "095eba1228afac360b5b2da2888185db7c909ade01f57625e679c1cee8ae7f2f",
+    "bytes": 14372
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4292.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4292.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4292.cpp",
+    "sha256": "5cebdad79fe76ae71f5c7509514c107232efd773f14d0e038b84c087eba39dbc",
+    "bytes": 6286
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4608.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4608.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4608.cpp",
+    "sha256": "88c4447f3b78a40f3c270214025260614f7e5770e95ebb4cad6047c78c65eedc",
+    "bytes": 14191
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4656.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4656.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4656.cpp",
+    "sha256": "a7735021ba63e892153cfd52d96b874366d59b9b2db3d5f336396480f980a70c",
+    "bytes": 8432
+  },
+  {
+    "repository": "ai4co/vrpagent",
+    "commit": "c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce",
+    "path": "generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4841.cpp",
+    "local_path": "C:\\Users\\REVIEW_USER\\Desktop\\eohagent\\0921\\baseline\\cvrp_published\\ai4co__vrpagent\\generated_heuristics\\cvrp\\optimized_heuristics\\best_solution_36.4841.cpp",
+    "url": "https://raw.githubusercontent.com/ai4co/vrpagent/c0e37da7dc5eb2e0ab05490ca4bc23adcd7576ce/generated_heuristics/cvrp/optimized_heuristics/best_solution_36.4841.cpp",
+    "sha256": "33cbb2bb6704ed0f68285f3dc573539a1673809495a17ae8241311cd7d19835b",
+    "bytes": 10657
+  }
+]

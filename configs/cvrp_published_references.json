@@ -1,0 +1,6 @@
+{
+  "source": "https://galgos.inf.puc-rio.br/cvrplib/",
+  "checked_on": "2026-11-16",
+  "description": "Published original-distance reference values for instance headers that omit the reference. These are dataset metadata, not solver-generated substitutes.",
+  "references": {"M-n200-k16": 1274.0}
+}

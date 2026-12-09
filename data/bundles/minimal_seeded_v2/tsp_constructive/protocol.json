@@ -1,0 +1,96 @@
+{
+  "blind": {
+    "commitment": "not_registered:no_blind_claim"
+  },
+  "data_root": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v2\\tsp_constructive",
+  "metadata": {
+    "AHD_raw_dataset_match": false,
+    "candidate_budget": 100,
+    "comparison": "distribution_matched_only",
+    "design_instances": 64,
+    "parent_protocol": "D:\\Work\\0919\\data\\bundles\\minimal_v1\\tsp_constructive\\protocol.json",
+    "target_gap_percent": 13.0,
+    "validation_counts": {
+      "100": 64,
+      "200": 64,
+      "50": 64
+    },
+    "acceptance_scope": "fixed_minimal_validation_only",
+    "full_validation_requested": false,
+    "warm_start": {
+      "status": "TRAINING_SELECTED",
+      "name": "bounded_rollout",
+      "source": {
+        "path": "D:\\Work\\0919\\runs\\minimal_controls_v2\\candidates\\tsp_constructive\\bounded_rollout\\solver.py",
+        "sha256": "3baf853ccd313302bd6be572c8f96f7fa9939647655dcd732560b21647ce4a37",
+        "origin": "D:\\Work\\0919\\problems\\tsp_constructive\\engineering_controls\\bounded_rollout.py"
+      },
+      "training_gap_percent": 9.583928870760623,
+      "validation_used_for_selection": false
+    },
+    "baseline_interpretation": "training-selected engineering seed, shared by every compared search method"
+  },
+  "protocol_id": "tsp_constructive_minimal_seeded_v2",
+  "task": {
+    "baseline_path": "D:\\Work\\0919\\problems\\tsp_constructive\\minimal_seed_v2\\solver.py",
+    "description": "Design ONLY the next-city selection policy f(current_node, destination_node, unvisited_nodes, distance_matrix)->integer node. A fixed external greedy loop starts at depot 0 and appends the selected unvisited city, then closes the cycle. No local search or replacement of the completed tour is available. Minimize total Euclidean length. Helper functions are permitted within the policy. Never modify inputs.",
+    "entry_contract": {
+      "class_name": "SearchStrategy",
+      "input_kind": "constructive_tsp",
+      "method_name": "select_next_node",
+      "output_kind": "permutation",
+      "parameters": [
+        "self",
+        "current_node",
+        "destination_node",
+        "unvisited_nodes",
+        "distance_matrix"
+      ]
+    },
+    "evaluator_module": "agent_ahd.evaluators.manifest_evaluator",
+    "name": "tsp_constructive",
+    "operating_spec": {
+      "deployment_sizes": [
+        50,
+        100,
+        200
+      ],
+      "design_sizes": [
+        50
+      ],
+      "interface_restriction": "next city only; no completed-tour local search",
+      "max_input_size": 200,
+      "policy_calls_per_instance": "n-1"
+    }
+  },
+  "train": {
+    "family_by_instance": {
+      "train50_0000": "N=50",
+      "train50_0001": "N=50",
+      "train50_0002": "N=50",
+      "train50_0003": "N=50"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "train50_0000",
+      "train50_0001",
+      "train50_0002",
+      "train50_0003"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v2\\tsp_constructive\\train.json"
+  },
+  "validation": {
+    "family_by_instance": {
+      "val50_0000": "N=50",
+      "val100_0000": "N=100",
+      "val200_0000": "N=200"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "val50_0000",
+      "val100_0000",
+      "val200_0000"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_seeded_v2\\tsp_constructive\\validation.json"
+  }
+}

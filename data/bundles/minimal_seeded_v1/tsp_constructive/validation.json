@@ -1,0 +1,67 @@
+{
+  "contract_id": "tsp_constructive_minimal_seeded_v1",
+  "entry_contract": {
+    "class_name": "SearchStrategy",
+    "input_kind": "constructive_tsp",
+    "method_name": "select_next_node",
+    "output_kind": "permutation",
+    "parameters": [
+      "self",
+      "current_node",
+      "destination_node",
+      "unvisited_nodes",
+      "distance_matrix"
+    ]
+  },
+  "execution": "one_fresh_process_per_candidate_batch; parent_deadline_per_instance_seed",
+  "instances": [
+    {
+      "family": "N=50",
+      "id": "val50_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val50_0000.npz",
+      "reference": 5.694124583578052,
+      "reference_kind": "optimal",
+      "sha256": "b319581cfe68fcda698115788b9a94e21b19e7d20f3b625552d6685a3021ecd8",
+      "size": 50,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=100",
+      "id": "val100_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val100_0000.npz",
+      "reference": 8.078720043092039,
+      "reference_kind": "optimal",
+      "sha256": "6dd37330ffd49c9980850223d582e1dd6bc0d01c5f3f8c285df06f26161ed9f3",
+      "size": 100,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    },
+    {
+      "family": "N=200",
+      "id": "val200_0000",
+      "path": "D:\\Work\\0919\\data\\bundles\\tsp_constructive\\instances\\val200_0000.npz",
+      "reference": 10.735109490558013,
+      "reference_kind": "optimal",
+      "sha256": "a2ff62ac04bee38f47b7c085e173ea1bc453c266001d040ff1e515befcf85c0f",
+      "size": 200,
+      "source": {
+        "generator": "https://github.com/ai4co/reevo/blob/main/problems/tsp_constructive/gen_inst.py",
+        "generator_seed": 1234,
+        "raw_AHD_dataset_match": false,
+        "reference_solver": "scipy.optimize.milp"
+      }
+    }
+  ],
+  "kind": "tsp_constructive",
+  "schema": "task_dataset_v1",
+  "split": "validation"
+}

@@ -1,0 +1,84 @@
+{
+  "blind": {
+    "commitment": "not_registered:no_blind_claim"
+  },
+  "data_root": "D:\\Work\\0919\\data\\bundles\\minimal_diagnostic_v1\\cvrp",
+  "metadata": {
+    "fold": 0,
+    "folds": 5,
+    "formal_time_sec": 10,
+    "literature_time_matched": false,
+    "parent_protocol": "D:\\Work\\0919\\data\\bundles\\guidance_v1\\cvrp\\fold_0\\protocol.json",
+    "pilot_time_sec": 2,
+    "seeds_per_instance": 10,
+    "split": "size_sorted_round_robin",
+    "acceptance_scope": "fixed_minimal_validation_only",
+    "full_validation_requested": false,
+    "baseline_source_sha256": "f77eccf7b70b7d3df1c39f7adfe69315ba114e91f29a67c2f91b98f8722c0a2b",
+    "validation_used_for_selection": false
+  },
+  "protocol_id": "cvrp_minimal_diagnostic_v1",
+  "task": {
+    "baseline_path": "D:\\Work\\0919\\problems\\cvrp\\minimal_diagnostic_seed_v1\\solver.py",
+    "description": "Minimize symmetric CVRP total distance. Input dict has distance_matrix, demands, capacity. Depot is 0. Return list[list[int]] of nonempty customer routes, EXCLUDING depot. Visit every customer exactly once, never exceed capacity on any route. Vehicle count is unbounded (the X filename k is not a fleet constraint). Return before absolute time.time deadline. External evaluator validates feasibility and computes gap to frozen BKS.",
+    "entry_contract": {
+      "class_name": "SearchStrategy",
+      "input_kind": "mapping",
+      "method_name": "solve",
+      "output_kind": "routes",
+      "parameters": [
+        "self",
+        "instance",
+        "deadline",
+        "iteration_limit",
+        "seed"
+      ]
+    },
+    "evaluator_module": "agent_ahd.evaluators.manifest_evaluator",
+    "name": "cvrp",
+    "operating_spec": {
+      "capacity_feasibility": "every route demand <= capacity",
+      "customer_count_range": [
+        100,
+        1000
+      ],
+      "max_input_size": 1001
+    }
+  },
+  "train": {
+    "family_by_instance": {
+      "X-n106-k14": "size_band_0",
+      "X-n204-k19": "size_band_1",
+      "X-n401-k29": "size_band_2",
+      "X-n613-k62": "size_band_3",
+      "X-n801-k40": "size_band_4"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "X-n106-k14",
+      "X-n204-k19",
+      "X-n401-k29",
+      "X-n613-k62",
+      "X-n801-k40"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_diagnostic_v1\\cvrp\\train.json"
+  },
+  "validation": {
+    "family_by_instance": {
+      "X-n101-k25": "size_band_0",
+      "X-n219-k73": "size_band_1",
+      "X-n420-k130": "size_band_2",
+      "X-n655-k131": "size_band_3",
+      "X-n819-k171": "size_band_4"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "X-n101-k25",
+      "X-n219-k73",
+      "X-n420-k130",
+      "X-n655-k131",
+      "X-n819-k171"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_diagnostic_v1\\cvrp\\validation.json"
+  }
+}

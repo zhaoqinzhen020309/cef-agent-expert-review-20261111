@@ -1,0 +1,4 @@
+{"data": {"kind": "data"}, "kind": "scope", "seq": 0, "time": 1794707154.865248}
+{"data": {"reason": "initial existing workflow", "source_hash": "b7cd28296f0c77f08cf70fe25fac1162d83d5e6af0f746f13d4285a6559c3235"}, "kind": "activated", "seq": 1, "time": 1794707154.8702338}
+{"data": {"previous_source_hash": "b7cd28296f0c77f08cf70fe25fac1162d83d5e6af0f746f13d4285a6559c3235", "reason": "finish_task consumes the validated flat task submission; not a measured RSI improvement", "source_hash": "594b566d2fa0bd7ba876d84a1179721b87acc0979abe4bd7b9a06a1f28f4bb63"}, "kind": "builtin_contract_repaired", "seq": 2, "time": 1794731709.9245234}
+{"data": {"reason": "built-in submission contract repair", "source_hash": "594b566d2fa0bd7ba876d84a1179721b87acc0979abe4bd7b9a06a1f28f4bb63"}, "kind": "activated", "seq": 3, "time": 1794731709.926524}

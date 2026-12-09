@@ -1,0 +1,77 @@
+{
+  "blind": {
+    "commitment": "not_registered:no_blind_claim"
+  },
+  "data_root": "D:\\Work\\0919\\data\\bundles\\minimal_v1\\fssp",
+  "metadata": {
+    "fold": 0,
+    "folds": 5,
+    "literature_reference_matched": false,
+    "parent_protocol": "D:\\Work\\0919\\data\\bundles\\guidance_v1\\fssp\\fold_0\\protocol.json",
+    "reference_version": "Zenodo 4542886",
+    "target_gap_percent": 0.14,
+    "target_status": "provisional_until_same_reference_and_budget_verified",
+    "acceptance_scope": "fixed_minimal_validation_only",
+    "full_validation_requested": false
+  },
+  "protocol_id": "fssp_minimal_acceptance_v1",
+  "task": {
+    "baseline_path": "D:\\Work\\0919\\problems\\fssp\\problem.py",
+    "description": "Minimize permutation flow shop makespan. Input processing_times has shape (jobs, machines); all jobs traverse machines in the same order, without preemption. Return one permutation of job indices, shared by all machines. Minimize makespan under the standard unlimited-buffer model. Return before absolute time.time deadline. External evaluator validates and scores the permutation.",
+    "entry_contract": {
+      "class_name": "SearchStrategy",
+      "input_kind": "array",
+      "method_name": "solve",
+      "output_kind": "permutation",
+      "parameters": [
+        "self",
+        "processing_times",
+        "deadline",
+        "iteration_limit",
+        "seed"
+      ]
+    },
+    "evaluator_module": "agent_ahd.evaluators.manifest_evaluator",
+    "name": "fssp",
+    "operating_spec": {
+      "jobs_range": [
+        20,
+        200
+      ],
+      "machine_counts": [
+        5,
+        10,
+        20
+      ],
+      "max_input_size": 200
+    }
+  },
+  "train": {
+    "family_by_instance": {
+      "ta002": "20_5",
+      "ta042": "50_10",
+      "ta082": "100_20"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "ta002",
+      "ta042",
+      "ta082"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_v1\\fssp\\train.json"
+  },
+  "validation": {
+    "family_by_instance": {
+      "ta001": "20_5",
+      "ta041": "50_10",
+      "ta081": "100_20"
+    },
+    "format": "task_dataset_v1",
+    "instance_ids": [
+      "ta001",
+      "ta041",
+      "ta081"
+    ],
+    "source_path": "D:\\Work\\0919\\data\\bundles\\minimal_v1\\fssp\\validation.json"
+  }
+}
