@@ -3,7 +3,7 @@ import copy,json,math,os,subprocess,sys,tempfile,time
 from concurrent.futures import Future, ThreadPoolExecutor, TimeoutError as FutureTimeout
 from pathlib import Path
 from threading import Event
-from .patch import check_source, error_frames, observer_capable
+from .patch import STAGE3_MEMORY_MB, check_source, error_frames, observer_capable
 from .process_cpu import close_process_stdin, kill_process, stop_process, wait_process
 from .solver_progress import DEFAULT_FRACTIONS, parse_progress
 
@@ -118,15 +118,21 @@ def deadline_exceeded(elapsed,limit):
     return elapsed>limit+DEADLINE_TOLERANCE_S
 
 class Runner:
-    def __init__(self,time_limit_s=60,memory_mb=1024,*,completion_wait_s=_DEFAULT_COMPLETION_WAIT,stage3=None):
+    def __init__(self,time_limit_s=60,memory_mb=None,*,completion_wait_s=_DEFAULT_COMPLETION_WAIT,stage3=None):
         if completion_wait_s is _DEFAULT_COMPLETION_WAIT:
             self._completion_wait_override=None
         else:
             if isinstance(completion_wait_s,bool) or not isinstance(completion_wait_s,(int,float)) or not math.isfinite(completion_wait_s) or completion_wait_s<0:
                 raise ValueError("completion_wait_s must be nonnegative and finite")
             self._completion_wait_override=completion_wait_s
-        self.limit,self.memory_mb=time_limit_s,memory_mb
+        self.limit,self._memory_mb=time_limit_s,memory_mb
         self.stage3 = stage3
+
+    @property
+    def memory_mb(self):
+        if self._memory_mb is not None:
+            return self._memory_mb
+        return STAGE3_MEMORY_MB if self.stage3 is not None and sys.platform.startswith('linux') else 1024
 
     def _completion_wait(self,limit):
         if self._completion_wait_override is not None:

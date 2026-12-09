@@ -31,7 +31,8 @@ SYSTEM_BUILTINS = frozenset({'open', 'eval', 'exec', 'compile', '__import__', 'i
 SYSTEM_ATTRIBUTES = frozenset({
     '__subclasses__', '__bases__', '__mro__', '__globals__', '__code__', '__builtins__',
 })
-SCIENTIFIC_PACKAGES = frozenset({'numpy', 'scipy', 'networkx'})
+SCIENTIFIC_PACKAGES = frozenset({'scipy', 'networkx'})
+STAGE3_MEMORY_MB = 2048
 
 
 class ExecutionPolicyError(ValueError):

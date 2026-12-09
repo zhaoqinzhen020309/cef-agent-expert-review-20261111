@@ -40,19 +40,24 @@ def stage3_schemas(mode, *, independent=False, cold=False, whitebox=True, second
         registration['description'] += ' Attach the structural blueprint for host completion at the twelve-step limit.'
     tools.extend([
         _schema('pilot_check', f'Run DEV_CASES[::4] in parallel at the full {seconds:g}s per case; '
-                'evaluate_on_dev reuses these exact results.'
+                'evaluate_on_dev reuses these exact results. For a pool member, read existing pilot receipts for free.'
                 + (' Initialization allows two distinct candidate pilots, including those started by evaluate_on_dev.'
                    if cold else ''),
                 dict(source_id=string), ['source_id']),
         _schema('evaluate_on_dev', 'Submit this solver for the full DEV board and end the session. '
-                'Previously measured pilot cases are reused. ' + BLUEPRINT_GUIDE,
+                'Previously measured pilot cases are reused. '
+                + ('When evolving from a parent, the candidate must strictly improve on a valid pilot. '
+                   if mode == 'exec_aware' and not independent else '') + BLUEPRINT_GUIDE,
                 dict(source_id=string, design_blueprint=string), ['source_id', 'design_blueprint']),
     ])
     if mode == 'exec_aware' and whitebox:
         tools.extend([
             _schema('inspect_case', 'Read an available source’s measured DEV case, including progress or violation.',
                     dict(case_id=string, source_id=string), ['case_id']),
-            _schema('whitebox_run', 'Run restricted computation on DEV_CASES, a list of {id, instance}; each instance '
+            _schema('whitebox_run', 'Pre-injected globals (use directly, DO NOT import): DEV_CASES, evaluate_case, '
+                    'load_solver, load_solver_module, profile_run. Allowed imports: numpy and standard Python compute '
+                    'modules; do NOT import os, sys, io, or importlib. '
+                    'DEV_CASES is a list of {id, instance}; each instance '
                     'is a lazy local copy. evaluate_case(instance, solution) validates against the original DEV input. '
                     'load_solver(source_id) returns source text. load_solver_module(source_id) loads its compute-only '
                     'module, including solve and helpers. profile_run(source_id, instance, time_limit_s, seed) '
@@ -182,6 +187,8 @@ class Stage3Tools(SolverSourceTools):
         return self._evidence(sid, case_id, row)
 
     def pilot_check(self, source_id):
+        if isinstance(source_id, str) and source_id in self.pool:
+            return dict(self._pilot_feedback(source_id), cached_pool_member=True)
         self._check_candidate(source_id)
         previous = next((r for r in self.journal.of('stage3_pilot') if r['source_id'] == source_id), None)
         if previous is not None:
@@ -199,8 +206,12 @@ class Stage3Tools(SolverSourceTools):
                 self.journal.add('stage3_pilot_started', source_id)
         if not cached_failure:
             self.ledger.evaluate([source_id], self.pilot, stop_on_invalid=True)
-        measured = [(cid, self.ledger.get(source_id, cid)) for cid in self.pilot
-                    if self.ledger.get(source_id, cid) is not None]
+        feedback = self._pilot_feedback(source_id)
+        self.journal.add('stage3_pilot', dict(source_id=source_id, feedback=feedback))
+        return feedback
+
+    def _pilot_feedback(self, source_id):
+        measured = [(cid, row) for cid in self.pilot if (row := self.ledger.get(source_id, cid)) is not None]
         invalid = [(cid, row) for cid, row in measured if not row['valid']]
         counts = dict(wins=0, ties=0, losses=0)
         cases = []
@@ -221,8 +232,14 @@ class Stage3Tools(SolverSourceTools):
         if self.whitebox:
             feedback.update(cases=cases, leaf_hotspots=self._hotspots(source_id, [row for _, row in measured]),
                             sample_interval_s=0.02)
-        self.journal.add('stage3_pilot', dict(source_id=source_id, feedback=feedback))
         return feedback
+
+    def _pilot_ranking(self, candidates):
+        projected = {sid: dict(values={cid: entry['values'][cid] for cid in self.pilot})
+                     for sid, entry in self.pool.items()}
+        projected.update({sid: dict(values={cid: objective(self.ledger.get(sid, cid)) for cid in self.pilot})
+                          for sid in candidates})
+        return self.ranking(projected)
 
     def evaluate_on_dev(self, source_id, design_blueprint):
         return self._evaluate_on_dev(source_id, design_blueprint, 'model')
@@ -242,6 +259,16 @@ class Stage3Tools(SolverSourceTools):
                         or any(parts[k] == previous.get(k) for k in parts)
                         or syntax_shape(source) == syntax_shape(self.archive.read_source(sid))):
                     raise ValueError('initialization requires a different data structure, search mechanism and AST shape')
+        if (not self.cold and blueprint_origin == 'model' and self.parent is not None
+                and not self.independent and self.mode == 'exec_aware'):
+            pilot = self.pilot_check(source_id)
+            if not pilot['valid']:
+                return dict(source_id=source_id, valid=False, status='pilot_failed', pilot=pilot)
+            measured = {row['source_id']: row for row in self._pilot_ranking([source_id])}
+            if not improves(measured[source_id], measured[self.parent], self.scorer, self.ledger.direction):
+                return dict(source_id=source_id, valid=True, status='pilot_not_improving', pilot=pilot,
+                            message='Candidate did not strictly improve over parent on the 16 pilot cases; '
+                                    'refine your algorithm further before calling evaluate_on_dev.')
         if not self.ledger.available(source_id, self.board):
             raise CaseBudgetExhausted('insufficient budget to complete this solver on DEV_CASES')
         if self.cold:
@@ -302,16 +329,14 @@ class Stage3Tools(SolverSourceTools):
     def complete_passed_pilot(self):
         if self.parent is None or self.vault():
             return None
-        projected = {sid: dict(values={cid: entry['values'][cid] for cid in self.pilot})
-                     for sid, entry in self.pool.items()}
-        candidates = {}
+        candidates = []
         for row in self.journal.of('stage3_pilot'):
             sid = row['source_id']
             if row['feedback']['valid'] and self.ledger.available(sid, self.board):
-                candidates[sid] = dict(values={cid: objective(self.ledger.get(sid, cid)) for cid in self.pilot})
+                candidates.append(sid)
         if not candidates:
             return None
-        ranking = self.ranking(dict(projected, **candidates))
+        ranking = self._pilot_ranking(candidates)
         parent = next(row for row in ranking if row['source_id'] == self.parent)
         for row in ranking:
             sid = row['source_id']

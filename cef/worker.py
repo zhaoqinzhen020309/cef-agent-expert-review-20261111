@@ -5,18 +5,28 @@ from numbers import Integral
 from threading import Event, Thread, get_ident
 
 if __package__:
-    from .patch import (SCIENTIFIC_PACKAGES, SYSTEM_ATTRIBUTES, SYSTEM_BUILTINS, SYSTEM_PACKAGES,
+    from .patch import (SCIENTIFIC_PACKAGES, STAGE3_MEMORY_MB, SYSTEM_ATTRIBUTES, SYSTEM_BUILTINS, SYSTEM_PACKAGES,
                         SourceAttributeError, check_source, error_frames)
 else:
     from pathlib import Path
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     try:
-        from patch import (SCIENTIFIC_PACKAGES, SYSTEM_ATTRIBUTES, SYSTEM_BUILTINS, SYSTEM_PACKAGES,
+        from patch import (SCIENTIFIC_PACKAGES, STAGE3_MEMORY_MB, SYSTEM_ATTRIBUTES, SYSTEM_BUILTINS, SYSTEM_PACKAGES,
                         SourceAttributeError, check_source, error_frames)
     finally:
         sys.path.pop(0)
 
 SAFE_MODULES={'math':math,'random':random,'time':time,'itertools':itertools,'functools':functools,'collections':collections,'heapq':heapq,'numpy':np}
+
+
+def encode_numpy(value):
+    if isinstance(value, np.ndarray):
+        return value.tolist()
+    if isinstance(value, np.integer) and not isinstance(value, np.bool_):
+        return int(value)
+    if isinstance(value, np.floating):
+        return float(value)
+    return None
 
 
 def stage3_namespace(name, *, allow_scientific=False):
@@ -53,7 +63,7 @@ def stage3_namespace(name, *, allow_scientific=False):
         top = module.split('.')[0]
         if (level or top in SYSTEM_PACKAGES or top in {'posix', 'nt', 'posixpath', 'ntpath'}
                 or top.startswith('_') and top != '__future__'
-                or top not in sys.stdlib_module_names | scientific):
+                or top not in sys.stdlib_module_names | {'numpy'} | scientific):
             raise ImportError('import denied: ' + module)
         loading += 1
         try:
@@ -121,7 +131,6 @@ def main():
     research=request.get('research_request'); trace=[]; observation_error=None
     progress=bool(research and research['kind']=='progress')
     stream=sys.stdout
-    encode=lambda x:x.tolist() if isinstance(x,np.ndarray) else int(x) if isinstance(x,np.integer) else float(x) if isinstance(x,np.floating) else None
     counts={'solution':0,'phase':0}
     last_solution=None
     compact = progress and research.get('compact_incumbent_trace', False)
@@ -131,7 +140,7 @@ def main():
     interval = research.get('sample_interval_s') if progress else None
     if (strict or stage3 is not None) and sys.platform.startswith('linux'):
         import resource
-        memory = request.get('memory_mb', 1024) * 1024 * 1024
+        memory = request.get('memory_mb', STAGE3_MEMORY_MB) * 1024 * 1024
         soft, hard = resource.getrlimit(resource.RLIMIT_AS)
         memory = min([memory, *(limit for limit in (soft, hard) if limit != resource.RLIM_INFINITY)])
         resource.setrlimit(resource.RLIMIT_AS, (memory, memory))
@@ -170,7 +179,7 @@ def main():
                         raise ValueError('solution must be a permutation of every index exactly once')
                     objective = sum(matrix[a][b] for a, b in zip(route, route[1:] + route[:1]))
                 else:
-                    route = json.loads(json.dumps(solution, default=encode, allow_nan=False))
+                    route = json.loads(json.dumps(solution, default=encode_numpy, allow_nan=False))
                     objective = adapter.objective(instance, route)
                 if (objective < best_objective if direction == 'minimize' else objective > best_objective):
                     best_objective = objective
@@ -191,7 +200,7 @@ def main():
         try:
             # Only retain complete, bounded JSON frames. The controller validates
             # each actual solution against the task constraints.
-            value=json.dumps(solution,allow_nan=False,default=encode)
+            value=json.dumps(solution,allow_nan=False,default=encode_numpy)
             if len(value)>65536:
                 return
             if event=='solution' and value==last_solution:
@@ -376,12 +385,12 @@ def main():
         result.update(trace=trace,research_kind=research['kind'],initial_solution_verified=initial_verified)
     mark('serialize_start')
     try:
-        encoded=json.dumps(result,allow_nan=False,default=encode)+'\n'
+        encoded=json.dumps(result,allow_nan=False,default=encode_numpy)+'\n'
     except (TypeError, ValueError, OverflowError, RecursionError) as error:
         if stage3 is None:
             raise
         result.update(answer=None, error=f'{type(error).__name__}: {error}', error_location=error_frames(error))
-        encoded=json.dumps(result,allow_nan=False,default=encode)+'\n'
+        encoded=json.dumps(result,allow_nan=False,default=encode_numpy)+'\n'
     mark('write_start')
     stream.write(encoded); stream.flush()
     mark('write_done')

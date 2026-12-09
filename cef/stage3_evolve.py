@@ -231,8 +231,8 @@ class Stage3Session(ToolSession):
                       case_evals_remaining=self.ledger.remaining if self.ledger is not None else None,
                       tokens_remaining=max(0, self._remaining(turn))))
         if turns is not None and turns <= 6 and (self.vault is None or not self.vault()):
-            result['budget_reminder'] = ('ACTION REQUIRED: No full-board candidate yet. Run pilot_check and '
-                                         'then evaluate_on_dev now. If the pilot passed, call evaluate_on_dev now.')
+            result['budget_reminder'] = ('ACTION REQUIRED: No full-board candidate yet. Run pilot_check, then '
+                                         'call evaluate_on_dev when the submission criteria are met.')
         return result
 
 
@@ -308,7 +308,8 @@ def solver_contract(task):
                  'within route capacity and minimize total distance.'),
     }[task]
     return ('Entry: def solve(instance, time_limit_s, seed, *, observer=None):\n'
-            'instance is a plain dict. Matrices are nested lists; use keys and list indexing.\n'
+            'instance is a plain dict. Matrices are nested lists of numbers. NumPy is available alongside standard '
+            'Python compute modules (import numpy as np, then np.asarray(matrix, dtype=np.float64)).\n'
             f'{access}\n'
             'if observer is not None: observer(solution)\n'
             'Call observer with one positional raw feasible solution on the first feasible result and improvements. '
@@ -329,10 +330,13 @@ def run_session(root, folder, sources, ledger, pool, budget, args, index, *, par
               'evaluator. Do not specialize to individual case IDs. Submit a design blueprint. '
               + BLUEPRINT_GUIDE + '\n' + solver_contract(ledger.materials.task.task))
     if cold:
-        system += (' Design from the task contract alone. Choose a structurally different data structure and '
-                   'search mechanism from every earlier initial blueprint; describe both in register_solver. '
+        system += (' Build a compact, readable baseline from the task contract. Choose a structurally different '
+                   'data structure and search mechanism from every earlier initial blueprint; describe both in register_solver. '
                    'You have at most twelve requests and twelve tool calls, with two distinct candidate pilots. '
                    'Only a legal full-board evaluation completes initialization.')
+        if tools.whitebox:
+            system += (' Before submitting, use whitebox_run without spending development case quota to check '
+                       'NumPy types, boundary legality, and single-case throughput.')
     elif independent:
         system += ' Propose one independent whole program from the empty signature and task contract.'
     else:
@@ -343,6 +347,11 @@ def run_session(root, folder, sources, ledger, pool, budget, args, index, *, par
                        'Call read_source on a historical source ID when its implementation is needed.')
     if tools.whitebox:
         system += '\n' + MICRO_EXPERIMENT_GUIDE
+    if parent is not None and not independent and args.mode == 'exec_aware':
+        if tools.whitebox:
+            system += (' After editing, use whitebox_run without spending case quota to verify correctness '
+                       'and throughput gains.')
+        system += ' Run pilot_check and call evaluate_on_dev only after a valid pilot strictly outperforms the parent.'
     system += ' Call evaluate_on_dev to submit your final candidate and end the session.'
     config = stage3_model_config()
     if args.dry_run:
@@ -517,6 +526,7 @@ def _evolve(root, sources, ledger, pool, budget, args):
     completed = {r['round']: r for r in sources.of('stage3_round')}
     number = 1
     tried = dict.fromkeys(pool, 0)
+    stagnation = dict.fromkeys(pool, 0)
     independent = args.mode == 'best_of_n'
     while args.rounds == 0 or number <= args.rounds:
         row = completed.get(number)
@@ -531,7 +541,8 @@ def _evolve(root, sources, ledger, pool, budget, args):
                     raise ValueError('the recorded round parent is not in the eligible pool')
             else:
                 parent = None if independent else select_primary(
-                    pool, ledger.direction, tried=tried, scorer=args.scorer, history=ledger.historical_objectives())
+                    pool, ledger.direction, tried=tried, scorer=args.scorer, history=ledger.historical_objectives(),
+                    stagnation=stagnation)
             vault, reason, attempt = run_session(root, folder, sources, ledger, pool, budget, args,
                                                  number + INITIAL_SOLVERS, parent=parent)
             if attempt is None:
@@ -548,9 +559,16 @@ def _evolve(root, sources, ledger, pool, budget, args):
                        attempt=dict(attempt, reason=reason),
                        tried_as_primary_count=updated_tried,
                        budget_point=convergence_point(sources, ledger, budget, current, args.scorer))
+        parent, entry = row['parent'], row['entry']
+        if parent is not None:
+            stagnation[parent] = 0 if entry is not None else stagnation[parent] + 1
+        if entry is not None:
+            stagnation[entry['source_id']] = 0
+        row = dict(row, stagnation=dict(stagnation))
+        if number not in completed:
             sources.add('stage3_round', row)
-        if row['entry'] is not None:
-            pool[row['entry']['source_id']] = row['entry']
+        if entry is not None:
+            pool[entry['source_id']] = entry
         tried = row['tried_as_primary_count']
         rounds.append({k: v for k, v in row.items() if k != 'entry'})
         number += 1

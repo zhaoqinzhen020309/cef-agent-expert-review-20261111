@@ -94,8 +94,13 @@ class TaskAdapter:
             return route_objective(instance,solution)
         key='distance_matrix' if self.task=='tsp' else 'processing_times'
         p=instance[key]; n=len(p)
-        if not isinstance(solution,(list,tuple)) or len(solution)!=n or any(isinstance(x,bool) or not isinstance(x,Integral) for x in solution) or sorted(solution)!=list(range(n)):
+        if isinstance(solution, np.ndarray) and solution.ndim == 1:
+            solution = solution.tolist()
+        if (not isinstance(solution, (list, tuple)) or len(solution) != n
+                or any(isinstance(x, (bool, np.bool_)) or not isinstance(x, Integral) for x in solution)
+                or sorted(solution) != list(range(n))):
             raise ValueError('solution must be a permutation of every index exactly once')
+        solution = [int(x) for x in solution]
         if self.task=='tsp':
             objective=sum(p[solution[i]][solution[(i+1)%n]] for i in range(n))
         else:

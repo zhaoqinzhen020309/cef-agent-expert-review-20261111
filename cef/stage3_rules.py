@@ -103,10 +103,15 @@ def borda_rank(pool, direction='minimize', *, scorer='borda', history=()):
     return sorted(ranking, key=lambda row: ranking_key(row, effective, direction))
 
 
-def select_primary(pool, direction, *, tried=None, scorer='relative_best', history=()):
+def select_primary(pool, direction, *, tried=None, scorer='relative_best', history=(),
+                   stagnation=None, max_stagnation=2):
     ranked = borda_rank(pool, direction, scorer=scorer, history=history)
     if not ranked:
         return None
+    if stagnation is not None:
+        tiers = {row['source_id']: stagnation.get(row['source_id'], 0) // max_stagnation for row in ranked}
+        best_tier = min(tiers.values())
+        ranked = [row for row in ranked if tiers[row['source_id']] == best_tier]
     tried = tried or {}
     top = ranked[0]
 
@@ -155,9 +160,12 @@ def blueprint_parts(blueprint):
 
 
 def validate_blueprint(blueprint):
-    if not isinstance(blueprint, str) or not blueprint.strip() or len(BLUEPRINT_UNITS.findall(blueprint)) > 100:
+    if not isinstance(blueprint, str) or not blueprint.strip():
         raise ValueError('Provide a nonempty design_blueprint. ' + BLUEPRINT_GUIDE)
     if any(tag in blueprint.upper() for tag in ('[VALIDATED', '[FALSIFIED', '[IMPROVED', '[REGRESSED', '[TIED', '[LEGAL ROOT', '[INVALID ROOT')):
         raise ValueError('Validation labels are host-only. ' + BLUEPRINT_GUIDE)
+    units = list(BLUEPRINT_UNITS.finditer(blueprint))
+    if len(units) > 100:
+        blueprint = blueprint[:units[99].end()]
     return blueprint.strip()
 

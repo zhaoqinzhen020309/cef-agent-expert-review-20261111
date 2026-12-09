@@ -35,10 +35,11 @@ def solver_source_schemas(mode):
     if mode == 'blackbox':
         result = [tool for tool in result if tool['function']['name'] != 'inspect_case']
     edits = dict(type='array', minItems=1, maxItems=32, items=dict(type='object',
-                 properties=dict(old=STR, new=STR), required=['old', 'new'], additionalProperties=False))
+                 properties=dict(old=STR, new=STR), required=['old', 'new'], additionalProperties=True))
     return result + [
         _schema('patch_solver', 'Apply disjoint exact old/new replacements to known immutable source. Each old '
-                'anchor must occur once. Returns source ID and a bounded unified diff.',
+                'anchor must occur once. Optional fields such as comment are ignored. '
+                'Returns source ID and a bounded unified diff.',
                 dict(parent_source_id=STR, edits=edits, description=STR), ['parent_source_id', 'edits', 'description']),
     ]
 
@@ -84,12 +85,13 @@ def verify_solver(source, *, require_observer=True):
 def compose_solver(parent, edits, description, *, require_observer=True, verify=None):
     if (not isinstance(description, str) or not description.strip() or len(description) > 1000 or
             not isinstance(edits, list) or not 1 <= len(edits) <= 32 or any(
-                not isinstance(e, dict) or set(e) != {'old', 'new'} or
-                not all(isinstance(v, str) for v in e.values()) for e in edits)):
+                not isinstance(e, dict) or not all(isinstance(e.get(key), str) for key in ('old', 'new'))
+                for e in edits)):
         raise ValueError('provide a short description and 1–32 old/new exact replacements')
+    replacements = [{'old': e['old'], 'new': e['new']} for e in edits]
     package = dict(parent_hash=digest(parent), single_edit_reason=description,
                    edits=[dict(edit_id='patch', purpose=description, prediction=description,
-                               exact_replacements=edits)])
+                               exact_replacements=replacements)])
     candidate = compose(parent, package)['PA']
     key = verify(candidate) if verify is not None else verify_solver(candidate, require_observer=require_observer)
     if key == digest(ast.dump(ast.parse(parent), include_attributes=False)):

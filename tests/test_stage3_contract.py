@@ -112,10 +112,15 @@ def test_borda_disallows_double_invalid_tie_and_uses_absolute_tolerance():
 def test_blueprint_budget_counts_chinese_and_english():
     from cef.stage3_rules import validate_blueprint
 
-    assert validate_blueprint('队' * 98 + ' indexed queue')
-    for text in ('', ' ' * 100, '队' * 99 + ' indexed queue', 'word ' * 101):
-        with pytest.raises(ValueError, match='100'):
+    exact = '队' * 98 + ' indexed queue'
+    assert validate_blueprint(exact) == exact
+    assert validate_blueprint(' 队' + exact) == '队' * 99 + ' indexed'
+    assert validate_blueprint('word ' * 101) == ' '.join(['word'] * 100)
+    for text in ('', ' ' * 100):
+        with pytest.raises(ValueError, match='nonempty'):
             validate_blueprint(text)
+    with pytest.raises(ValueError, match='host-only'):
+        validate_blueprint('word ' * 100 + '[IMPROVED]')
 
 
 def test_legacy_student_t_without_scipy(monkeypatch):
@@ -355,6 +360,87 @@ def test_pilot_then_dev_does_not_rerun_16_cases(tmp_path, monkeypatch):
     assert len(calls) == 64
 
 
+@pytest.fixture
+def pilot_tools(tmp_path, monkeypatch):
+    from cef.fce_measurements import Stage3Ledger
+    from cef.stage3_tools import Stage3Tools
+
+    board = {str(i): dict(seed=2025) for i in range(64)}
+    sources = Archive(tmp_path / 'training')
+    materials = SimpleNamespace(cases=board, instance=lambda cid: cid, adapter=None)
+    ledger = Stage3Ledger(tmp_path, dict(seconds=60, seed=2025, workers=1), materials, sources, 128)
+    parent_source = 'def solve(instance, time_limit_s, seed):\n    return {"solution": [0]}\n'
+    parent = sources.source(parent_source)
+    objectives, calls = {parent_source: 1.0}, []
+
+    def case(source, adapter, instance, seed, **kwargs):
+        calls.append(instance)
+        value = objectives[source]
+        return dict(valid=value is not None, objective=value, seed=seed,
+                    error='invalid test candidate' if value is None else None)
+
+    monkeypatch.setattr(ledger.runner, 'case', case)
+    ledger.evaluate([parent], board)
+    calls.clear()
+    pool = {parent: dict(source_id=parent, values=dict.fromkeys(board, 1.0))}
+    tools = Stage3Tools(sources, Archive(tmp_path / 'research'), ledger, pool, mode='exec_aware', parent=parent)
+    return tools, parent_source, objectives, calls
+
+
+@pytest.mark.parametrize('objective,status', [(None, 'pilot_failed'), (1.0, 'pilot_not_improving'),
+                                             (2.0, 'pilot_not_improving'), (0.5, 'submitted')])
+def test_stage3_model_submission_checks_pilot_before_full_board(pilot_tools, objective, status):
+    tools, parent_source, objectives, calls = pilot_tools
+    candidate = parent_source + '_FINAL_TAG = 1\n'
+    objectives[candidate] = objective
+    sid = tools.register_solver(candidate)['source_id']
+    blueprint = 'Data structure: list. Search mechanism: fixed traversal.'
+    if objective == 1.0:
+        pilot = tools.pilot_check(sid)
+        assert pilot['ties'] == 16
+        tools.ledger.max_case_evals = tools.ledger.case_evals
+    result = tools.evaluate_on_dev(sid, blueprint)
+    assert result['source_id'] == sid and result['status'] == status
+    if status == 'submitted':
+        assert result['task_completion']['accepted'] and tools.vault()[0]['source_id'] == sid
+        assert calls == tools.pilot + [case for case in tools.board if case not in tools.pilot]
+        assert tools.ledger.case_evals == 128
+    else:
+        assert 'task_completion' not in result and not tools.vault()
+        assert result['valid'] is (objective is not None)
+        assert calls == (tools.pilot[:1] if objective is None else tools.pilot)
+        assert tools.ledger.case_evals == 64 + len(calls)
+        assert tools.evaluate_on_dev(sid, blueprint) == result
+        assert tools.ledger.case_evals == 64 + len(calls)
+
+
+def test_stage3_pilot_reads_parent_receipts_for_free(pilot_tools):
+    tools, _, _, calls = pilot_tools
+
+    receipt = tools.pilot_check(tools.parent)
+    assert receipt['cached_pool_member'] is True
+    assert receipt['valid'] and receipt['ties'] == receipt['legal_cases'] == 16
+    assert receipt['wins'] == receipt['losses'] == 0
+    assert [row['case_id'] for row in receipt['cases']] == tools.pilot
+    assert all(row['objective'] == row['parent_objective'] == 1.0 for row in receipt['cases'])
+    assert 'leaf_hotspots' in receipt
+    assert tools.pilot_check(tools.parent) == receipt
+    assert tools.ledger.case_evals == 64 and not calls
+    assert not tools.journal.of('stage3_pilot')
+
+
+def test_stage3_patch_accepts_extra_explanation_fields(pilot_tools):
+    tools, source, _, _ = pilot_tools
+    schema = next(tool['function'] for tool in tools.schemas if tool['function']['name'] == 'patch_solver')
+    edit = schema['parameters']['properties']['edits']['items']
+    assert edit.get('additionalProperties', True)
+    result = tools.patch_solver(tools.parent, [{'old': '[0]', 'new': '[1]', 'comment': 'change start'}],
+                                'Change the traversal start.')
+    assert tools.read_source(result['source_id'])['source'] == source.replace('[0]', '[1]')
+    with pytest.raises(ValueError, match='replacements'):
+        tools.patch_solver(tools.parent, [{'old': '[0]', 'new': 1, 'comment': 'malformed'}], 'Invalid patch.')
+
+
 def test_real_pilot_rejects_worse_return_and_keeps_hotspots(tmp_path):
     from cef.fce_measurements import Stage3Ledger
     from cef.stable_selection import ObjectiveAdapter
@@ -498,6 +584,76 @@ def test_stage3_whitebox_loads_solver_module_and_limits_micro_experiments(tmp_pa
     with pytest.raises(ValueError, match='10'):
         tools.whitebox_run('print(1)', timeout_s=11)
     assert ledger.case_evals == 0
+
+
+def test_stage3_numpy_solutions_cross_the_whitebox_and_worker_pipes(tmp_path):
+    import sys
+    from cef.fce_measurements import Stage3Ledger
+    from cef.stable_selection import ObjectiveAdapter
+    from cef.stage3_tools import Stage3Tools
+    from cef.tasks import TaskAdapter
+
+    task = TaskAdapter('tsp')
+    instance = task.stage3_instance(4, 2025, dry_run=True)
+    sources = Archive(tmp_path / 'training')
+    materials = SimpleNamespace(cases={'dev': dict(seed=2025)}, instance=lambda _: instance,
+                                adapter=ObjectiveAdapter(task))
+    ledger = Stage3Ledger(tmp_path, dict(seconds=2.0, seed=2025, workers=1), materials, sources, 1)
+    tools = Stage3Tools(sources, Archive(tmp_path / 'research'), ledger, {}, mode='exec_aware')
+    source = '''import numpy as np
+from numpy import int64
+
+def solve(instance, time_limit_s, seed, *, observer=None):
+    distances = np.asarray(instance['distance_matrix'], dtype=np.float64)
+    solution = np.arange(distances.shape[0], dtype=int64)
+    solution[1:3] = [2, 1]
+    if observer is not None:
+        observer(solution)
+    return {"solution": solution}
+'''
+    sid = tools.register_solver(source)['source_id']
+    script = f'''import numpy as np
+from numpy import int64
+case = DEV_CASES[0]["instance"]
+arr = load_solver_module("{sid}").solve(case, 1.0, 2025)["solution"]
+assert isinstance(arr, np.ndarray) and isinstance(arr[0], int64)
+assert evaluate_case(case, arr)["objective"] == 19.0
+assert evaluate_case(case, list(arr))["objective"] == 19.0
+assert not evaluate_case(case, [np.bool_(False), *list(arr[1:])])["valid"]
+assert not evaluate_case(case, arr.astype(np.float64))["valid"]
+print("numpy routes verified")
+'''
+    receipt = tools.whitebox_run(script)
+    assert receipt['error'] is None and receipt['pages'] == ['numpy routes verified\n']
+    assert ledger.case_evals == 0
+    assert ledger.runner.memory_mb == (2048 if sys.platform.startswith('linux') else 1024)
+    assert tools.pilot_check(sid)['valid']
+    verdict = ledger.get(sid, 'dev')
+    assert verdict['valid'] and verdict['objective'] == 19.0
+    assert verdict['progress']['best_observed']['objective'] == 19.0
+
+
+@pytest.mark.parametrize('name', ['tsp', 'fssp', 'cvrp'])
+def test_stage3_objective_accepts_integer_numpy_routes_only(name):
+    import numpy as np
+    from cef.tasks import TaskAdapter
+
+    task = TaskAdapter(name)
+    instance = task.stage3_instance(4, 2025, dry_run=True)
+    if name == 'cvrp':
+        route = np.array([1, 2, 3], dtype=np.int64)
+        array = np.empty(1, dtype=object)
+        array[0] = route
+        assert task.objective(instance, array) == task.objective(instance, [[1, 2, 3]])
+        assert task.objective(instance, [route]) == task.objective(instance, [list(route)])
+        invalid = [[[np.bool_(True), 2, 3]], [route.astype(float)], [route.reshape(1, 3)]]
+    else:
+        route = np.arange(4, dtype=np.int64)
+        assert task.objective(instance, route) == task.objective(instance, list(range(4)))
+        invalid = [[np.bool_(False), 1, 2, 3], route.astype(float), route.reshape(1, 4)]
+    for solution in invalid:
+        with pytest.raises(ValueError):
+            task.objective(instance, solution)
 
 
 def test_paid_last_evaluation_is_dispatched_with_visible_budget(tmp_path):
@@ -894,6 +1050,63 @@ def test_v4_primary_prefers_the_score_and_rotates_only_at_the_top_tie():
     assert select_primary(pool, 'minimize', tried={'top': 2, 'tie': 2}) == 'top'
     pool.pop('tie')
     assert select_primary(pool, 'minimize', tried={'top': 2}) == 'top'
+    assert select_primary(pool, 'minimize', stagnation={'top': 1}) == 'top'
+    assert select_primary(pool, 'minimize', stagnation={'top': 2}) == 'unused'
+    assert select_primary(pool, 'minimize', stagnation={'top': 2}, max_stagnation=3) == 'top'
+    assert select_primary(pool, 'minimize', stagnation={'top': 3, 'unused': 2}) == 'top'
+
+
+def test_stage3_parent_rotation_replays_after_two_unadmitted_rounds(tmp_path, monkeypatch):
+    from cef import stage3_evolve as evo
+
+    original_case = evo.DryRunRunner.case
+
+    def no_improvement(self, source, adapter, instance, seed, **kwargs):
+        result = original_case(self, source, adapter, instance, seed, **kwargs)
+        if source.count('    solution = list(solution)') in (4, 5):
+            return dict(result, objective=result['objective'] + 100, progress={})
+        return result
+
+    monkeypatch.setattr(evo.DryRunRunner, 'case', no_improvement)
+    run_dir = tmp_path / 'interrupted'
+    args = ['--dry-run', '--workers', '1', '--rounds', '4', '--max-case-evals', '448', '--run-dir']
+    uninterrupted = evo.main(args + [str(tmp_path / 'uninterrupted')])
+    best = uninterrupted['initializations'][2]['source_id']
+    next_best = uninterrupted['initializations'][1]['source_id']
+    first, second, third, fourth = uninterrupted['rounds']
+    assert [row['parent'] for row in (first, second, third)] == [best, best, next_best]
+    assert [row['stagnation'][best] for row in (first, second)] == [1, 2]
+    assert not first['attempt']['admitted'] and not second['attempt']['admitted']
+    assert third['attempt']['admitted'] and fourth['parent'] == third['attempt']['source_id']
+    assert third['stagnation'][next_best] == third['stagnation'][fourth['parent']] == 0
+
+    original_session = evo.run_session
+    original_add = Archive.add
+
+    def interrupt(root, folder, *args, **kwargs):
+        if folder.parent.name == 'rounds' and folder.name == '03':
+            raise InterruptedError('before the third session')
+        return original_session(root, folder, *args, **kwargs)
+
+    def add_legacy_round(self, kind, row):
+        if kind == 'stage3_round':
+            row = {key: value for key, value in row.items() if key != 'stagnation'}
+        return original_add(self, kind, row)
+
+    with monkeypatch.context() as interrupted:
+        interrupted.setattr(evo, 'run_session', interrupt)
+        interrupted.setattr(Archive, 'add', add_legacy_round)
+        with pytest.raises(InterruptedError, match='third session'):
+            evo.main(args + [str(run_dir)])
+    journal = Archive(run_dir / 'training', read_only=True)
+    assert len(journal.of('stage3_round')) == 2
+    assert not any('stagnation' in row for row in journal.of('stage3_round'))
+    resumed = evo.main(args + [str(run_dir)])
+    assert len(resumed['rounds']) == len(uninterrupted['rounds'])
+    for expected, actual in zip(uninterrupted['rounds'], resumed['rounds']):
+        for key in ('parent', 'attempt', 'stagnation'):
+            assert actual[key] == expected[key]
+    assert resumed['budget']['case_evals'] == uninterrupted['budget']['case_evals'] == 352
 
 
 def test_v4_first_full_submission_ends_the_round_and_reuses_the_pilot(tmp_path):
@@ -977,15 +1190,19 @@ def test_v4_rejected_full_board_is_archived_and_next_round_reads_its_result(tmp_
     from cef.stage3_evolve import DryRunRunner, main
 
     original = DryRunRunner.case
+    candidate_cases = 0
 
     def regress(self, source, adapter, instance, seed, **kwargs):
+        nonlocal candidate_cases
         result = original(self, source, adapter, instance, seed, **kwargs)
         if source.count('    solution = list(solution)') == 4:
-            result = dict(result, objective=result['objective'] + 100, progress={})
+            candidate_cases += 1
+            if candidate_cases > 16:
+                result = dict(result, objective=result['objective'] + 100, progress={})
         return result
 
     monkeypatch.setattr(DryRunRunner, 'case', regress)
-    result = main(['--dry-run', '--run-dir', str(tmp_path), '--max-case-evals', '320'])
+    result = main(['--dry-run', '--run-dir', str(tmp_path), '--max-case-evals', '320', '--workers', '1'])
     first, second = result['rounds']
     assert first['attempt']['validation'].startswith('[REGRESSED')
     assert first['parent'] == second['parent']
@@ -1015,21 +1232,23 @@ def test_v4_profile_is_free_but_retains_the_cpu_receipt(tmp_path):
     assert ledger.cpu_summary()['diagnostic_cpu_s'] > 0
 
 
-def test_v4_scientific_imports_are_opt_in_and_the_escape_policy_is_shared():
+def test_v4_numpy_is_default_and_optional_scientific_imports_remain_opt_in():
     from cef.fce_whitebox_sandbox import check_script
     from cef.patch import check_source
 
     def solver(snippet):
         return snippet + '\ndef solve(instance, time_limit_s, seed):\n    return {"solution": []}'
 
-    for snippet in ('import socket', 'x = open("unused")', 'x = f.__globals__'):
+    for snippet in ('import socket', 'x = open("unused")', 'x = f.__globals__', 'import scipy',
+                    'from scipy import stats', 'import networkx', 'from networkx import Graph'):
         with pytest.raises(ValueError, match='line 1'):
             check_source(solver(snippet), stage3={})
         with pytest.raises(ValueError, match='line 1'):
             check_script(snippet, stage3={})
-    with pytest.raises(ValueError, match='numpy'):
-        check_source(solver('import numpy'), stage3={})
-    assert check_source(solver('import numpy'), stage3=dict(allow_scientific=True))
+    for snippet in ('import numpy', 'from numpy import int64', 'from numpy.linalg import norm'):
+        assert check_source(solver(snippet), stage3={})
+        assert check_script(snippet, stage3={})
+    assert check_source(solver('import scipy'), stage3=dict(allow_scientific=True))
     assert check_script('from networkx import Graph', stage3=dict(allow_scientific=True))
 
 
@@ -1139,19 +1358,21 @@ def test_stage3_revives_only_the_pending_tool(tmp_path, monkeypatch, tool):
     from cef import stage3_evolve as evo
     from cef.stage3_tools import Stage3Tools
 
-    calls, measurement_sizes = [], []
-    for name in ('pilot_check', 'evaluate_on_dev', 'whitebox_run'):
-        original = getattr(Stage3Tools, name)
-        def interruption(self, *args, _name=name, _original=original, **kwargs):
-            if self.journal.root.parent.name == '02' and not self.cold:
-                calls.append(_name)
-                if _name == tool and calls.count(_name) == 1:
-                    if tool == 'whitebox_run':
-                        # Diagnostic evidence is committed before the enclosing tool returns.
-                        _original(self, *args, **kwargs)
-                    raise KeyboardInterrupt('tool interrupted')
-            return _original(self, *args, **kwargs)
-        monkeypatch.setattr(Stage3Tools, name, interruption)
+    calls = []
+    dispatch = Stage3Tools.call
+
+    def interruption(self, name, args):
+        if (self.journal.root.parent.name == '02' and not self.cold
+                and name in ('pilot_check', 'evaluate_on_dev', 'whitebox_run')):
+            calls.append(name)
+            if name == tool and calls.count(name) == 1:
+                if tool == 'whitebox_run':
+                    # Diagnostic evidence is committed before the enclosing tool returns.
+                    dispatch(self, name, args)
+                raise KeyboardInterrupt('tool interrupted')
+        return dispatch(self, name, args)
+
+    monkeypatch.setattr(Stage3Tools, 'call', interruption)
 
     if tool == 'whitebox_run':
         original_exchange = evo.DryRunModel.exchange

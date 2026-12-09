@@ -44,15 +44,20 @@ def validate_instance(instance):
 
 
 def route_objective(instance, routes):
+    if isinstance(routes, np.ndarray) and routes.ndim == 1:
+        routes = routes.tolist()
     if not isinstance(routes, (list, tuple)) or not routes:
         raise ValueError('solution must be a nonempty list of customer routes')
     demand = instance['demands']; matrix = instance['distance_matrix']; seen = []
     value = 0.
     for route in routes:
+        if isinstance(route, np.ndarray) and route.ndim == 1:
+            route = route.tolist()
         if not isinstance(route, (list, tuple)) or not route:
             raise ValueError('each route must be nonempty and exclude depot markers')
-        if any(isinstance(v, bool) or not isinstance(v, Integral) or not 1 <= v < len(demand) for v in route):
+        if any(isinstance(v, (bool, np.bool_)) or not isinstance(v, Integral) or not 1 <= v < len(demand) for v in route):
             raise ValueError('route customer IDs must be integers in 1..n-1')
+        route = [int(v) for v in route]
         if sum(demand[v] for v in route) > instance['capacity']:
             raise ValueError('route capacity exceeded')
         seen.extend(route)

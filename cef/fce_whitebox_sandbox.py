@@ -22,7 +22,7 @@ from types import ModuleType, SimpleNamespace
 if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from cef.process_cpu import close_process_stdin, kill_process, stop_process
-from cef.patch import check_execution_tree, check_source, error_frames
+from cef.patch import STAGE3_MEMORY_MB, check_execution_tree, check_source, error_frames
 
 
 SAFE_NAMES = ('abs', 'all', 'any', 'bool', 'dict', 'enumerate', 'float', 'int', 'len',
@@ -137,10 +137,14 @@ def _child():
     incoming = sys.stdin.buffer
     request = json.loads(incoming.readline())
     stage3 = request.get('stage3')
+    encoder = None
+    if stage3 is not None:
+        # Preload the worker's NumPy dependency before setting the address-space limit.
+        from cef.worker import encode_numpy as encoder, stage3_namespace
     if sys.platform.startswith('linux'):
         import resource
 
-        memory = (1024 if stage3 is not None else 768) * 1024 * 1024
+        memory = (STAGE3_MEMORY_MB if stage3 is not None else 768) * 1024 * 1024
         soft, hard = resource.getrlimit(resource.RLIMIT_AS)
         memory = min([memory, *(limit for limit in (soft, hard) if limit != resource.RLIM_INFINITY)])
         resource.setrlimit(resource.RLIMIT_AS, (memory, memory))
@@ -152,7 +156,7 @@ def _child():
     trusted_witnesses = None
 
     def rpc(op, *args):
-        print(json.dumps(dict(op=op, args=args)), flush=True)
+        print(json.dumps(dict(op=op, args=args), default=encoder), flush=True)
         header = incoming.read(8)
         if len(header) != 8:
             raise RuntimeError('diagnostic controller disconnected')
@@ -301,8 +305,6 @@ def _child():
         return module
 
     if stage3 is not None:
-        from cef.worker import stage3_namespace
-
         namespace, solver_scope = stage3_namespace('diagnostic', **stage3)
         scope = namespace['__builtins__']
         scope.update(load_solver=load_solver, profile_run=profile_run, print=display)
