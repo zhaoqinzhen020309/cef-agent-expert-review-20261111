@@ -1,0 +1,5 @@
+/cef/baselines_ext/tsplib60_data/*.tsp -text
+/third_party/textgrad/** -text
+/third_party/gepa/** -text
+/third_party/ShinkaEvolve/** -text
+/scripts/cloud_baselines/*.sh text eol=lf

@@ -1,0 +1,17 @@
+{
+  "textgrad": {
+    "repository": "https://github.com/zou-group/textgrad",
+    "commit": "75e912e210864b61999781778cdf756d4468120f",
+    "path": "textgrad"
+  },
+  "gepa": {
+    "repository": "https://github.com/gepa-ai/gepa",
+    "commit": "8b0ce6cd99a234f6b74daf37558a2ac0ce18f975",
+    "path": "src/gepa"
+  },
+  "ShinkaEvolve": {
+    "repository": "https://github.com/SakanaAI/ShinkaEvolve",
+    "commit": "9de6a24642f91367ed25af3b3b91619610bbe28d",
+    "path": "shinka"
+  }
+}

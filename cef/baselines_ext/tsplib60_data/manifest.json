@@ -1,0 +1,366 @@
+{
+  "suite": "TSPLIB60",
+  "metric": "tsplib_original_distance_v1",
+  "instances": [
+    {
+      "id": "eil51",
+      "n": 51,
+      "reference": 426,
+      "coordinate_sha256": "66c05ad077ffd64d5778e358bbd16be049f8c8ae880cbd24f034487331d1ccce"
+    },
+    {
+      "id": "berlin52",
+      "n": 52,
+      "reference": 7542,
+      "coordinate_sha256": "8496a5838133e3c3eb25a9fa8893b1ac302593fc8dc325350643a0cabd8abadc"
+    },
+    {
+      "id": "st70",
+      "n": 70,
+      "reference": 675,
+      "coordinate_sha256": "60c09e8886609bf22d6dc699fe7d7aa1924207d084578aad1a377ec65cf15b1b"
+    },
+    {
+      "id": "eil76",
+      "n": 76,
+      "reference": 538,
+      "coordinate_sha256": "74a81d109969e0e46ecc62ff9bd051bfce36b508326bfcd22168e58d03af2447"
+    },
+    {
+      "id": "pr76",
+      "n": 76,
+      "reference": 108159,
+      "coordinate_sha256": "5746518c9358041835e887663ad6c8b65432ff4b21eabf69e46417b4324ddcec"
+    },
+    {
+      "id": "rat99",
+      "n": 99,
+      "reference": 1211,
+      "coordinate_sha256": "f880e9afe0b655b5b0deae0b8835a5b48622172e28a1c1fc9bf70100cb97b46a"
+    },
+    {
+      "id": "kroA100",
+      "n": 100,
+      "reference": 21282,
+      "coordinate_sha256": "e103100c1cf31dfc06be95a9d04011b5a8753bb65a3339594ca34404e574bdf5"
+    },
+    {
+      "id": "kroB100",
+      "n": 100,
+      "reference": 22141,
+      "coordinate_sha256": "283d8c912e3334deea76cc9fe95e915d09111979e7753d0affaf14d9aa21cdbe"
+    },
+    {
+      "id": "kroC100",
+      "n": 100,
+      "reference": 20749,
+      "coordinate_sha256": "aef750b8051e011df3b0fae21f4d71273cf129bcf7f2a9b697c2406bcaec68d2"
+    },
+    {
+      "id": "kroD100",
+      "n": 100,
+      "reference": 21294,
+      "coordinate_sha256": "e2297d9c40abc8341792e7b785e7a9c04ed21dfda0c667d9388888b4ba8cb52d"
+    },
+    {
+      "id": "kroE100",
+      "n": 100,
+      "reference": 22068,
+      "coordinate_sha256": "de5a20663b3903407150d1798c9be517d2df2030d7a910ddc9fc3c024a5c3bb4"
+    },
+    {
+      "id": "rd100",
+      "n": 100,
+      "reference": 7910,
+      "coordinate_sha256": "6f62863c4f5d9fe1d7226077923716b8d0ba76d58bae7eb65fdaff127c5cdf5c"
+    },
+    {
+      "id": "eil101",
+      "n": 101,
+      "reference": 629,
+      "coordinate_sha256": "537eb4836839ec6e4ff02fb9ca6833fa083a398b5fbb076b05954f0cbb7053c4"
+    },
+    {
+      "id": "lin105",
+      "n": 105,
+      "reference": 14379,
+      "coordinate_sha256": "8d34cafef4279bf6ab077a5c5c75bc4757a509f9cbbfd42f7e3170a5e280e1cb"
+    },
+    {
+      "id": "pr107",
+      "n": 107,
+      "reference": 44303,
+      "coordinate_sha256": "e0d774d2e853fbb1a507f06e8aa83e625690edc29866268e970471ea6febf65b"
+    },
+    {
+      "id": "pr124",
+      "n": 124,
+      "reference": 59030,
+      "coordinate_sha256": "88d68985ef106d22d1f71ed596dbb19d044b4ef6c848015ed42be5f36bb95f45"
+    },
+    {
+      "id": "bier127",
+      "n": 127,
+      "reference": 118282,
+      "coordinate_sha256": "a4c944ca4b32fc9facd00ab664e47ebc37853f4349b971e5094cea4215ff71da"
+    },
+    {
+      "id": "ch130",
+      "n": 130,
+      "reference": 6110,
+      "coordinate_sha256": "b9304715dff0085925598a51f36c24b7cf390cb991bd8262f061dd7497bd8742"
+    },
+    {
+      "id": "pr136",
+      "n": 136,
+      "reference": 96772,
+      "coordinate_sha256": "15b7b21610bcc291167d380367f9e2f220a9ba1ad8216567c899e9382f9952c4"
+    },
+    {
+      "id": "pr144",
+      "n": 144,
+      "reference": 58537,
+      "coordinate_sha256": "b392bffad739740403404e3c7d4d2d8918fb6bd39f585ed18c5c42b62d96c0ad"
+    },
+    {
+      "id": "ch150",
+      "n": 150,
+      "reference": 6528,
+      "coordinate_sha256": "05abd424f773269b13477d367e534797aac080fb536a28074a72a9c0ba8064f5"
+    },
+    {
+      "id": "kroA150",
+      "n": 150,
+      "reference": 26524,
+      "coordinate_sha256": "acfeddc0cf4dd78ae69dd0c379b52b4031a4a8daa61a0cab3f46c1e3e2a616ba"
+    },
+    {
+      "id": "kroB150",
+      "n": 150,
+      "reference": 26130,
+      "coordinate_sha256": "f6c573fc55f60d90573f09cee01c0c6e09eef87f1315ac8fb6cd2719a1cfd468"
+    },
+    {
+      "id": "pr152",
+      "n": 152,
+      "reference": 73682,
+      "coordinate_sha256": "3448615f2e08f5f1d5a0f6114893c0c0a3e6faae426bb245b8c64a89ff4d032b"
+    },
+    {
+      "id": "u159",
+      "n": 159,
+      "reference": 42080,
+      "coordinate_sha256": "1659117da1c9b76e2d63a2a622a3991660a1df655c03f31bb9b2e95f5c7e0365"
+    },
+    {
+      "id": "rat195",
+      "n": 195,
+      "reference": 2323,
+      "coordinate_sha256": "8218a9ebc7b7af2044cf8a27929513eb6975e75af2a87ddae8510c6f275796a5"
+    },
+    {
+      "id": "d198",
+      "n": 198,
+      "reference": 15780,
+      "coordinate_sha256": "d4383f7a91eabb83f8b1be9b4b7bf98bf15f8c87851ad99e6aa6719046d414df"
+    },
+    {
+      "id": "kroA200",
+      "n": 200,
+      "reference": 29368,
+      "coordinate_sha256": "fd1f7640e823286826796bfccd103787c25f0b52e7275fae7eabf286303c0cbe"
+    },
+    {
+      "id": "kroB200",
+      "n": 200,
+      "reference": 29437,
+      "coordinate_sha256": "baa5fbfda220b226623cad864e30feb180889d4fff430332667eae0e726799d2"
+    },
+    {
+      "id": "gil262",
+      "n": 262,
+      "reference": 2378,
+      "coordinate_sha256": "662dac76952a676c709d250b124e689ce6b85782c7c595e8b9666217aaae9b65"
+    },
+    {
+      "id": "pr264",
+      "n": 264,
+      "reference": 49135,
+      "coordinate_sha256": "af8238a6cc962d77d50d4d8b3f0c9099fe972f7858994ef8cf4ccb2d31b2e6c0"
+    },
+    {
+      "id": "a280",
+      "n": 280,
+      "reference": 2579,
+      "coordinate_sha256": "3fb489af4be6d04f2e84e73ec8302c32c65e6d344187b2347685fb311416e7bf"
+    },
+    {
+      "id": "pr299",
+      "n": 299,
+      "reference": 48191,
+      "coordinate_sha256": "5d6f56b38a570e6cb30742b5ef112026f18600828a80993c3f047d20760d976f"
+    },
+    {
+      "id": "lin318",
+      "n": 318,
+      "reference": 42029,
+      "coordinate_sha256": "0de63cddb2a3ae9b10f3eaee4390ece107e2355445cdb5240db65a90eb1fe5fc"
+    },
+    {
+      "id": "rd400",
+      "n": 400,
+      "reference": 15281,
+      "coordinate_sha256": "1f2543164d67d93eaea4537f3033a94fa8f14d105f3caf8a817abaddcd346693"
+    },
+    {
+      "id": "fl417",
+      "n": 417,
+      "reference": 11861,
+      "coordinate_sha256": "9aa83df5f95d14156a1adabcfde6556148f51f6d9cf5938f11e220c0d616e146"
+    },
+    {
+      "id": "pr439",
+      "n": 439,
+      "reference": 107217,
+      "coordinate_sha256": "45118258cc9f42372f3eed76bcbc9a99902052b508ccdf65e5c5469398f1b2fa"
+    },
+    {
+      "id": "pcb442",
+      "n": 442,
+      "reference": 50778,
+      "coordinate_sha256": "0f58bc2f1aa0023764ebc14b3b0dcb6e765ffe173963fdc1cb8443d969842b51"
+    },
+    {
+      "id": "d493",
+      "n": 493,
+      "reference": 35002,
+      "coordinate_sha256": "a017d8773a1bb279356929a3dd196df11d3fae7b9d45cc5e92d3385616252820"
+    },
+    {
+      "id": "u574",
+      "n": 574,
+      "reference": 36905,
+      "coordinate_sha256": "f6219abf1edc76e50e89126659257ba6d55d16551dcb25d6c6733b8566782ad3"
+    },
+    {
+      "id": "rat575",
+      "n": 575,
+      "reference": 6773,
+      "coordinate_sha256": "7790177e38dba62ddd3823e4ac94aa677fb8b518a8e1e8a70bbe604529fd8619"
+    },
+    {
+      "id": "p654",
+      "n": 654,
+      "reference": 34643,
+      "coordinate_sha256": "6473052770dff7ccf9422545218f180cee38848391df77df54b2f0fd8928294e"
+    },
+    {
+      "id": "d657",
+      "n": 657,
+      "reference": 48912,
+      "coordinate_sha256": "5941905966fea245352cecbf32476508e5da1a4177972ca7e18ea6e4564c4f18"
+    },
+    {
+      "id": "u724",
+      "n": 724,
+      "reference": 41910,
+      "coordinate_sha256": "d13ca314d1c2cddebf473b4e049665ddd4c2814badf2be4b3ec15077dad6459f"
+    },
+    {
+      "id": "rat783",
+      "n": 783,
+      "reference": 8806,
+      "coordinate_sha256": "b9535dc5e44549f613bf6e34ee8667eed6f7a13e6b74c0b0451de95a480cabde"
+    },
+    {
+      "id": "pr1002",
+      "n": 1002,
+      "reference": 259045,
+      "coordinate_sha256": "2211b491e3b8c6ad087d58ead2a8480f9b1bb006fc4b9a245fc594cedd2ee8a7"
+    },
+    {
+      "id": "u1060",
+      "n": 1060,
+      "reference": 224094,
+      "coordinate_sha256": "b650149d3662588d39be22024c04b68df2957c0c7ab2a351ef84b30e780505c0"
+    },
+    {
+      "id": "vm1084",
+      "n": 1084,
+      "reference": 239297,
+      "coordinate_sha256": "37bdb51ff01b47f7f76189ff366f9ee11ae56799860ca9cf53dbb2175376a34d"
+    },
+    {
+      "id": "pcb1173",
+      "n": 1173,
+      "reference": 56892,
+      "coordinate_sha256": "14f0665de450385aa6a59a6f002e8e99103d4550550d38525fa6deb5169d5920"
+    },
+    {
+      "id": "d1291",
+      "n": 1291,
+      "reference": 50801,
+      "coordinate_sha256": "e87b34da0fb1176480c0f25bf5e7fde5cfe5b6e2081a20ab93b29906bbe6d17c"
+    },
+    {
+      "id": "rl1304",
+      "n": 1304,
+      "reference": 252948,
+      "coordinate_sha256": "5ff734892f9500f46491340b0cd58e844a322a373ec6a07e026687a253e568be"
+    },
+    {
+      "id": "rl1323",
+      "n": 1323,
+      "reference": 270199,
+      "coordinate_sha256": "53bb2e53c7846fb6244bfbb3d7d8a92062d05fd9e1031cecd4060affe56d9521"
+    },
+    {
+      "id": "nrw1379",
+      "n": 1379,
+      "reference": 56638,
+      "coordinate_sha256": "3795847d716a49f196bdb17000eef8982a375c66f9f1b27e905e8bf98aa1c9e8"
+    },
+    {
+      "id": "fl1400",
+      "n": 1400,
+      "reference": 20127,
+      "coordinate_sha256": "7afc62a19f3c691f13193fbc55865938097071370882174c926aff722db42a7c"
+    },
+    {
+      "id": "u1432",
+      "n": 1432,
+      "reference": 152970,
+      "coordinate_sha256": "3762b5ec208d8ba303863f6a1a0d2edbb4930edd9e4742b2046df07699199c2f"
+    },
+    {
+      "id": "fl1577",
+      "n": 1577,
+      "reference": 22249,
+      "coordinate_sha256": "cb473802e29b1f4190980683bd4dd16a12e7fdcf3a80d0448c52fdda27d2e5a5"
+    },
+    {
+      "id": "d1655",
+      "n": 1655,
+      "reference": 62128,
+      "coordinate_sha256": "d0467ac6193c1fcc09038c40691f7cc8bd061004a6ebfaf443e2675e9211f384"
+    },
+    {
+      "id": "vm1748",
+      "n": 1748,
+      "reference": 336556,
+      "coordinate_sha256": "7f7ee48f6af398c0a95cfa985f638a185268789bb191d6d31161ebcd465c7ca0"
+    },
+    {
+      "id": "u1817",
+      "n": 1817,
+      "reference": 57201,
+      "coordinate_sha256": "a91126f8908ae999bd9358ad43bf4b88c7298cdef19c67acbfe9b6819d1d56b0"
+    },
+    {
+      "id": "rl1889",
+      "n": 1889,
+      "reference": 316536,
+      "coordinate_sha256": "6be6b4e2d3e3a2c4119bd2248ee209d1c6856741291ffa6523e4d7feea94d2f8"
+    }
+  ]
+}
